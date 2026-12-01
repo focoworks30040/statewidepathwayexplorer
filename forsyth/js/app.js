@@ -630,7 +630,7 @@
   function renderFilters() {
     const sf = $("#sectorFilters");
     sf.innerHTML = [`<button class="lib-tab" type="button" data-f-sector="all"><span aria-hidden="true">✦</span> Highlights</button>`]
-      .concat(INDUSTRIES.map((s) => `<button class="lib-tab" type="button" data-f-sector="${s.id}" style="--tab-ind:${s.color}"><i class="ind-dot" aria-hidden="true"></i>${esc(s.name)}</button>`)).join("");
+      .concat(INDUSTRIES.map((s) => `<button class="lib-tab" type="button" data-f-sector="${s.id}"><i class="ind-dot" aria-hidden="true"></i>${esc(s.name)}</button>`)).join("");
     $("#library").addEventListener("click", (e) => {
       const b = e.target.closest("[data-f-sector]");
       if (!b) return;
@@ -665,7 +665,7 @@
     const byHiring = local.slice().sort((a, b) => (CAREERS[b].employers || []).length - (CAREERS[a].employers || []).length);
     const featured = [...new Set([...byHiring.filter(short), ...ids.filter(short)])].slice(0, 3);
     const more = ids.length - featured.length;
-    return `<button class="room-card" type="button" data-f-sector="${ind.id}" style="--ind:${ind.color}" aria-label="${esc(ind.name)}: ${ids.length} careers">
+    return `<button class="room-card" type="button" data-f-sector="${ind.id}" aria-label="${esc(ind.name)}: ${ids.length} careers">
       <span class="room-card__text">
         <span class="room-card__tag"><span class="room-card__icon" aria-hidden="true">${IND_ICONS[ind.id] || ""}</span>${esc(ind.tag)}</span>
         <span class="room-card__title">${esc(ind.name)}</span>
@@ -730,7 +730,7 @@
     grid.className = "lib-results";
     const ind = state.sector !== "all" ? indById[state.sector] : null;
     const head = ind
-      ? `<div class="lib-ind-head" style="--ind:${ind.color}">
+      ? `<div class="lib-ind-head">
           <button class="link lib-back" type="button" data-f-sector="all">‹ All industries</button>
           <p class="lib-ind-tag">${esc(ind.tag)}</p>
           <h3 class="lib-ind-title">${esc(ind.name)}</h3>
