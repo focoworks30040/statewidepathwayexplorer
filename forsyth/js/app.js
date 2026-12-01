@@ -11,6 +11,8 @@
   const SCHOOLS = D.schools;
   const HIGH_SCHOOLS = D.highSchools;
 
+  // Industries use the site's blue everywhere (their own colors stay in the data file).
+  INDUSTRIES.forEach((i) => { i.brandColor = i.color; i.color = "var(--blue)"; });
   const indById = Object.fromEntries(INDUSTRIES.map((i) => [i.id, i]));
   // Careers whose occupation code is on the Georgia High-Demand Career List.
   const HIGH_DEMAND = new Set(((D.highDemand || {}).occupations || []).map((o) => o.soc));
