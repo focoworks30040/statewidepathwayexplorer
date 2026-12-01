@@ -625,13 +625,17 @@
   }
 
   // ── Library ─────────────────────────────────────────────
+  // Starts on "Highlights": one card per industry. Picking an industry (or
+  // searching / filtering) shows a short, grouped list of careers instead.
   function renderFilters() {
     const sf = $("#sectorFilters");
-    sf.innerHTML = [`<button class="chip" type="button" data-f-sector="all">All top industries</button>`]
-      .concat(INDUSTRIES.map((s) => `<button class="chip" type="button" data-f-sector="${s.id}">${esc(s.name)}</button>`)).join("");
-    sf.addEventListener("click", (e) => {
+    sf.innerHTML = [`<button class="lib-tab" type="button" data-f-sector="all"><span aria-hidden="true">✦</span> Highlights</button>`]
+      .concat(INDUSTRIES.map((s) => `<button class="lib-tab" type="button" data-f-sector="${s.id}" style="--tab-ind:${s.color}"><i class="ind-dot" aria-hidden="true"></i>${esc(s.name)}</button>`)).join("");
+    $("#library").addEventListener("click", (e) => {
       const b = e.target.closest("[data-f-sector]");
-      if (b) setSector(b.dataset.fSector);
+      if (!b) return;
+      setSector(b.dataset.fSector);
+      if (b.closest("#careerGrid")) $("#sectorFilters").scrollIntoView({ behavior: "smooth", block: "start" });
     });
 
     const ef = $("#eduFilters");
@@ -652,18 +656,41 @@
   }
   function setSector(id) { state.sector = id; renderLibrary(); }
 
-  function careerCard(id) {
+  // One "room" per industry, with a cluster of career bubbles on the right.
+  function industryCard(ind) {
+    const ids = ind.careers;
+    const local = ids.filter((id) => CAREERS[id].local);
+    // Three short career names for the bubbles: most-hired local careers first.
+    const short = (id) => CAREERS[id].title.length <= 18;
+    const byHiring = local.slice().sort((a, b) => (CAREERS[b].employers || []).length - (CAREERS[a].employers || []).length);
+    const featured = [...new Set([...byHiring.filter(short), ...ids.filter(short)])].slice(0, 3);
+    const more = ids.length - featured.length;
+    return `<button class="room-card" type="button" data-f-sector="${ind.id}" style="--ind:${ind.color}" aria-label="${esc(ind.name)}: ${ids.length} careers">
+      <span class="room-card__text">
+        <span class="room-card__tag"><span class="room-card__icon" aria-hidden="true">${IND_ICONS[ind.id] || ""}</span>${esc(ind.tag)}</span>
+        <span class="room-card__title">${esc(ind.name)}</span>
+        <span class="room-card__meta">${ids.length} careers · ${local.length} hiring in Forsyth${ind.growth ? ` · ${esc(ind.growth)} growth` : ""}</span>
+        <span class="room-card__go">Explore careers ›</span>
+      </span>
+      <span class="room-card__bubbles" aria-hidden="true">
+        ${featured.map((id, i) => `<span class="bubble bubble--${i + 1}">${esc(CAREERS[id].title)}</span>`).join("")}
+        ${more > 0 ? `<span class="bubble bubble--more">+${more}</span>` : ""}
+      </span>
+    </button>`;
+  }
+
+  function careerRow(id) {
     const c = CAREERS[id];
-    return `<article class="career-card" data-career="${id}" tabindex="0" role="button" aria-label="${esc(c.title)}">
-      <span class="career-card__sector">${esc(indName(c))}${c.gem ? ' · <span class="gem-label">Hidden gem</span>' : ""}</span>
+    const tags = [
+      c.gem ? `<span class="gem-label">Hidden gem</span>` : "",
+      isHighDemand(c) ? `<span class="hd-label"><i class="hd-dot" aria-hidden="true"></i>GA High-Demand</span>` : "",
+      c.local ? `<span class="local-label">Hiring in Forsyth</span>` : ""
+    ].filter(Boolean).join("");
+    return `<article class="career-row" data-career="${id}" tabindex="0" role="button" aria-label="${esc(c.title)}">
+      ${tags ? `<span class="career-row__tags">${tags}</span>` : ""}
       <h3>${esc(c.title)}</h3>
-      <p>${esc(c.summary)}</p>
-      ${isHighDemand(c) ? `<span class="hd-label"><i class="hd-dot" aria-hidden="true"></i>Georgia High-Demand Career</span>` : ""}
-      ${c.local ? `<span class="local-label">Hiring in Forsyth · ${c.employers.length} local employer${c.employers.length === 1 ? "" : "s"}</span>` : ""}
-      <div class="career-card__stats">
-        <span><strong>${esc(pay(c))}</strong> ${payLabel(c)}</span>
-        <span><i class="dot dot--edu-${c.edu}" aria-hidden="true"></i> ${esc(c.years)}</span>
-      </div>
+      <p class="career-row__summary">${esc(c.summary)}</p>
+      <p class="career-row__meta"><strong>${esc(pay(c))}</strong> ${payLabel(c)} <span aria-hidden="true">·</span> <i class="dot dot--edu-${c.edu}" aria-hidden="true"></i>${esc(c.years)}</p>
       <button class="save-btn ${isSaved(id) ? "is-saved" : ""}" type="button" data-save="${id}" aria-pressed="${isSaved(id)}" aria-label="Save ${esc(c.title)}">${isSaved(id) ? "♥" : "♡"}</button>
     </article>`;
   }
@@ -672,6 +699,16 @@
     document.querySelectorAll("[data-f-sector]").forEach((b) => b.classList.toggle("is-on", b.dataset.fSector === state.sector));
     document.querySelectorAll("[data-f-edu]").forEach((b) => b.classList.toggle("is-on", b.dataset.fEdu === state.edu));
     const q = state.query;
+    const filtering = !!(q || state.edu !== "all" || state.gems || state.localOnly || state.hdOnly);
+    const grid = $("#careerGrid");
+
+    if (state.sector === "all" && !filtering) {
+      $("#resultCount").textContent = `${INDUSTRIES.length} industries · ${Object.keys(CAREERS).length} careers`;
+      grid.className = "room-list";
+      grid.innerHTML = INDUSTRIES.map(industryCard).join("");
+      return;
+    }
+
     let ids = Object.keys(CAREERS).filter((id) => {
       const c = CAREERS[id];
       if (state.sector !== "all" && !c.inds.includes(state.sector)) return false;
@@ -690,9 +727,29 @@
     else ids.sort((a, b) => CAREERS[a].title.localeCompare(CAREERS[b].title));
 
     $("#resultCount").textContent = `${ids.length} career${ids.length === 1 ? "" : "s"}`;
-    $("#careerGrid").innerHTML = ids.length
-      ? ids.map(careerCard).join("")
-      : `<div class="empty">No careers match those filters yet. Try a different search or clear a filter.</div>`;
+    grid.className = "lib-results";
+    const ind = state.sector !== "all" ? indById[state.sector] : null;
+    const head = ind
+      ? `<div class="lib-ind-head" style="--ind:${ind.color}">
+          <button class="link lib-back" type="button" data-f-sector="all">‹ All industries</button>
+          <p class="lib-ind-tag">${esc(ind.tag)}</p>
+          <h3 class="lib-ind-title">${esc(ind.name)}</h3>
+          <p class="lib-ind-blurb">${esc(ind.blurb)}</p>
+          <button class="pill pill--outline" type="button" data-industry="${ind.id}">Schools, programs &amp; employers ›</button>
+        </div>`
+      : `<div class="lib-ind-head"><button class="link lib-back" type="button" data-f-sector="all">‹ All industries</button>
+          <h3 class="lib-ind-title">${ids.length} matching career${ids.length === 1 ? "" : "s"}</h3></div>`;
+    if (!ids.length) {
+      grid.innerHTML = head + `<div class="empty">No careers match those filters yet. Try a different search or clear a filter.</div>`;
+      return;
+    }
+    const group = (title, note, list) => list.length
+      ? `<section class="lib-group"><h4 class="lib-group__title">${title} <span>${list.length}</span></h4>${note ? `<p class="lib-group__note">${note}</p>` : ""}<div class="career-rows">${list.map(careerRow).join("")}</div></section>`
+      : "";
+    grid.innerHTML = head + (ind
+      ? group("Hiring in Forsyth County", "Local pay ranges and Forsyth employers that hire for these roles.", ids.filter((id) => CAREERS[id].local))
+        + group("More careers to explore", "Statewide roles in this industry, with typical Georgia pay.", ids.filter((id) => !CAREERS[id].local))
+      : group("Results", "", ids));
   }
 
   // ── Career dialog ───────────────────────────────────────

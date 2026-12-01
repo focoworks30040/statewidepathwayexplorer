@@ -153,34 +153,38 @@
         <div class="section-head">
           <div>
             <p class="kicker">Career library</p>
-            <h2 class="feature-heading">Every path, side by side.</h2>
+            <h2 class="feature-heading">Pick an industry, see every path.</h2>
           </div>
           <span class="result-count" id="resultCount"></span>
         </div>
 
-        <div class="filters">
-          <label class="search">
+        <div class="lib-tabs" id="sectorFilters" role="group" aria-label="Choose an industry"></div>
+
+        <div class="lib-tools">
+          <label class="search lib-search">
             <span class="sr-only">Search careers</span>
             <input type="search" id="search" placeholder="Search careers, like “nurse” or “robots”" autocomplete="off">
           </label>
-          <div class="filter-row" id="sectorFilters" role="group" aria-label="Industry"></div>
-          <div class="filter-row" role="group" aria-label="Training and sorting">
-            <div class="segmented" id="eduFilters" role="group" aria-label="Training time"></div>
-            <label class="toggle"><input type="checkbox" id="gemsOnly"> Hidden gems only</label>
-            <label class="toggle toggle--local"><input type="checkbox" id="localOnly"> Hiring in Forsyth only</label>
-            <label class="toggle toggle--hd"><input type="checkbox" id="hdOnly"> GA High-Demand only</label>
-            <label class="select">
-              <span class="sr-only">Sort</span>
-              <select id="sort">
-                <option value="az">Sort: A–Z</option>
-                <option value="pay">Sort: Highest pay</option>
-                <option value="fast">Sort: Fastest to start</option>
-              </select>
-            </label>
-          </div>
+          <details class="lib-more" id="libMore">
+            <summary>Filters &amp; sort</summary>
+            <div class="filter-row" role="group" aria-label="Training and sorting">
+              <div class="segmented" id="eduFilters" role="group" aria-label="Training time"></div>
+              <label class="toggle"><input type="checkbox" id="gemsOnly"> Hidden gems only</label>
+              <label class="toggle toggle--local"><input type="checkbox" id="localOnly"> Hiring in Forsyth only</label>
+              <label class="toggle toggle--hd"><input type="checkbox" id="hdOnly"> GA High-Demand only</label>
+              <label class="select">
+                <span class="sr-only">Sort</span>
+                <select id="sort">
+                  <option value="az">Sort: A–Z</option>
+                  <option value="pay">Sort: Highest pay</option>
+                  <option value="fast">Sort: Fastest to start</option>
+                </select>
+              </label>
+            </div>
+          </details>
         </div>
 
-        <div class="career-grid" id="careerGrid"></div>
+        <div id="careerGrid" aria-live="polite"></div>
       </div>
     </section>
 
