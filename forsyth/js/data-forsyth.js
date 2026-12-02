@@ -3808,7 +3808,7 @@ window.FOCO = {
      {
       "name": "Precision Machining & Manufacturing",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/building-electrical-manufacturing/precision-machining-and-manufacturing/",
       "careers": [
        "cnc",
        "qualitytech"
@@ -3826,7 +3826,7 @@ window.FOCO = {
      {
       "name": "Electrical Systems Technology",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/building-electrical-manufacturing/electrical-systems-technology/",
       "careers": [
        "mechatronics",
        "automationtech"
@@ -3851,7 +3851,7 @@ window.FOCO = {
      {
       "name": "Building Automation Systems",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/building-electrical-manufacturing/building-automation-systems/",
       "careers": [
        "automationtech",
        "mechatronics"
@@ -4364,7 +4364,7 @@ window.FOCO = {
      {
       "name": "Dental Hygiene & Dental Assisting",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/healthcare/dental-assisting/",
       "careers": [
        "dentalhyg"
       ]
@@ -4380,7 +4380,7 @@ window.FOCO = {
      {
       "name": "Radiologic Technology / CT",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/healthcare/radiologic-technology/",
       "careers": [
        "radtech"
       ]
@@ -4388,7 +4388,7 @@ window.FOCO = {
      {
       "name": "Physical Therapist Assistant (A.A.S.)",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/healthcare/physical-therapist-assistant/",
       "careers": [
        "medassist"
       ]
@@ -4396,7 +4396,7 @@ window.FOCO = {
      {
       "name": "EMS Education",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/healthcare/ems-education/",
       "careers": [
        "paramedic"
       ]
@@ -4404,7 +4404,7 @@ window.FOCO = {
      {
       "name": "Health Information Management",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/healthcare/health-information-management-technology/",
       "careers": [
        "medassist"
       ]
@@ -4915,7 +4915,7 @@ window.FOCO = {
      {
       "name": "Phlebotomy",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/healthcare/phlebotomy-technician/",
       "careers": [
        "phlebotomist"
       ]
@@ -5123,7 +5123,7 @@ window.FOCO = {
      {
       "name": "Business Management (A.A.S.)",
       "desc": "Practical management training covering operations, HR, and finance — ready for supervisory roles in two years.",
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/business/business-management/",
       "careers": [
        "opsmgr",
        "hrspecialist"
@@ -5132,7 +5132,7 @@ window.FOCO = {
      {
       "name": "Accounting Technology",
       "desc": null,
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/business/accounting/",
       "careers": [
        "financialadvisor"
       ]
@@ -5140,7 +5140,7 @@ window.FOCO = {
      {
       "name": "Digital Marketing Certificate",
       "desc": "A fast-track credential for launching careers in social media, SEO, content, and digital advertising.",
-      "url": null,
+      "url": "https://careertraining.laniertech.edu/training-programs/digital-marketing-strategist/",
       "careers": [
        "marketing"
       ]
@@ -5148,7 +5148,7 @@ window.FOCO = {
      {
       "name": "Project Management Certificate",
       "desc": null,
-      "url": null,
+      "url": "https://careertraining.laniertech.edu/business-project-management-programs/",
       "careers": [
        "projectmgr"
       ]
@@ -5766,7 +5766,7 @@ window.FOCO = {
      {
       "name": "Computer Information Systems",
       "desc": "Hands-on preparation for IT support, networking, and systems administration roles.",
-      "url": null,
+      "url": "https://www.laniertech.edu/programs/cyber-computer-related/computer-information-systems/",
       "careers": [
        "itsupport",
        "networkadmin"
@@ -5783,7 +5783,7 @@ window.FOCO = {
      {
       "name": "Cybersecurity (A.A.S.)",
       "desc": "Hands-on training to protect systems, detect threats, and respond to cyberattacks.",
-      "url": null,
+      "url": "https://careertraining.laniertech.edu/information-technology-cybersecurity-programs/",
       "careers": [
        "cyberanalyst"
       ]
@@ -5791,7 +5791,7 @@ window.FOCO = {
      {
       "name": "Web Development Certificate",
       "desc": null,
-      "url": null,
+      "url": "https://careertraining.laniertech.edu/training-programs/web-design-professional/",
       "careers": [
        "softwaredev",
        "uxdesigner"
