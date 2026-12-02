@@ -352,10 +352,11 @@
           const u = USG_PROGRAMS[ind.id];
           const pub = u.colleges.filter((c) => c.group === "usg");
           const n = pub.reduce((a, c) => a + c.programs.length, 0);
-          const priv = u.colleges.length - pub.length;
+          const priv = u.colleges.filter((c) => c.group === "private").length;
+          const other = u.colleges.filter((c) => c.group !== "usg" && c.group !== "private").map((c) => c.name);
           cols.push(`<div class="edu-panel__col">
             <h3>University System of Georgia</h3>
-            <p>${pub.length} public universities and colleges offer ${n} ${esc(ind.name.toLowerCase())} programs${priv ? `, plus ${priv} private colleges in Georgia` : ""}.</p>
+            <p>${pub.length} public universities and colleges offer ${n} ${esc(ind.name.toLowerCase())} programs${priv ? `, plus ${priv} private colleges in Georgia${other.length ? ` and ${esc(other.join(", "))}` : ""}` : ""}.</p>
             <p class="edu-panel__action"><button class="pill pill--blue pill--lg" type="button" data-programs="usg" data-ind="${ind.id}">Explore university programs ›</button></p>
           </div>`);
         }
@@ -426,6 +427,18 @@
         ["Nutrition", ["nutrition", "dietetic", "food"]],
         ["Communication sciences", ["communication", "speech", "audiolog", "hearing"]],
         ["Pre-professional", ["pre-"]]
+      ], mfg: [
+        ["Engineering", ["engineering"]],
+        ["Engineering technology", ["engineering technology", "technology", "technician"]],
+        ["Robotics & mechatronics", ["robot", "mechatronic", "automation"]],
+        ["Supply chain & logistics", ["supply chain", "logistic", "operations"]],
+        ["Chemistry & materials", ["chemi", "materials"]],
+        ["Physics & math", ["physic", "math", "statistic", "computational"]],
+        ["Design & fabrication", ["design", "fabrication", "furniture", "building information"]],
+        ["Business & management", ["management", "business", "economics", "accounting", "workforce", "six sigma"]],
+        ["Aviation & aerospace", ["aero", "aviation", "aircraft"]],
+        ["Agriculture & food", ["agricultur", "food", "poultry", "turfgrass", "horticulture"]],
+        ["Transfer pathways", ["pathway", "transfer", "dual degree", "dual-degree", "pre-engineering", "repp"]]
       ] }
     }
   };
@@ -461,7 +474,7 @@
     let lastGroup = null;
     $("#tcsgList").innerHTML = cols.map((c, i) => {
       const head = data.groups && c.group !== lastGroup
-        ? `<h3 class="prog-group">${esc(data.groups[c.group] || c.group)}</h3>${c.group === "private" ? `<p class="prog-group-note">Not part of the University System of Georgia. Tuition and HOPE amounts differ, so check with each school.</p>` : ""}`
+        ? `<h3 class="prog-group">${esc(data.groups[c.group] || c.group)}</h3>${c.group === "private" ? `<p class="prog-group-note">Not part of the University System of Georgia. Tuition and HOPE amounts differ, so check with each school.</p>` : c.group === "other" ? `<p class="prog-group-note">State-supported, but not part of the University System of Georgia.</p>` : ""}`
         : "";
       lastGroup = c.group;
       return `${head}
@@ -489,7 +502,7 @@
       <p class="dlg-sector">${esc(list.kicker)}</p>
       <h2 class="dlg-title" id="tcsgTitle">${esc(list.title(ind))}</h2>
       <p class="dlg-summary">${esc(list.summary(ind))}</p>
-      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like “nursing” or “therapy”" autocomplete="off"></label>
+      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? "“mechanical” or “supply chain”" : "“nursing” or “therapy”"}" autocomplete="off"></label>
       <div class="filter-row tcsg-filters" role="group" aria-label="Program types">
         <button class="chip is-on" type="button" data-prog-filter="">All programs</button>
         ${(list.filters[indId] || []).map(([label]) => `<button class="chip" type="button" data-prog-filter="${esc(label)}">${esc(label)}</button>`).join("")}

@@ -3776,7 +3776,7 @@ window.FOCO = {
     "Log preventive maintenance"
    ],
    "tcsg": "Industrial Maintenance certificates",
-    "also": [
+   "also": [
     "maintenancetech",
     "indelecrepair"
    ],
@@ -3804,7 +3804,7 @@ window.FOCO = {
     "Check work for quality"
    ],
    "tcsg": "Manufacturing certificates (Georgia Quick Start training)",
-    "also": [
+   "also": [
     "qualitytech",
     "welder",
     "cnc"
@@ -3832,7 +3832,7 @@ window.FOCO = {
     "Measure parts for accuracy"
    ],
    "tcsg": "Machine Tool Technology certificates",
-    "also": [
+   "also": [
     "cnc",
     "multimachine",
     "qualitytech"
@@ -3860,7 +3860,7 @@ window.FOCO = {
     "Inspect finished lengths"
    ],
    "tcsg": "Manufacturing certificates",
-    "also": [
+   "also": [
     "moldoperator",
     "pressoperator"
    ],
@@ -3887,7 +3887,7 @@ window.FOCO = {
     "Trim and check parts"
    ],
    "tcsg": "Manufacturing certificates",
-    "also": [
+   "also": [
     "extruder",
     "pressoperator"
    ],
@@ -3914,7 +3914,7 @@ window.FOCO = {
     "Measure parts with gauges"
    ],
    "tcsg": "Machine Tool Technology",
-    "also": [
+   "also": [
     "cnc",
     "pressoperator"
    ],
@@ -3941,7 +3941,7 @@ window.FOCO = {
     "Follow safety procedures"
    ],
    "tcsg": "Chemical / process technology certificates",
-    "also": [
+   "also": [
     "mixoperator",
     "qualitytech",
     "chemeng"
@@ -3969,7 +3969,7 @@ window.FOCO = {
     "Record batch results"
    ],
    "tcsg": "Manufacturing certificates",
-    "also": [
+   "also": [
     "chemoperator",
     "packaging"
    ],
@@ -3996,7 +3996,7 @@ window.FOCO = {
     "Check cuts for quality"
    ],
    "tcsg": "Manufacturing certificates",
-    "also": [
+   "also": [
     "papergoods",
     "packaging"
    ],
@@ -4023,7 +4023,7 @@ window.FOCO = {
     "Check labels and seals"
    ],
    "tcsg": "Manufacturing certificates (Georgia Quick Start training)",
-    "also": [
+   "also": [
     "mixoperator",
     "assembler"
    ],
@@ -4050,7 +4050,7 @@ window.FOCO = {
     "Change rolls and settings"
    ],
    "tcsg": "Manufacturing certificates",
-    "also": [
+   "also": [
     "cutoperator",
     "packaging"
    ],
@@ -11080,6 +11080,1419 @@ window.FOCO = {
      "miles": 100,
      "logo": "img/logos/mercer-university.png",
      "logoSource": "https://commons.wikimedia.org/wiki/File:Mercer_University_logo.png"
+    }
+   ]
+  },
+  "mfg": {
+   "source": "Georgia college and university advanced manufacturing programs list",
+   "note": "Program names are links to each school's website; check there for current details. Distances are straight-line miles from the center of Forsyth County to each school's closest campus.",
+   "groups": {
+    "usg": "University System of Georgia",
+    "private": "Private colleges & universities in Georgia",
+    "other": "Other Georgia colleges"
+   },
+   "colleges": [
+    {
+     "name": "University of North Georgia",
+     "programs": [
+      {
+       "name": "Chemical Engineering Dual Degree (B.S.)",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Digital Design & Fabrication Certificate",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Digital Design & Fabrication Minor",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Engineering Pathway",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Engineering Technology Pathway",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Mathematics and Engineering Dual Degree (B.S.)",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Physics/Engineering Dual Degree (B.S.)",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Physics (B.S.)",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Physics with Computational Physics Concentration (B.S.)",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Physics with Astrophysics Concentration (B.S.)",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Chemistry (B.S.)",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Chemistry Major with a Chemical Physics Concentration (B.S.)",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Environmental, Earth & World Studies, and Spatial Science & Engineering Pathway",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Physical Therapy (DPT)",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Agriculture Pathway",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Agriculture-Poultry Science Pathway",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Poultry Science Business Certificate",
+       "url": "https://ung.edu/degrees/index.php"
+      },
+      {
+       "name": "Agriculture Education (BSEd)",
+       "url": "https://ung.edu/degrees/index.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://ung.edu",
+     "nearestCampus": "Cumming",
+     "miles": 2,
+     "logo": "img/logos/ung.png",
+     "logoFill": true
+    },
+    {
+     "name": "Georgia State University",
+     "programs": [
+      {
+       "name": "Engineering Pathway (A.S.)",
+       "url": "https://admissions.gsu.edu/program/engineering-as/?utm_source=gsu-intelligence-search&utm_medium=search-only-embed&utm_campaign=ug-admissions&utm_content=result"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gsu.edu",
+     "nearestCampus": "Alpharetta",
+     "miles": 14,
+     "short": "GSU",
+     "logo": "img/logos/georgia-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_State_University_Logo.svg"
+    },
+    {
+     "name": "Georgia Gwinnett College",
+     "programs": [
+      {
+       "name": "Regents' Engineering Pathway (REPP, Pre-Engineering)",
+       "url": "https://www.ggc.edu/academics/regents-engineering-pathway"
+      },
+      {
+       "name": "Intelligent Robotics Systems",
+       "url": "https://www.ggc.edu/academics/intelligent-robotics-systems-ksu"
+      },
+      {
+       "name": "Supply Chain Analytics",
+       "url": "https://www.ggc.edu/academics/supply-chain-analytics-csu"
+      },
+      {
+       "name": "Physics (Minor)",
+       "url": "https://catalog.ggc.edu/preview_program.php?catoid=55&poid=2402&_gl=1*1v39u3k*_ga*MTI3NTY4MDg1OC4xNzkwOTU4NjQw*_ga_E559LJ4MFH*czE3OTI3ODU2NDkkbzIkZzEkdDE3OTI3ODYxODkkajU0JGwwJGgw&_ga=2.206555924.646473437.1792785650-1275680858.1790958640"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.ggc.edu",
+     "nearestCampus": "Lawrenceville",
+     "miles": 18,
+     "logo": "img/logos/georgia-gwinnett-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Georgia_Gwinnett_College_logo.png"
+    },
+    {
+     "name": "Kennesaw State University",
+     "programs": [
+      {
+       "name": "Aerospace Engineering (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/aerospace-engineering.php"
+      },
+      {
+       "name": "Electrical Engineering (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/electrical-engineering.php"
+      },
+      {
+       "name": "Electrical Engineering Technology (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/electrical-engineering-technology.php"
+      },
+      {
+       "name": "Industrial and Systems Engineering (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/industrial-systems-engineering.php"
+      },
+      {
+       "name": "Mechanical Engineering (BS)",
+       "url": "https://www.kennesaw.edu/spceet/academics/mechanical-engineering"
+      },
+      {
+       "name": "Mechanical Engineering Technology (BS)",
+       "url": "https://kennesaw.edu/degrees-programs/bachelor-degrees/mechanical-engineering-technology.php"
+      },
+      {
+       "name": "Mechatronics Engineering (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/mechatronics-engineering.php"
+      },
+      {
+       "name": "Chemistry (BS)",
+       "url": "https://www.kennesaw.edu/bachelor-degrees/chemistry"
+      },
+      {
+       "name": "Physics (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/physics.php"
+      },
+      {
+       "name": "Electrical and Computer Engineering (MS)",
+       "url": "https://kennesaw.edu/degrees-programs/master-degrees/electrical-computer-engineering.php"
+      },
+      {
+       "name": "Systems Engineering (MS)",
+       "url": "https://campus.kennesaw.edu/colleges-departments/spceet/degrees-programs/graduate/ms-systems-engineering/index.php"
+      },
+      {
+       "name": "Chemical Sciences (MS)",
+       "url": "https://www.kennesaw.edu/master-degrees/chemical-sciences/"
+      },
+      {
+       "name": "Intelligent Robotic Systems (MS)",
+       "url": "https://www.kennesaw.edu/master-degrees/robotics"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.kennesaw.edu",
+     "nearestCampus": "Kennesaw",
+     "miles": 29,
+     "logo": "img/logos/kennesaw-state-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Kennesaw_State_University.svg"
+    },
+    {
+     "name": "Georgia Highlands College",
+     "programs": [
+      {
+       "name": "Building Information Modeling Management (B.S.)",
+       "url": "https://www.highlands.edu/academic-programs/bachelor-science-building-information-modeling-management"
+      },
+      {
+       "name": "Engineering Pathway (A.S.)",
+       "url": "https://www.highlands.edu/areas-of-study/pre-engineering-program/"
+      },
+      {
+       "name": "Logistics and Supply Chain Management (B.B.A.)",
+       "url": "https://www.highlands.edu/areas-of-study/logistics-and-supply-chain-management/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.highlands.edu",
+     "nearestCampus": "Marietta",
+     "miles": 29,
+     "logo": "img/logos/georgia-highlands-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Highlands_College_wordmark.png"
+    },
+    {
+     "name": "Georgia Institute of Technology",
+     "programs": [
+      {
+       "name": "Aerospace Engineering (BS) · Aerospace Engineering (MS) · Aerospace Engineering (PhD)",
+       "url": "https://catalog.gatech.edu/programs/aerospace-engineering-bs/"
+      },
+      {
+       "name": "Applied Systems Engineering (Professional Master’s, PMASE)",
+       "url": "https://pe.gatech.edu/degrees/pmase"
+      },
+      {
+       "name": "Chemical and Biomolecular Engineering (BS)",
+       "url": "https://catalog.gatech.edu/colleges/coe/chemical-biomolecular-engineering/ugrad"
+      },
+      {
+       "name": "Chemical Engineering (MS and PhD)",
+       "url": "https://grad.gatech.edu/degree-programs/chemical-and-biomolecular-engineering"
+      },
+      {
+       "name": "Electrical Engineering (BS)",
+       "url": "https://catalog.gatech.edu/programs/electrical-engineering-bs/"
+      },
+      {
+       "name": "Electrical and Computer Engineering (MS) · Electrical and Computer Engineering (PhD)",
+       "url": "https://catalog.gatech.edu/programs/electrical-computer-engineering-ms/"
+      },
+      {
+       "name": "Energy Systems (Minor)",
+       "url": "https://www.ae.gatech.edu/energy-systems-minor"
+      },
+      {
+       "name": "Engineering Science and Mechanics (MS) · Engineering Science and Mechanics (PhD)",
+       "url": "https://catalog.gatech.edu/programs/engineering-science-mechanics-ms/"
+      },
+      {
+       "name": "Industrial Design (BSID and MID)",
+       "url": "https://id.gatech.edu/academics"
+      },
+      {
+       "name": "Industrial Engineering (MS)",
+       "url": "https://www.gatech.edu/academics/degrees/masters/industrial-engineering-ms"
+      },
+      {
+       "name": "Materials Science and Engineering (BS) · Materials Science and Engineering (MS) · Materials Science and Engineering (PhD)",
+       "url": "https://catalog.gatech.edu/programs/materials-science-bs/"
+      },
+      {
+       "name": "Mechanical Engineering (BS) · Mechanical Engineering (MS) · Mechanical Engineering (PhD)",
+       "url": "https://www.me.gatech.edu/undergraduate-program"
+      },
+      {
+       "name": "Nuclear and Radiological Engineering (BS)",
+       "url": "https://catalog.gatech.edu/programs/nuclear-radiological-bs"
+      },
+      {
+       "name": "Nuclear Engineering (MS) · Nuclear Engineering (PhD)",
+       "url": "https://catalog.gatech.edu/programs/nuclear-engineering-ms/"
+      },
+      {
+       "name": "Robotics (MS) · Robotics (PhD)",
+       "url": "https://catalog.gatech.edu/programs/robotics-ms/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gatech.edu",
+     "nearestCampus": "Atlanta",
+     "miles": 35,
+     "short": "GT",
+     "logo": "img/logos/georgia-institute-of-technology.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Tech_logo_2021.svg"
+    },
+    {
+     "name": "Atlanta Metropolitan State College",
+     "programs": [
+      {
+       "name": "Engineering Transfer (A.S. Pathway)",
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
+      },
+      {
+       "name": "Business Management (Certificate)",
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.atlm.edu",
+     "nearestCampus": "Atlanta",
+     "miles": 39,
+     "logo": "img/logos/atlanta-metropolitan.png"
+    },
+    {
+     "name": "Clayton State University",
+     "programs": [
+      {
+       "name": "Supply Chain Management (BBA)",
+       "url": "https://catalog.clayton.edu/academic-catalog/graduate-studies/supply-chain-management-post-masters-certificate/"
+      },
+      {
+       "name": "BBA in Marketing with MSSCA",
+       "url": "https://catalog.clayton.edu/academic-catalog/business/management-marketing-supply-chain/marketing-bba/"
+      },
+      {
+       "name": "Master of Science in Supply Chain Analytics",
+       "url": "https://catalog.clayton.edu/academic-catalog/graduate-studies/supply-chain-analytics-ms/"
+      },
+      {
+       "name": "Chemistry + Chemical Engineering Dual Program",
+       "url": "https://catalog.clayton.edu/academic-catalog/arts-sciences/chemistry-physics/chemistry-chemical-engineering-dual-program/"
+      },
+      {
+       "name": "Engineering Dual Degree Options",
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/pathways-engineering/dual-degree-options/"
+      },
+      {
+       "name": "Interdisciplinary Studies, Pre-Engineering Concentration (AS)",
+       "url": "https://catalog.clayton.edu/academic-catalog/arts-sciences/interdisciplinary-studies/interdisciplinary-studies-as/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.clayton.edu",
+     "nearestCampus": "Morrow",
+     "miles": 46,
+     "short": "CLSU",
+     "logo": "img/logos/clayton-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Clayton_state_university_textlogo.png"
+    },
+    {
+     "name": "University of Georgia",
+     "programs": [
+      {
+       "name": "Chemistry",
+       "url": "https://chem.franklin.uga.edu/majors-degrees/content/chemistry-bs"
+      },
+      {
+       "name": "Physics",
+       "url": "https://phys.franklin.uga.edu/majors-degrees/content/physics-bs"
+      },
+      {
+       "name": "Mathematics",
+       "url": "https://math.franklin.uga.edu/majors-degrees/content/mathematics-bs"
+      },
+      {
+       "name": "Statistics",
+       "url": "https://stat.franklin.uga.edu/majors-degrees/content/statistics-bs"
+      },
+      {
+       "name": "Applied Mathematical Science",
+       "url": "https://math.franklin.uga.edu/master-applied-mathematical-sciences-mams"
+      },
+      {
+       "name": "Landscape Architecture",
+       "url": "https://ced.uga.edu/programs/undergraduate/about/"
+      },
+      {
+       "name": "Furnishings and Interiors",
+       "url": "https://www.fcs.uga.edu/tmi/furnishings-and-interiors"
+      },
+      {
+       "name": "Fashion Merchandising — Product Development and Design",
+       "url": "https://www.fcs.uga.edu/tmi/product-development-and-design"
+      },
+      {
+       "name": "Food Science",
+       "url": "https://www.caes.uga.edu/students/undergraduate-programs/majors/food-science.html"
+      },
+      {
+       "name": "Horticulture",
+       "url": "https://www.caes.uga.edu/students/undergraduate-programs/majors/horticulture.html"
+      },
+      {
+       "name": "Turfgrass Management",
+       "url": "https://www.caes.uga.edu/students/undergraduate-programs/majors/turfgrass-management.html"
+      },
+      {
+       "name": "Agricultural and Applied Economics",
+       "url": "https://www.caes.uga.edu/students/undergraduate-programs/majors/agricultural-applied-economics.html"
+      },
+      {
+       "name": "Agriscience and Environmental Systems",
+       "url": "https://www.caes.uga.edu/students/undergraduate-programs/majors/agriscience-environmental-systems.html"
+      },
+      {
+       "name": "Environmental Resource Science",
+       "url": "https://www.caes.uga.edu/students/undergraduate-programs/majors/environmental-resource-science.html"
+      },
+      {
+       "name": "Water and Soil Resources",
+       "url": "https://career.uga.edu/wcidwami/water_and_soil_resources"
+      },
+      {
+       "name": "Biochemical Engineering",
+       "url": "https://engineering.uga.edu/degree/bs-biochemical-engineering/"
+      },
+      {
+       "name": "Biological Engineering",
+       "url": "https://engineering.uga.edu/degree/bs-biological-engineering/"
+      },
+      {
+       "name": "Civil Engineering",
+       "url": "https://engineering.uga.edu/degree/bs-civil-engineering/"
+      },
+      {
+       "name": "Computer Systems Engineering",
+       "url": "https://engineering.uga.edu/degree/bs-computer-systems-engineering/"
+      },
+      {
+       "name": "Electrical and Electronics Engineering",
+       "url": "https://engineering.uga.edu/degree/bs-electrical-electronics-engineering/"
+      },
+      {
+       "name": "Environmental Engineering",
+       "url": "https://engineering.uga.edu/degree/bs-environmental-engineering/"
+      },
+      {
+       "name": "Mechanical Engineering",
+       "url": "https://engineering.uga.edu/degree/bs-mechanical-engineering/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.uga.edu",
+     "nearestCampus": "Athens",
+     "miles": 47,
+     "short": "UGA",
+     "logo": "img/logos/university-of-georgia.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:University_of_Georgia_logo.svg"
+    },
+    {
+     "name": "Dalton State College",
+     "programs": [
+      {
+       "name": "Engineering Technology (BAS)",
+       "url": "https://www.daltonstate.edu/program/engineering-technology-bas/"
+      },
+      {
+       "name": "Chemistry (BS), Industrial Chemistry concentration",
+       "url": "https://www.daltonstate.edu/program/chemistry-bs/"
+      },
+      {
+       "name": "General Studies (AS), Physics/Pre-Engineering Pathway (REPP)",
+       "url": "https://www.daltonstate.edu/program/general-studies-as-physics-pre-engineering-pathway-repp/"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://www.daltonstate.edu/program/management-bba/"
+      },
+      {
+       "name": "Logistics & Supply Chain Management (Minor)",
+       "url": "https://www.daltonstate.edu/program/logistics-minor/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.daltonstate.edu",
+     "nearestCampus": "Dalton",
+     "miles": 60,
+     "logo": "img/logos/dalton-state-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Dalton_State_College_logo.png"
+    },
+    {
+     "name": "University of West Georgia",
+     "programs": [
+      {
+       "name": "Supply Chain Management (Nexus Degree)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=764"
+      },
+      {
+       "name": "Mathematics — Applied Statistics and Data Analytics Track",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=798"
+      },
+      {
+       "name": "Physics/Engineering Dual Degree",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=262"
+      },
+      {
+       "name": "Chemistry — ACS Track (B.S.)",
+       "url": "https://www.westga.edu/directories/program_details.php?program_id=230"
+      },
+      {
+       "name": "Computing (B.S.)",
+       "url": "https://www.westga.edu/academics/cmcs/computing-and-math/computing/bs-computing.php"
+      },
+      {
+       "name": "Data Intelligence & Business Analytics (B.B.A.)",
+       "url": "https://www.westga.edu/academics/business/economics/intelligence-business-analytics-degree.php"
+      },
+      {
+       "name": "Mathematics (B.S.)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=36"
+      },
+      {
+       "name": "Physics (B.S.)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=37"
+      },
+      {
+       "name": "Supply Chain Management (B.B.A.)",
+       "url": "https://www.westga.edu/academics/business/management/supply-chain-management.php"
+      },
+      {
+       "name": "Management Information Systems (B.B.A.)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=20"
+      },
+      {
+       "name": "Economics (B.B.A. / B.S.)",
+       "url": "https://www2.westga.edu/academics/business/economics/academic_programs.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.westga.edu",
+     "nearestCampus": "Newnan",
+     "miles": 70,
+     "logo": "img/logos/university-of-west-georgia.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:UWG_Shield_Logo.png"
+    },
+    {
+     "name": "Gordon State College",
+     "programs": [
+      {
+       "name": "Engineering (A.S.)",
+       "url": "https://www.gordonstate.edu/academics/majors-and-programs/associate-of-science/engineering/index.html"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gordonstate.edu",
+     "nearestCampus": "Barnesville",
+     "miles": 81,
+     "logo": "img/logos/gordon-state-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Gordanstatelogo.svg"
+    },
+    {
+     "name": "Georgia College & State University",
+     "programs": [
+      {
+       "name": "Chemistry (B.S.), Industrial Chemistry concentration",
+       "url": "https://www.gcsu.edu/artsandsciences/chemphysmath/chemistry-bs"
+      },
+      {
+       "name": "Physics (B.S.; Minor)",
+       "url": "https://www.gcsu.edu/artsandsciences/chemphysmath/physics-bs"
+      },
+      {
+       "name": "Management (B.B.A.; Minor; Minor for non-business majors)",
+       "url": "https://www.gcsu.edu/business/mml/bba-management"
+      },
+      {
+       "name": "Logistics (Minor)",
+       "url": "https://www.gcsu.edu/business/mml/logistics-minor"
+      },
+      {
+       "name": "Accounting (B.B.A.)",
+       "url": "https://www.gcsu.edu/business/accounting/bba-accounting"
+      },
+      {
+       "name": "Economics (B.S.; Minor)",
+       "url": "https://www.gcsu.edu/business/economics/minor-economics"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gcsu.edu",
+     "nearestCampus": "Milledgeville",
+     "miles": 94,
+     "logo": "img/logos/georgia-college-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_College_Seal_(Updated).png"
+    },
+    {
+     "name": "Middle Georgia State University",
+     "programs": [
+      {
+       "name": "Aircraft Structural Technology (A.A.S.)",
+       "url": "https://mga.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/programs/school-of-aviation/department-of-aviation-maintenance-and-structural-technology/aircraft-structural-technology-a-a-s/"
+      },
+      {
+       "name": "Aviation Maintenance Technology (A.A.S.)",
+       "url": "https://mga.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/programs/school-of-aviation/department-of-aviation-maintenance-and-structural-technology/aviation-maintenance-technology-a-a-s-a-m-t/"
+      },
+      {
+       "name": "Aviation Science and Management (B.S.), Management concentration",
+       "url": "https://www.mga.edu/programs/aviation-science-management-bs.php"
+      },
+      {
+       "name": "Technical Management (B.A.S.), Aviation Management concentration",
+       "url": "https://mga.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/programs/school-of-aviation/department-of-aviation-science-and-management/technical-management-bas-formerly-business-management/"
+      },
+      {
+       "name": "Engineering Studies (Transfer Pathway)",
+       "url": "https://mga.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/programs/school-of-computing/department-of-natural-sciences/engineering-studies"
+      },
+      {
+       "name": "Business Administration (B.S.), Management and Supply Chain and Logistics Management concentrations",
+       "url": "https://www.mga.edu/programs/business-administration-bs.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.mga.edu",
+     "nearestCampus": "Macon",
+     "miles": 100,
+     "short": "MGA",
+     "logo": "img/logos/middle-georgia-state-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Middle_Georgia_State_University_logo.png"
+    },
+    {
+     "name": "Fort Valley State University",
+     "programs": [
+      {
+       "name": "Agriculture Engineering Technology",
+       "url": "https://www.fvsu.edu/academics/agricultural-engineering-technology-degree"
+      },
+      {
+       "name": "Electronics Engineering Technology",
+       "url": "https://www.fvsu.edu/academics/electronic-engineering-technology-degree"
+      },
+      {
+       "name": "Nuclear Science Engineering (Minor)",
+       "url": "https://www.fvsu.edu/academics/nuclear-science-engineering-minor-program"
+      },
+      {
+       "name": "Supply Chain and Logistics Management (Bachelors)",
+       "url": "https://www.fvsu.edu/academics/supply-chain-logistics-management"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.fvsu.edu",
+     "nearestCampus": "Fort Valley",
+     "miles": 117,
+     "logo": "img/logos/fort-valley-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Fortvalley_state_univ_logo.png"
+    },
+    {
+     "name": "Columbus State University",
+     "programs": [
+      {
+       "name": "Robotics (Cert.; B.S.; B.S. + M.S.; M.S.; Minor)",
+       "url": "https://www.columbusstate.edu/degrees-and-programs/robotics-engineering-bs-and-ms.php"
+      },
+      {
+       "name": "Engineering (Minor)",
+       "url": "https://www.columbusstate.edu/degrees-and-programs/electrical-engineering-minor.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.columbusstate.edu",
+     "nearestCampus": "Columbus",
+     "miles": 128,
+     "short": "CSU",
+     "logo": "img/logos/columbus-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Columbus_st_univ_simplelogo.png"
+    },
+    {
+     "name": "Augusta University",
+     "programs": [
+      {
+       "name": "Biomedical Systems Engineering (BS)",
+       "url": "https://www.augusta.edu/programs/biomedical-systems-engineering-bs.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.augusta.edu",
+     "nearestCampus": "Augusta",
+     "miles": 133,
+     "logo": "img/logos/augusta-university.png"
+    },
+    {
+     "name": "Georgia Southwestern State University",
+     "programs": [
+      {
+       "name": "Regents’ Engineering Pathway (REPP, Pre-Engineering)",
+       "url": "https://www.gsw.edu/arts-and-sciences/chemistry-geology-physics/repp"
+      },
+      {
+       "name": "Mathematics (B.S.), Computational Science & Engineering concentration",
+       "url": "https://www.gsw.edu/arts-and-sciences/mathematics/math"
+      },
+      {
+       "name": "Chemistry (B.S.), Professional concentration",
+       "url": "https://www.gsw.edu/arts-and-sciences/chemistry-geology-physics/chemistry"
+      },
+      {
+       "name": "Management (B.B.A.)",
+       "url": "https://www.gsw.edu/college-of-business-and-computing/management"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gsw.edu",
+     "nearestCampus": "Americus",
+     "miles": 150,
+     "short": "GSW",
+     "logo": "img/logos/georgia-southwestern-state-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:GASouthwesternU_seal.png"
+    },
+    {
+     "name": "Georgia Southern University",
+     "programs": [
+      {
+       "name": "Manufacturing Engineering",
+       "url": "https://www.georgiasouthern.edu/degrees/bs-in-manufacturing-engineering"
+      },
+      {
+       "name": "Mechanical Engineering",
+       "url": "https://www.georgiasouthern.edu/degrees/bs-in-mechanical-engineering"
+      },
+      {
+       "name": "Electrical Engineering",
+       "url": "https://www.georgiasouthern.edu/degrees/bs-electrical-engineering"
+      },
+      {
+       "name": "Electrical and Computer Engineering",
+       "url": "https://www.georgiasouthern.edu/degrees/masters-in-electrical-and-computer-engineering"
+      },
+      {
+       "name": "Materials Science",
+       "url": "https://www.georgiasouthern.edu/degrees/phd-in-materials-science"
+      },
+      {
+       "name": "Engineering",
+       "url": "https://www.georgiasouthern.edu/degrees/bs-in-civil-engineering"
+      },
+      {
+       "name": "Applied Physical Science",
+       "url": "https://www.georgiasouthern.edu/degrees/masters-in-applied-physical-science"
+      },
+      {
+       "name": "Supply Chain Management",
+       "url": "https://www.georgiasouthern.edu/degrees/bba-supply-chain-management"
+      },
+      {
+       "name": "Logistics and Supply Chain Management",
+       "url": "https://www.georgiasouthern.edu/degrees/masters-in-logistics-and-supply-chain-management"
+      },
+      {
+       "name": "Operations and Supply Chain Management",
+       "url": "https://www.georgiasouthern.edu/degrees/graduate-certificate-in-operations-supply-management-online"
+      },
+      {
+       "name": "Logistics and Transportation",
+       "url": "https://www.georgiasouthern.edu/degrees/graduate-certificate-in-logistics-transportation-online"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.georgiasouthern.edu",
+     "nearestCampus": "Swainsboro",
+     "miles": 152,
+     "short": "GS",
+     "logo": "img/logos/georgia-southern-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Georgia_Southern_University_logo.svg"
+    },
+    {
+     "name": "Albany State University",
+     "programs": [
+      {
+       "name": "Supply Chain and Logistics Management (Bachelor’s)",
+       "url": "https://catalog.asurams.edu/undergraduate/professional-studies/business/bs-supply-chain-logistics-management/"
+      },
+      {
+       "name": "Six Sigma Quality Management (Graduate Certificate)",
+       "url": "https://www.asurams.edu/academic-affairs/college-of-business-education-professional-studies/business-division/postbaccalaureat.php"
+      },
+      {
+       "name": "Supply Chain Analytics (Graduate Certificate)",
+       "url": "https://www.asurams.edu/academic-affairs/college-of-business-education-professional-studies/business-division/postbaccalaureat.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.asurams.edu",
+     "nearestCampus": "Albany",
+     "miles": 184,
+     "logo": "img/logos/albany-state.png"
+    },
+    {
+     "name": "Abraham Baldwin Agricultural College",
+     "programs": [
+      {
+       "name": "Agricultural Technology Management (BS; Minor)",
+       "url": "https://www.abac.edu/programs/school-agriculture-natural-resources/minor-agricultural-technology-management.html"
+      },
+      {
+       "name": "Turfgrass Equipment Technician (Certificate)",
+       "url": "https://www.abac.edu/programs/school-agriculture-natural-resources/certificate-turfgrass-equipment-technician.html"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.abac.edu",
+     "nearestCampus": "Tifton",
+     "miles": 193,
+     "logo": "img/logos/abac.png"
+    },
+    {
+     "name": "South Georgia State College",
+     "programs": [
+      {
+       "name": "Logistics (A.S.)",
+       "url": "https://www.sgsc.edu/academics/logistics"
+      },
+      {
+       "name": "Physics (A.S.)",
+       "url": "https://www.sgsc.edu/academics/physics"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.sgsc.edu",
+     "nearestCampus": "Douglas",
+     "miles": 202,
+     "logo": "img/logos/south-georgia-state-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:SouthGeorgiaStateCollegeLogo.png"
+    },
+    {
+     "name": "Savannah State University",
+     "programs": [
+      {
+       "name": "Electrical Engineering Technology",
+       "url": "https://savannahstate.edu/programs/electrical-engineering-technology/"
+      },
+      {
+       "name": "Mechanical Engineering Technology",
+       "url": "https://savannahstate.edu/programs/mechanical-engineering/"
+      },
+      {
+       "name": "Technology",
+       "url": "https://savannahstate.edu/programs/technology/"
+      },
+      {
+       "name": "Chemistry (also supports life sciences)",
+       "url": "https://savannahstate.edu/programs/chemistry/"
+      },
+      {
+       "name": "Mathematics",
+       "url": "https://savannahstate.edu/programs/mathematics/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.savannahstate.edu",
+     "nearestCampus": "Savannah",
+     "miles": 234
+    },
+    {
+     "name": "Valdosta State University",
+     "programs": [
+      {
+       "name": "Engineering Technology, B.S.",
+       "url": "https://www.valdosta.edu/programs/bs-engineering-technology/"
+      },
+      {
+       "name": "Engineering Studies, A.S.",
+       "url": "https://www.valdosta.edu/programs/engineering-studies-transfer-programs/"
+      },
+      {
+       "name": "Chemistry, B.S.",
+       "url": "https://www.valdosta.edu/programs/bs-chemistry-acs/"
+      },
+      {
+       "name": "Workforce Education and Development, B.S.Ed.",
+       "url": "https://www.valdosta.edu/coe/aced/degree-programs/"
+      },
+      {
+       "name": "Office Administration and Technology, B.S.",
+       "url": "https://www.valdosta.edu/programs/b-s-degree-with-a-major-in-office-administration-and-technology/"
+      },
+      {
+       "name": "Data Science, B.S.",
+       "url": "https://www.valdosta.edu/programs/data-science-bsa/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.valdosta.edu",
+     "nearestCampus": "Valdosta",
+     "miles": 238,
+     "logo": "img/logos/valdosta-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Valdosta_university_logo.png"
+    },
+    {
+     "name": "College of Coastal Georgia",
+     "programs": [
+      {
+       "name": "General Business (BBA), Management concentration",
+       "url": "https://www.ccga.edu/academics/business/generalbusiness/"
+      },
+      {
+       "name": "Workforce Management and Leadership (BS), Technical and Industrial concentration",
+       "url": "https://www.ccga.edu/academics/business/workforcemanagement-and-leadership/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.ccga.edu",
+     "nearestCampus": "Brunswick",
+     "miles": 260,
+     "short": "CCGA",
+     "logo": "img/logos/college-of-coastal-georgia.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:College_of_Coastal_Georgia_(seal).png"
+    },
+    {
+     "name": "Brenau University",
+     "programs": [
+      {
+       "name": "Bachelor of Business Administration in Logistics & Supply Chain Management",
+       "url": "https://www.brenau.edu/programs/bba-logistics-supply-chain-management/"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.brenau.edu/",
+     "nearestCampus": "Gainesville",
+     "miles": 18,
+     "logo": "img/logos/brenau-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Brenau_University_logo.png"
+    },
+    {
+     "name": "Reinhardt University",
+     "programs": [
+      {
+       "name": "Supply Chain Management",
+       "url": "https://www.reinhardt.edu/?p=7738"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.reinhardt.edu/",
+     "nearestCampus": "Waleska",
+     "miles": 25
+    },
+    {
+     "name": "Oglethorpe University",
+     "programs": [
+      {
+       "name": "Engineering (Dual Degree)",
+       "url": "https://oglethorpe.edu/academics/programs/engineering/"
+      },
+      {
+       "name": "Physics",
+       "url": "https://oglethorpe.edu/academics/programs/physics/"
+      }
+     ],
+     "group": "private",
+     "site": "https://oglethorpe.edu/",
+     "nearestCampus": "Brookhaven",
+     "miles": 27,
+     "logo": "img/logos/oglethorpe-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Oglethorpe_University_logo.png"
+    },
+    {
+     "name": "Emory University",
+     "programs": [
+      {
+       "name": "Engineering",
+       "url": "https://oue.college.emory.edu/dual-degree/engineering/index.html"
+      },
+      {
+       "name": "Engineering Sciences",
+       "url": "https://physics.emory.edu/undergrad/index.html"
+      },
+      {
+       "name": "Physics (Major; Minor)",
+       "url": "https://physics.emory.edu/undergrad/index.html"
+      },
+      {
+       "name": "Physics and Astronomy (Major)",
+       "url": "https://physics.emory.edu/undergrad/astronomy/index.html"
+      },
+      {
+       "name": "Astronomy (Minor)",
+       "url": "https://apply.emory.edu/academics/degrees-programs/astronomy"
+      },
+      {
+       "name": "Architectural Studies (Minor)",
+       "url": "https://apply.emory.edu/academics/degrees-programs/architectural-studies"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.emory.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 32,
+     "logo": "img/logos/emory-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Emory_U_Logo.svg"
+    },
+    {
+     "name": "Agnes Scott College",
+     "programs": [
+      {
+       "name": "Engineering (Dual Degree, Major)",
+       "url": "https://www.agnesscott.edu/academics/majors-minors/engineering-dual-degree/index.html"
+      },
+      {
+       "name": "Physics (Major; Minor)",
+       "url": "https://www.agnesscott.edu/academics/majors-minors/physics/index.html"
+      },
+      {
+       "name": "Astrophysics (Major; Minor)",
+       "url": "https://www.agnesscott.edu/academics/majors-minors/astrophysics/index.html"
+      },
+      {
+       "name": "Mathematics-Physics (Major)",
+       "url": "https://www.agnesscott.edu/academics/majors-minors/mathematics-physics/index.html"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.agnesscott.edu/",
+     "nearestCampus": "Decatur",
+     "miles": 33,
+     "logo": "img/logos/agnes-scott-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Agnes_Scott_College_wordmark.svg"
+    },
+    {
+     "name": "Truett McConnell University",
+     "programs": [
+      {
+       "name": "Accounting (B.B.A.)",
+       "url": "https://tmu.edu/degrees/bachelor-of-science-in-accounting/"
+      },
+      {
+       "name": "Business Administration (B.S.), Management and Supply Chain and Logistics Management concentrations",
+       "url": "https://tmu.edu/degrees/business-administration/"
+      },
+      {
+       "name": "Cybersecurity Management",
+       "url": "https://tmu.edu/degrees/bachelor-of-science-in-cybersecurity-management/"
+      },
+      {
+       "name": "Exercise Science",
+       "url": "https://tmu.edu/degrees/exercise-science/"
+      }
+     ],
+     "group": "private",
+     "site": "https://truett.edu/",
+     "nearestCampus": "Cleveland",
+     "miles": 33,
+     "logo": "img/logos/truett-mcconnell-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Truett_McConnell_University_logo.svg"
+    },
+    {
+     "name": "Savannah College of Art and Design",
+     "programs": [
+      {
+       "name": "Industrial Design (B.F.A.; M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/industrial-design"
+      },
+      {
+       "name": "Robotics (B.Des.)",
+       "url": "https://www.scad.edu/academics/programs/robotics"
+      },
+      {
+       "name": "Furniture Design (B.F.A.; M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/furniture-design"
+      },
+      {
+       "name": "Accessory Design (B.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/accessory-design"
+      },
+      {
+       "name": "Sneaker Design (M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/sneaker-design"
+      },
+      {
+       "name": "Fashion (B.F.A.; M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/fashion"
+      },
+      {
+       "name": "Fibers (B.F.A.; M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/fibers"
+      },
+      {
+       "name": "Jewelry (B.F.A.; M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/jewelry"
+      },
+      {
+       "name": "Architecture (B.F.A.; M.Arch.)",
+       "url": "https://www.scad.edu/academics/programs/architecture"
+      },
+      {
+       "name": "Interior Design (B.F.A.; M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/interior-design"
+      },
+      {
+       "name": "Design for Sustainability (M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/design-sustainability"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.scad.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 34
+    },
+    {
+     "name": "Morehouse College",
+     "programs": [
+      {
+       "name": "BS General Science (Dual Degree Engineering, Option I)",
+       "url": "https://morehouse.edu/academics/majors/general-science-dual-degree-engineering?hsLang=en"
+      },
+      {
+       "name": "BS Applied Physics (Dual Degree Engineering, Option II)",
+       "url": "https://morehouse.edu/academics/majors/applied-physics?hsLang=en"
+      },
+      {
+       "name": "BS Physics",
+       "url": "https://morehouse.edu/academics/majors/physics?hsLang=en"
+      },
+      {
+       "name": "BS Chemistry",
+       "url": "https://morehouse.edu/academics/majors/chemistry?hsLang=en"
+      }
+     ],
+     "group": "private",
+     "site": "https://morehouse.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 37
+    },
+    {
+     "name": "Spelman College",
+     "programs": [
+      {
+       "name": "Chemistry Major",
+       "url": "https://www.spelman.edu/academics/chemistry/index.html"
+      },
+      {
+       "name": "Chemistry Minor",
+       "url": "https://www.spelman.edu/academics/chemistry/index.html"
+      },
+      {
+       "name": "Physics Major",
+       "url": "https://www.spelman.edu/academics/physics/major.html"
+      },
+      {
+       "name": "Physics Minor",
+       "url": "https://www.spelman.edu/academics/physics/minor.html"
+      },
+      {
+       "name": "General Science Major (Dual Degree Engineering Program)",
+       "url": "https://www.spelman.edu/academics/general-science-dual-degree-engineering/index.html"
+      },
+      {
+       "name": "Dual Degree Engineering Minor",
+       "url": "https://www.spelman.edu/academics/general-science-dual-degree-engineering/index.html"
+      },
+      {
+       "name": "Dual Degree Engineering Program",
+       "url": "https://www.spelman.edu/academics/general-science-dual-degree-engineering/index.html"
+      },
+      {
+       "name": "Cosmetic Chemistry Minor",
+       "url": "https://www.spelman.edu/academics/cosmetic-science/index.html"
+      },
+      {
+       "name": "Cosmetic Science Minor",
+       "url": "https://www.spelman.edu/academics/cosmetic-science/index.html"
+      },
+      {
+       "name": "Cosmetic Science Programs",
+       "url": "https://www.spelman.edu/academics/cosmetic-science/index.html"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.spelman.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 37
+    },
+    {
+     "name": "Piedmont University",
+     "programs": [
+      {
+       "name": "Engineering",
+       "url": "https://www.piedmont.edu/program/engineering/"
+      },
+      {
+       "name": "Physics-Applied",
+       "url": "https://www.piedmont.edu/program/physics-applied/"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.piedmont.edu/",
+     "nearestCampus": "Demorest",
+     "miles": 40,
+     "logo": "img/logos/piedmont-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Piedmont_University_2021_Logo.png"
+    },
+    {
+     "name": "Young Harris College",
+     "programs": [
+      {
+       "name": "Physics (Minor)",
+       "url": "https://www.yhc.edu/academics/majors-minors/physics-minor/"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.yhc.edu/",
+     "nearestCampus": "Young Harris",
+     "miles": 51,
+     "logo": "img/logos/young-harris-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Young_harris_college_logo.png"
+    },
+    {
+     "name": "Berry College",
+     "programs": [
+      {
+       "name": "Dual-Degree Engineering",
+       "url": "https://www.berry.edu/academics/majors/dual-degree-engineering/default.aspx"
+      },
+      {
+       "name": "Applied Physics",
+       "url": "https://www.berry.edu/academics/majors/physics/default.aspx"
+      },
+      {
+       "name": "Physics",
+       "url": "https://www.berry.edu/academics/majors/physics/default.aspx"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.berry.edu/",
+     "nearestCampus": "Mount Berry",
+     "miles": 61,
+     "logo": "img/logos/berry-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:BerryCollegeLogo.svg"
+    },
+    {
+     "name": "Shorter University",
+     "programs": [
+      {
+       "name": "Physics (Minor)",
+       "url": "https://catalog.shorter.edu/preview_program.php?catoid=9&poid=2447&returnto=343"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.shorter.edu/",
+     "nearestCampus": "Rome",
+     "miles": 61
+    },
+    {
+     "name": "Covenant College",
+     "programs": [
+      {
+       "name": "Natural Science, Pre-Engineering Studies Concentration (3:2 Engineering)",
+       "url": "https://covenant.edu/academics/engineering/"
+      },
+      {
+       "name": "Physics (Major, Minor)",
+       "url": "https://covenant.edu/academics/physics/"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.covenant.edu/",
+     "nearestCampus": "Lookout Mountain",
+     "miles": 87
+    },
+    {
+     "name": "LaGrange College",
+     "programs": [
+      {
+       "name": "Manufacturing Engineering Technology (Major)",
+       "url": "https://www.lagrange.edu/academics/undergraduate/majors/manufacturing/index.html"
+      },
+      {
+       "name": "Engineering",
+       "url": "https://www.lagrange.edu/academics/undergraduate/preprofessional-advisement/index.html"
+      },
+      {
+       "name": "Aviation Leadership (Major, New)",
+       "url": "https://www.lagrange.edu/academics/undergraduate/majors/Aviation/index.html"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.lagrange.edu/",
+     "nearestCampus": "LaGrange",
+     "miles": 97
+    },
+    {
+     "name": "Mercer University",
+     "programs": [
+      {
+       "name": "Biomedical Engineering, B.S.E. — Biomedical Engineering Specialization",
+       "url": "https://engineering.mercer.edu/academic-programs/undergraduate-programs/biomedical-engineering/"
+      },
+      {
+       "name": "Civil Engineering, B.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/undergraduate-programs/civil-engineering/"
+      },
+      {
+       "name": "Electrical Engineering, B.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/undergraduate-programs/electrical-engineering/"
+      },
+      {
+       "name": "Environmental Engineering, B.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/undergraduate-programs/environmental-engineering/"
+      },
+      {
+       "name": "Industrial Engineering, B.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/undergraduate-programs/industrial-engineering/"
+      },
+      {
+       "name": "Mechanical Engineering, B.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/undergraduate-programs/mechanical-engineering/"
+      },
+      {
+       "name": "Biomedical Engineering, M.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/biomedical-engineering-mse/"
+      },
+      {
+       "name": "Civil Engineering, M.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/civil-engineering-mse/"
+      },
+      {
+       "name": "Computer Engineering, M.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/computer-engineering-mse/"
+      },
+      {
+       "name": "Electrical Engineering, M.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/electrical-engineering-mse/"
+      },
+      {
+       "name": "Environmental Engineering, M.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/environmental-engineering-mse/"
+      },
+      {
+       "name": "Mechanical Engineering, M.S.E.",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/mechanical-engineering-mse/"
+      },
+      {
+       "name": "Engineering Management, M.S.E. / Technical Management, M.S.",
+       "url": "https://engineering.mercer.edu/academics/graduate/engineering-management.cfm"
+      },
+      {
+       "name": "Industrial Management, B.S.",
+       "url": "https://engineering.mercer.edu/academic-programs/industrial-management/"
+      },
+      {
+       "name": "Technical Management, M.S.",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/technical-management-ms/"
+      },
+      {
+       "name": "Environmental Systems, M.S.",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/environmental-systems-ms/"
+      },
+      {
+       "name": "Physics, B.A. or B.S.",
+       "url": "https://liberalarts.mercer.edu/academic-programs/majors-and-minors/physics/"
+      },
+      {
+       "name": "Mathematics, B.A. or B.S.",
+       "url": "https://liberalarts.mercer.edu/academic-programs/majors-and-minors/mathematics/"
+      },
+      {
+       "name": "Computational Science, B.S.",
+       "url": "https://liberalarts.mercer.edu/academic-programs/majors-and-minors/computational-science/"
+      },
+      {
+       "name": "Graduate Certificate in Communication for Engineers and Technical Professionals",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/graduate-certificate-in-communication-for-engineers-and-technical-professionals/"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.mercer.edu/",
+     "nearestCampus": "Macon",
+     "miles": 100,
+     "logo": "img/logos/mercer-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Mercer_University_logo.png"
+    },
+    {
+     "name": "Point University",
+     "programs": [
+      {
+       "name": "Supply Chain Management (B.S.)",
+       "url": "https://point.edu/academics/"
+      },
+      {
+       "name": "Business Administration with a Concentration in Logistics Management (B.B.A.)",
+       "url": "https://point.edu/academics/"
+      }
+     ],
+     "group": "private",
+     "site": "https://point.edu/",
+     "nearestCampus": "West Point",
+     "miles": 111
+    },
+    {
+     "name": "Georgia Military College",
+     "programs": [
+      {
+       "name": "Pre-Engineering (Associate)",
+       "url": "https://www.gmc.edu/degree-programs/"
+      },
+      {
+       "name": "Supply Chain Management (Associate)",
+       "url": "https://www.gmc.edu/degree-programs/"
+      },
+      {
+       "name": "Business Administration: Supply Chain Management & Logistics (Bachelor)",
+       "url": "https://www.gmc.edu/degree-programs/"
+      },
+      {
+       "name": "Logistics Management (Associate)",
+       "url": "https://www.gmc.edu/degree-programs/"
+      }
+     ],
+     "group": "other",
+     "site": "https://www.gmc.edu/",
+     "nearestCampus": "Milledgeville",
+     "miles": 94
     }
    ]
   }
