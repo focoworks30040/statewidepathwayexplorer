@@ -6236,6 +6236,7 @@ window.FOCO = {
   "central": {
    "name": "Forsyth Central High School",
    "short": "FCHS",
+   "logo": "img/logos/hs-central.png",
    "url": "https://fchs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/FCHSCTAEPathwayGuide",
    "pathwayPages": {
