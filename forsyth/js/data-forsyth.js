@@ -12367,7 +12367,9 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.lagrange.edu/",
      "nearestCampus": "LaGrange",
-     "miles": 97
+     "miles": 97,
+     "logo": "img/logos/lagrange-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:LaGrange_College_Wordmark.png"
     },
     {
      "name": "Mercer University",
