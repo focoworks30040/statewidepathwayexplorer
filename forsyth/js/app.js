@@ -327,7 +327,7 @@
       ${ind.growthSource ? `<p class="fine">Growth: ${esc(ind.growthSource)}.</p>` : ""}
 
       <h3 class="dlg-h dlg-h--center">Careers in ${esc(ind.name)}</h3>
-      ${careerIds.some((cid) => isHighDemand(CAREERS[cid])) ? `<p class="center-note"><a class="hd-key" href="https://www.tcsg.edu/ga-high-demand/" target="_blank" rel="noopener"><i class="hd-dot" aria-hidden="true"></i>Georgia High-Demand Career List <span aria-hidden="true">↗</span></a></p>` : `<p class="center-note">${careerIds.length} careers, A to Z.</p>`}
+      ${careerIds.some((cid) => isHighDemand(CAREERS[cid])) ? `<p class="center-note"><a class="hd-key" href="https://www.tcsg.edu/ga-high-demand/" target="_blank" rel="noopener"><i class="hd-dot" aria-hidden="true"></i>Georgia High-Demand Career List <span aria-hidden="true">↗</span></a></p>` : `<p class="center-note">${careerIds.length} careers, A to Z · <a class="link" href="https://www.tcsg.edu/ga-high-demand/" target="_blank" rel="noopener">Georgia High-Demand Career List ↗</a></p>`}
       <div class="career-cols">${careerIds.map((cid) => {
         const hd = isHighDemand(CAREERS[cid]);
         return `<button class="career-btn${hd ? " is-hd" : ""}" type="button" data-career="${cid}"${hd ? ' aria-label="' + esc(CAREERS[cid].title) + ', Georgia High-Demand Career"' : ""}>${hd ? '<i class="hd-dot" aria-hidden="true"></i>' : ""}${esc(CAREERS[cid].title)}</button>`;

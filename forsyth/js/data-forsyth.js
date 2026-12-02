@@ -98,7 +98,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Automotive Technology"
-   ]
+   ],
+   "soc": "51-4041"
   },
   "mechatronics": {
    "title": "Mechatronics Technician",
@@ -321,7 +322,8 @@ window.FOCO = {
     "Automotive Technology",
     "Heavy Equipment Operations",
     "Construction & Carpentry"
-   ]
+   ],
+   "soc": "51-9061"
   },
   "drafter": {
    "title": "Drafter / CAD Designer",
@@ -402,7 +404,8 @@ window.FOCO = {
    "fcsPathways": [
     "Engineering & Technology",
     "Mechatronics"
-   ]
+   ],
+   "soc": "17-3023"
   },
   "rn": {
    "title": "Registered Nurse",
@@ -2681,7 +2684,8 @@ window.FOCO = {
    "fcsPathways": [
     "Mechatronics",
     "Engineering & Technology"
-   ]
+   ],
+   "soc": "49-9041"
   },
   "mecheng": {
    "title": "Mechanical Engineer",
@@ -3693,6 +3697,395 @@ window.FOCO = {
    "fcsPathways": [
     "Allied Health & Medicine"
    ]
+  },
+  "indelecrepair": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Industrial Electrical Repairer",
+   "soc": "49-2094",
+   "edu": "assoc",
+   "years": "1–2 yrs",
+   "demand": "High",
+   "summary": "Troubleshoots and repairs the motors, controls, and electronic panels that keep factory equipment running.",
+   "wage": 62000,
+   "day": [
+    "Trace faults in control panels",
+    "Replace motors and drives",
+    "Test circuits with meters"
+   ],
+   "tcsg": "Electrical Systems Technology / Industrial Electrical",
+   "usg": "Electrical engineering technology",
+   "also": [
+    "electricaltech",
+    "maintenancetech",
+    "mechatronics"
+   ],
+   "fcsPathways": [
+    "Mechatronics",
+    "Engineering & Technology"
+   ]
+  },
+  "engtech": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Manufacturing Engineering Technician",
+   "soc": "17-3029",
+   "edu": "assoc",
+   "years": "2 yrs",
+   "demand": "High",
+   "summary": "Works beside engineers to test new production setups, improve processes, and solve problems on the plant floor.",
+   "wage": 66000,
+   "day": [
+    "Run tests on new equipment",
+    "Collect production data",
+    "Help engineers improve a process"
+   ],
+   "tcsg": "Engineering technology / Mechatronics",
+   "usg": "Engineering technology",
+   "also": [
+    "mfgeng",
+    "indeng",
+    "qualitytech"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "machmaint": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Machinery Maintenance Worker",
+   "soc": "49-9043",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Keeps production machines lubricated, adjusted, and clean so lines don't stop — a common first step toward industrial mechanic.",
+   "wage": 50000,
+   "day": [
+    "Lubricate and adjust machines",
+    "Swap worn belts and parts",
+    "Log preventive maintenance"
+   ],
+   "tcsg": "Industrial Maintenance certificates",
+    "also": [
+    "maintenancetech",
+    "indelecrepair"
+   ],
+   "fcsPathways": [
+    "Mechatronics",
+    "Engineering & Technology"
+   ]
+  },
+  "assembler": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Assembler & Fabricator",
+   "soc": "51-2098",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "Very high",
+   "summary": "Builds products and parts by hand or with tools — from electronics to equipment — often with paid on-the-job training.",
+   "wage": 37000,
+   "day": [
+    "Read work instructions",
+    "Assemble parts with hand and power tools",
+    "Check work for quality"
+   ],
+   "tcsg": "Manufacturing certificates (Georgia Quick Start training)",
+    "also": [
+    "qualitytech",
+    "welder",
+    "cnc"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "pressoperator": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Press Machine Operator",
+   "soc": "51-4031",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Sets up and runs machines that cut, punch, and shape metal and plastic parts.",
+   "wage": 38000,
+   "day": [
+    "Set up dies and tooling",
+    "Run and monitor presses",
+    "Measure parts for accuracy"
+   ],
+   "tcsg": "Machine Tool Technology certificates",
+    "also": [
+    "cnc",
+    "multimachine",
+    "qualitytech"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "extruder": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Extrusion Machine Operator",
+   "soc": "51-4021",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Runs machines that push or draw metal and plastic into tubing, wire, and shaped parts.",
+   "wage": 40000,
+   "day": [
+    "Set temperatures and speeds",
+    "Feed material and watch output",
+    "Inspect finished lengths"
+   ],
+   "tcsg": "Manufacturing certificates",
+    "also": [
+    "moldoperator",
+    "pressoperator"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "moldoperator": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Molding & Casting Machine Operator",
+   "soc": "51-4072",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Operates injection molding and casting machines that make plastic and metal parts.",
+   "wage": 37000,
+   "day": [
+    "Load molds and material",
+    "Adjust pressure and temperature",
+    "Trim and check parts"
+   ],
+   "tcsg": "Manufacturing certificates",
+    "also": [
+    "extruder",
+    "pressoperator"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "multimachine": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Multiple Machine Tool Operator",
+   "soc": "51-4081",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Sets up and runs several kinds of machine tools — drills, lathes, grinders — to make precise parts.",
+   "wage": 40000,
+   "day": [
+    "Set up several machines",
+    "Run production batches",
+    "Measure parts with gauges"
+   ],
+   "tcsg": "Machine Tool Technology",
+    "also": [
+    "cnc",
+    "pressoperator"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "chemoperator": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Chemical Equipment Operator",
+   "soc": "51-9011",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Controls the tanks, reactors, and dryers that make chemical products, following strict safety steps.",
+   "wage": 48000,
+   "day": [
+    "Monitor gauges and controls",
+    "Take samples for testing",
+    "Follow safety procedures"
+   ],
+   "tcsg": "Chemical / process technology certificates",
+    "also": [
+    "mixoperator",
+    "qualitytech",
+    "chemeng"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "mixoperator": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Mixing & Blending Operator",
+   "soc": "51-9023",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Runs mixers that blend ingredients for foods, chemicals, coatings, and more — exact recipes matter.",
+   "wage": 40000,
+   "day": [
+    "Weigh and load ingredients",
+    "Run mixers to spec",
+    "Record batch results"
+   ],
+   "tcsg": "Manufacturing certificates",
+    "also": [
+    "chemoperator",
+    "packaging"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "cutoperator": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Cutting & Slicing Machine Operator",
+   "soc": "51-9032",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Sets up and runs machines that cut and slice materials like paper, foam, glass, and food products.",
+   "wage": 37000,
+   "day": [
+    "Set blade size and speed",
+    "Feed material into machines",
+    "Check cuts for quality"
+   ],
+   "tcsg": "Manufacturing certificates",
+    "also": [
+    "papergoods",
+    "packaging"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "packaging": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Packaging & Filling Machine Operator",
+   "soc": "51-9111",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "Very high",
+   "summary": "Runs the lines that fill, seal, and label products before they ship — a quick way into manufacturing.",
+   "wage": 35000,
+   "day": [
+    "Start and watch packaging lines",
+    "Clear jams and refill supplies",
+    "Check labels and seals"
+   ],
+   "tcsg": "Manufacturing certificates (Georgia Quick Start training)",
+    "also": [
+    "mixoperator",
+    "assembler"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "papergoods": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Paper Goods Machine Operator",
+   "soc": "51-9196",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Runs machines that turn paper and cardboard into boxes, bags, and packaging.",
+   "wage": 44000,
+   "day": [
+    "Set up folding and gluing machines",
+    "Watch for jams and defects",
+    "Change rolls and settings"
+   ],
+   "tcsg": "Manufacturing certificates",
+    "also": [
+    "cutoperator",
+    "packaging"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "prodplanner": {
+   "inds": [
+    "mfg"
+   ],
+   "local": false,
+   "gem": false,
+   "title": "Production Planner",
+   "soc": "43-5061",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "demand": "High",
+   "summary": "Schedules what the plant builds and when, tracks materials, and keeps orders shipping on time.",
+   "wage": 52000,
+   "day": [
+    "Build the production schedule",
+    "Track parts and materials",
+    "Update customers and supervisors"
+   ],
+   "tcsg": "Supply Chain / Business certificates",
+   "usg": "Supply chain management",
+   "also": [
+    "opsmgr",
+    "qualitytech"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology",
+    "Business & Entrepreneurship"
+   ]
   }
  },
  "industries": [
@@ -3722,7 +4115,21 @@ window.FOCO = {
     "mecheng",
     "eleceng",
     "indeng",
-    "chemeng"
+    "chemeng",
+    "indelecrepair",
+    "engtech",
+    "machmaint",
+    "assembler",
+    "pressoperator",
+    "extruder",
+    "moldoperator",
+    "multimachine",
+    "chemoperator",
+    "mixoperator",
+    "cutoperator",
+    "packaging",
+    "papergoods",
+    "prodplanner"
    ],
    "programs": {
     "fcs": [
@@ -6329,7 +6736,7 @@ window.FOCO = {
  },
  "highDemand": {
   "name": "Georgia High-Demand Career List",
-  "note": "Rows provided so far: Health Science (Cardiovascular Technologists through Therapists, All Other) and part of Human Services. Add more rows to mark more careers.",
+  "note": "Rows provided so far: Health Science, part of Human Services, and Manufacturing. Add more rows to mark more careers.",
   "occupations": [
    {
     "cluster": "Health Science",
@@ -6620,6 +7027,96 @@ window.FOCO = {
     "cluster": "Human Services",
     "title": "Social and Community Service Managers",
     "soc": "11-9151"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Electrical and Electronic Engineering Technologists and Technicians",
+    "soc": "17-3023"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Electrical and Electronics Repairers, Commercial and Industrial Equipment",
+    "soc": "49-2094"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Industrial Machinery Mechanics",
+    "soc": "49-9041"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Chemical Equipment Operators and Tenders",
+    "soc": "51-9011"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Cutting and Slicing Machine Setters, Operators, and Tenders",
+    "soc": "51-9032"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",
+    "soc": "51-4031"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Engineering Technologists and Technicians, Except Drafters, All Other",
+    "soc": "17-3029"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",
+    "soc": "51-4021"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Inspectors, Testers, Sorters, Samplers, and Weighers",
+    "soc": "51-9061"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Machinists",
+    "soc": "51-4041"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Maintenance Workers, Machinery",
+    "soc": "49-9043"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Miscellaneous Assemblers and Fabricators",
+    "soc": "51-2098"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Mixing and Blending Machine Setters, Operators, and Tenders",
+    "soc": "51-9023"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",
+    "soc": "51-4072"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",
+    "soc": "51-4081"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Packaging and Filling Machine Operators and Tenders",
+    "soc": "51-9111"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Paper Goods Machine Setters, Operators, and Tenders",
+    "soc": "51-9196"
+   },
+   {
+    "cluster": "Manufacturing",
+    "title": "Production, Planning, and Expediting Clerks",
+    "soc": "43-5061"
    }
   ]
  },
