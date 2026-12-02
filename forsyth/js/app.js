@@ -254,7 +254,7 @@
           <span><strong>${programCount(ind)}</strong>programs</span>
           <span><strong>${ind.employers.length + communityCount(ind)}</strong>companies</span>
         </span>
-        <span class="sector-card__go">Explore ${esc(ind.name)} ›</span>
+        <span class="sector-card__go">Explore ›</span>
       </button>`).join("");
   }
 

@@ -810,3 +810,20 @@ a { color: inherit; }
 .bubble--3 { background: color-mix(in srgb, var(--ind) 10%, var(--white)); }
 .bubble--more { background: var(--control); }
 .lib-ind-head { --ind: var(--blue); }
+
+/* Top industries: all five cards fit the page width, no side-scrolling */
+.ind-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.ind-grid .ind-card { width: auto; min-height: 0; padding: 22px 20px; scroll-snap-align: none; }
+.ind-grid .sector-card__icon { margin-bottom: 14px; }
+.ind-grid .sector-card__icon svg { width: 34px; height: 34px; }
+.ind-grid .growth { font-size: 11px; padding: 3px 8px; }
+.ind-grid .ind-card h3 { font-size: 19px; line-height: 1.2; text-wrap: balance; }
+.ind-grid .ind-card p { font-size: 13px; line-height: 1.4; }
+.ind-grid .ind-card__stats { gap: 4px; padding-top: 14px; margin-top: auto; font-size: 11px; }
+.ind-grid .ind-card p { margin-bottom: 16px; }
+.ind-grid .ind-card__stats strong { font-size: 20px; }
+.ind-grid .sector-card__go { padding-top: 12px; font-size: 13px; }
+@media (max-width: 1000px) { .ind-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 680px) {
+  .ind-grid { grid-template-columns: 1fr; }
+}
