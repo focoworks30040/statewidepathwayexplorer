@@ -6248,6 +6248,7 @@ window.FOCO = {
   "fva": {
    "name": "Forsyth Virtual Academy",
    "short": "FVA",
+   "logo": "img/logos/hs-fva.png",
    "url": "https://ace.forsyth.k12.ga.us/forsyth-virtual-academy",
    "guideUrl": "https://docs.google.com/document/d/1i4Zj6Nxy4n0LRuj-z7vqL9iNLrfbATQtC7UiB4vUVPk/edit?tab=t.0",
    "pathwayPages": {
