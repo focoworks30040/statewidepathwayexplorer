@@ -11,14 +11,14 @@ It's a static site with no build step. Open `index.html`, or deploy this `forsyt
 
 ## Sections
 
-- **Dream bigger.** Start from a familiar job and see the careers around it. Careers marked "Hiring in Forsyth" have local pay ranges and employers.
+- **Dream bigger.** Start from a familiar job and see the careers around it. Careers marked "Forsyth companies hire this role" have local pay ranges and a list of Forsyth employers that hire for them.
 - **Meet recent grads.** Short videos, with labeled sample slots until real videos are added.
 - **Top industries.** Five cards. Each opens a detail sheet with:
   - growth
   - careers
   - programs at Forsyth County Schools, Lanier Tech, and UNG, including which high schools offer each pathway
   - local employers
-- **Career library.** All careers, filterable by industry, training time, hidden gems, or hiring in Forsyth.
+- **Career library.** All careers, filterable by industry, training time, hidden gems, roles Forsyth companies hire, or Georgia High-Demand careers.
 - **Schools & employers.** A Forsyth County map, a high school picker showing each school's pathways, Lanier Tech and UNG programs, and a searchable employer list. When a student picks a career, matching programs, schools, and employers are highlighted.
 - **For parents.** Dual Enrollment, HOPE, Zell Miller, Georgia Match, and CTAE pathways.
 

@@ -222,7 +222,7 @@
           ${c.gem ? '<span class="c-node__gem">Hidden gem</span>' : ""}
           <span class="c-node__title">${hasVideo(p.id) ? '<span class="play-dot" aria-label="Has video">▶</span> ' : ""}${esc(c.title)}</span>
           <span class="c-node__meta"><i class="dot dot--edu-${c.edu}" aria-hidden="true"></i>${esc(c.years)} · ${esc(pay(c))}</span>
-          ${c.local ? '<span class="c-node__local">Hiring in Forsyth</span>' : ""}
+          ${c.local ? '<span class="c-node__local">Forsyth companies hire this role</span>' : ""}
         </button>`;
       }).join("")}`;
     requestAnimationFrame(() => {
@@ -671,7 +671,7 @@
       <span class="room-card__text">
         <span class="room-card__tag"><span class="room-card__icon" aria-hidden="true">${IND_ICONS[ind.id] || ""}</span>${esc(ind.tag)}</span>
         <span class="room-card__title">${esc(ind.name)}</span>
-        <span class="room-card__meta">${ids.length} careers · ${local.length} hiring in Forsyth${ind.growth ? ` · ${esc(ind.growth)} growth` : ""}</span>
+        <span class="room-card__meta">${ids.length} careers · ${local.length} hired by Forsyth companies${ind.growth ? ` · ${esc(ind.growth)} growth` : ""}</span>
         <span class="room-card__go">Explore careers ›</span>
       </span>
       <span class="room-card__bubbles" aria-hidden="true">
@@ -686,7 +686,7 @@
     const tags = [
       c.gem ? `<span class="gem-label">Hidden gem</span>` : "",
       isHighDemand(c) ? `<span class="hd-label"><i class="hd-dot" aria-hidden="true"></i>GA High-Demand</span>` : "",
-      c.local ? `<span class="local-label">Hiring in Forsyth</span>` : ""
+      c.local ? `<span class="local-label">Forsyth companies hire this role</span>` : ""
     ].filter(Boolean).join("");
     return `<article class="career-row" data-career="${id}" tabindex="0" role="button" aria-label="${esc(c.title)}">
       ${tags ? `<span class="career-row__tags">${tags}</span>` : ""}
@@ -749,7 +749,7 @@
       ? `<section class="lib-group"><h4 class="lib-group__title">${title} <span>${list.length}</span></h4>${note ? `<p class="lib-group__note">${note}</p>` : ""}<div class="career-rows">${list.map(careerRow).join("")}</div></section>`
       : "";
     grid.innerHTML = head + (ind
-      ? group("Hiring in Forsyth County", "Local pay ranges and Forsyth employers that hire for these roles.", ids.filter((id) => CAREERS[id].local))
+      ? group("Forsyth companies hire these roles", "Local pay ranges, plus the Forsyth employers that hire for each role.", ids.filter((id) => CAREERS[id].local))
         + group("More careers to explore", "Statewide roles in this industry, with typical Georgia pay.", ids.filter((id) => !CAREERS[id].local))
       : group("Results", "", ids));
   }
@@ -802,7 +802,7 @@
       ${c.local ? `<p class="dlg-text">${esc(c.dayText)}</p>` : `<ul class="dlg-list">${c.day.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>`}
       <h3 class="dlg-h">Your path in Forsyth County</h3>
       <ol class="path">${pathSteps(c).map((s) => `<li><strong>${esc(s.h)}</strong><span>${esc(s.t)}</span></li>`).join("")}</ol>
-      ${c.local && c.employers.length ? `<h3 class="dlg-h">Forsyth employers that hire for this</h3>
+      ${c.local && c.employers.length ? `<h3 class="dlg-h">Forsyth companies that hire this role</h3>
         <ul class="emp-grid">${c.employers.map((n) => `<li>${employerLink(n)}</li>`).join("")}</ul>` : ""}
       <h3 class="dlg-h">Meet a recent grad</h3>
       ${videosFor(id).length
