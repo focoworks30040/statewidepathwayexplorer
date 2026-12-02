@@ -6259,6 +6259,7 @@ window.FOCO = {
   "lambert": {
    "name": "Lambert High School",
    "short": "LHS",
+   "logo": "img/logos/hs-lambert.png",
    "url": "https://lhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/v1786123797/forsythk12gaus/LambertHSCTAEPathway",
    "pathwayPages": {
