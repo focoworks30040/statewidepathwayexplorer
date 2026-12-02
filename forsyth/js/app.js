@@ -260,6 +260,8 @@
 
   let indOpen = null, indTab = "members", indQuery = "";
 
+  const shortSchool = (name) => name.replace(" High School", "").replace(" for Innovation", "");
+
   function learnSection(ind, school) {
     const list = ind.programs[school];
     if (!list.length) return "";
@@ -270,16 +272,24 @@
         <div><p class="learn-school__stage">${esc(S.stage)}</p><h4>${esc(S.name)}</h4></div>
         <a class="link learn-school__all" href="${esc(S.programsUrl || S.site)}" target="_blank" rel="noopener">All programs ›</a>
       </header>
-      <ul class="learn-grid">${list.map((p) => `<li class="learn-tile">
-        ${school === "fcs"
-          ? `<button class="learn-tile__name learn-tile__name--btn" type="button" data-pathway="${esc(p.name)}">${esc(p.name)}</button>`
-          : `<button class="learn-tile__name learn-tile__name--btn" type="button" data-program="${esc(school)}" data-program-name="${esc(p.name)}">${esc(p.name)}</button>`}
-        ${p.desc ? `<p class="learn-tile__desc">${esc(p.desc)}</p>` : ""}
-        ${p.highSchools && p.highSchools.length ? `<p class="learn-tile__label">Offered at</p>
-          <div class="learn-tile__chips">${p.highSchools.map((k) => `<span>${esc(HIGH_SCHOOLS[k].name.replace(" High School", ""))}</span>`).join("")}</div>` : ""}
-        ${(() => { const leads = school === "fcs" ? pathwayCareers(p.name).filter((id) => CAREERS[id].inds.includes(ind.id)).slice(0, 6) : p.careers; return leads.length ? `<p class="learn-tile__label">Leads to</p>
-          <div class="learn-tile__chips">${leads.map((cid) => `<button class="mini-chip" type="button" data-career="${cid}">${esc(CAREERS[cid].title)}</button>`).join("")}</div>` : ""; })()}
-      </li>`).join("")}</ul>
+      <ul class="path-list">${list.map((p) => {
+        const isFcs = school === "fcs";
+        const careers = isFcs
+          ? pathwayCareers(p.name).filter((id) => CAREERS[id].inds.includes(ind.id)).length
+          : Object.values(CAREERS).filter((c) => (c.programs || []).some((x) => x.school === school && x.name === p.name)).length;
+        const where = isFcs && p.highSchools && p.highSchools.length
+          ? p.highSchools.map((k) => shortSchool(HIGH_SCHOOLS[k].name)).join(" · ")
+          : "";
+        const attrs = isFcs ? `data-pathway="${esc(p.name)}"` : `data-program="${esc(school)}" data-program-name="${esc(p.name)}"`;
+        return `<li><button class="path-row" type="button" ${attrs}>
+          <span class="path-row__text">
+            <span class="path-row__name">${esc(p.name)}</span>
+            ${where ? `<span class="path-row__meta">${esc(where)}</span>` : ""}
+          </span>
+          ${careers ? `<span class="path-row__count">${careers} career${careers === 1 ? "" : "s"}</span>` : ""}
+          <span class="path-row__chev" aria-hidden="true">›</span>
+        </button></li>`;
+      }).join("")}</ul>
     </section>`;
   }
 
