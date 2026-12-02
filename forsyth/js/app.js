@@ -812,9 +812,10 @@
       <h3 class="dlg-h">Part of</h3>
       <div class="tag-list pathway-tags">${pw.inds.map((i) => `<span><i class="ind-dot" style="--ind:${indById[i].color}"></i>${esc(indById[i].name)}</span>`).join("")}<span>Career, technical &amp; agricultural education</span></div>
       <h3 class="dlg-h">High schools offering this pathway</h3>
-      ${pw.highSchools.length ? `<ul class="feeder-list">${pw.highSchools.map((k) => `<li style="--school:${SCHOOLS.fcs.color}">
-          <a class="link" href="${esc(HIGH_SCHOOLS[k].url)}" target="_blank" rel="noopener">${esc(HIGH_SCHOOLS[k].name)}</a><span>Visit site ↗</span></li>`).join("")}</ul>
-        <p class="fine">Not every campus is listed. Confirm current pathway availability with your school's CTAE counselor.</p>`
+      ${pw.highSchools.length ? `<ul class="feeder-list hs-guide-list">${pw.highSchools.map((k) => { const hs = HIGH_SCHOOLS[k]; return `<li style="--school:${SCHOOLS.fcs.color}">
+          <a class="link hs-guide-list__name" href="${esc(hs.url)}" target="_blank" rel="noopener">${esc(hs.name)}</a>
+          ${hs.guideUrl ? `<a class="pill pill--outline hs-guide-btn" href="${esc(hs.guideUrl)}" target="_blank" rel="noopener">CTAE pathway guide ↗</a>` : `<span>Visit site ↗</span>`}</li>`; }).join("")}</ul>
+        <p class="fine">Each school's CTAE pathway guide lists the courses in this pathway. Confirm current availability with your school's CTAE counselor.</p>`
         : `<p class="dlg-text">Specific high schools weren't listed for this pathway. Visit the <a class="link" href="${esc(SCHOOLS.fcs.programsUrl)}" target="_blank" rel="noopener">Forsyth County Schools CTAE site</a> or ask a school counselor.</p>`}
       <h3 class="dlg-h">Careers this pathway leads to</h3>
       <div class="related">${careers.map((id) => `<button class="chip${CAREERS[id].local ? " chip--local" : ""}" type="button" data-career="${id}">${esc(CAREERS[id].title)}</button>`).join("")}</div>
@@ -932,7 +933,7 @@
     if (state.hs) {
       const hs = HIGH_SCHOOLS[state.hs];
       const list = hsPathways[state.hs] || [];
-      body = `<p class="hs-name"><a class="link" href="${esc(hs.url)}" target="_blank" rel="noopener">${esc(hs.name)} ›</a></p>
+      body = `<p class="hs-name"><a class="link" href="${esc(hs.url)}" target="_blank" rel="noopener">${esc(hs.name)} ›</a>${hs.guideUrl ? ` <a class="pill pill--outline hs-guide-btn" href="${esc(hs.guideUrl)}" target="_blank" rel="noopener">CTAE pathway guide ↗</a>` : ""}</p>
         <p class="muted-note">${list.length} career pathway${list.length === 1 ? "" : "s"} in Forsyth's top industries. Tap a career to learn more.</p>
         <ul class="pathway-list">${list.map((p) => `<li class="${matches("fcs", p.name) ? "is-match" : ""}">
           <button class="name pathway-name" type="button" data-pathway="${esc(p.name)}">${esc(p.name)} <span aria-hidden="true">›</span></button>

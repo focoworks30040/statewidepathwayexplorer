@@ -594,7 +594,7 @@ window.FOCO = {
     },
     {
      "school": "fcs",
-     "name": "Emergency Medical Services"
+     "name": "Emergency Medical Technician"
     },
     {
      "school": "lanier",
@@ -615,7 +615,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Sports Medicine",
-    "Emergency Medical Services"
+    "Emergency Medical Technician",
+    "Emergency Medical Responder"
    ]
   },
   "radtech": {
@@ -3661,7 +3662,7 @@ window.FOCO = {
    "soc": "29-1214",
    "fcsPathways": [
     "Allied Health & Medicine",
-    "Emergency Medical Services"
+    "Emergency Medical Technician"
    ]
   },
   "internist": {
@@ -4238,7 +4239,8 @@ window.FOCO = {
       "url": null,
       "highSchools": [
        "denmark",
-       "west"
+       "west",
+       "east"
       ],
       "careers": [
        "medassist",
@@ -4258,16 +4260,39 @@ window.FOCO = {
       ]
      },
      {
-      "name": "Sports Medicine",
+      "name": "Emergency Medical Technician",
+      "desc": "A high school CTAE pathway (Alliance Academy) in emergency patient care at the EMT level: assessment, trauma and medical emergencies, and ambulance operations. A direct feeder into Lanier Tech's EMS Education program.",
+      "url": null,
+      "careers": [
+       "paramedic"
+      ],
+      "highSchools": [
+       "alliance"
+      ]
+     },
+     {
+      "name": "Emergency Medical Responder",
+      "desc": "A high school CTAE pathway (Alliance Academy) covering first-on-scene emergency care: patient assessment, CPR, bleeding control, and stabilizing patients until EMS arrives.",
+      "url": null,
+      "careers": [
+       "paramedic"
+      ],
+      "highSchools": [
+       "alliance"
+      ]
+     },
+     {
+      "name": "Biotechnology",
       "desc": null,
       "url": null,
       "highSchools": [
+       "central",
        "lambert",
-       "north"
+       "south"
       ],
       "careers": [
-       "paramedic",
-       "medassist"
+       "labtech",
+       "researchasst"
       ]
      },
      {
@@ -4282,13 +4307,15 @@ window.FOCO = {
       ]
      },
      {
-      "name": "Mental Health Professional",
+      "name": "Sports Medicine",
       "desc": null,
       "url": null,
       "highSchools": [
-       "south"
+       "lambert",
+       "north"
       ],
       "careers": [
+       "paramedic",
        "medassist"
       ]
      },
@@ -4297,8 +4324,8 @@ window.FOCO = {
       "desc": null,
       "url": null,
       "highSchools": [
-       "fva",
-       "north"
+       "north",
+       "fva"
       ],
       "careers": [
        "rn",
@@ -4306,14 +4333,14 @@ window.FOCO = {
       ]
      },
      {
-      "name": "Emergency Medical Services",
-      "desc": "A high school CTAE pathway (Alliance Academy) introducing emergency response, patient care, and EMT/EMR fundamentals — a direct feeder into Lanier Tech's EMS Education program.",
+      "name": "Mental Health Professional",
+      "desc": null,
       "url": null,
       "highSchools": [
-       "alliance"
+       "south"
       ],
       "careers": [
-       "paramedic"
+       "medassist"
       ]
      }
     ],
@@ -6179,39 +6206,48 @@ window.FOCO = {
  "highSchools": {
   "alliance": {
    "name": "Alliance Academy for Innovation",
-   "url": "https://alliance.forsyth.k12.ga.us/"
+   "url": "https://alliance.forsyth.k12.ga.us/",
+   "guideUrl": "https://forsythk12org-my.sharepoint.com/personal/f38141_forsythk12_org"
   },
   "denmark": {
    "name": "Denmark High School",
-   "url": "https://dhs.forsyth.k12.ga.us/"
+   "url": "https://dhs.forsyth.k12.ga.us/",
+   "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/DenmarkHSCTAEPathwayGuide"
   },
   "east": {
    "name": "East Forsyth High School",
-   "url": "https://efhs.forsyth.k12.ga.us/"
+   "url": "https://efhs.forsyth.k12.ga.us/",
+   "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/EFHSCTAEPathwayguidesheet"
   },
   "central": {
    "name": "Forsyth Central High School",
-   "url": "https://fchs.forsyth.k12.ga.us/"
+   "url": "https://fchs.forsyth.k12.ga.us/",
+   "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/FCHSCTAEPathwayGuide"
   },
   "fva": {
    "name": "Forsyth Virtual Academy",
-   "url": "https://ace.forsyth.k12.ga.us/forsyth-virtual-academy"
+   "url": "https://ace.forsyth.k12.ga.us/forsyth-virtual-academy",
+   "guideUrl": "https://docs.google.com/document/d/1i4Zj6Nxy4n0LRuj-z7vqL9iNLrfbATQtC7UiB4vUVPk/edit?tab=t.0"
   },
   "lambert": {
    "name": "Lambert High School",
-   "url": "https://lhs.forsyth.k12.ga.us/"
+   "url": "https://lhs.forsyth.k12.ga.us/",
+   "guideUrl": "https://resources.finalsite.net/images/v1786123797/forsythk12gaus/LambertHSCTAEPathway"
   },
   "north": {
    "name": "North Forsyth High School",
-   "url": "https://nfhs.forsyth.k12.ga.us/"
+   "url": "https://nfhs.forsyth.k12.ga.us/",
+   "guideUrl": "https://resources.finalsite.net/images/v1786123743/forsythk12gaus/NFHSCTAEPathway"
   },
   "south": {
    "name": "South Forsyth High School",
-   "url": "https://sfhs.forsyth.k12.ga.us/"
+   "url": "https://sfhs.forsyth.k12.ga.us/",
+   "guideUrl": "https://resources.finalsite.net/images/v1786123714/forsythk12gaus/SFHSCTAEPathwayGuideSheets"
   },
   "west": {
    "name": "West Forsyth High School",
-   "url": "https://wfhs.forsyth.k12.ga.us/"
+   "url": "https://wfhs.forsyth.k12.ga.us/",
+   "guideUrl": "https://resources.finalsite.net/forsythk12gaus/WFHSCTAEPathwayGuideSheets"
   }
  },
  "eduLevels": {

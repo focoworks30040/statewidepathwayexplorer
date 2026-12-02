@@ -838,3 +838,6 @@ a { color: inherit; }
 .pathway-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
 .pathway-tags span { font-size: 12px; padding: 5px 12px; border-radius: var(--r-pill); background: var(--mist); display: inline-flex; align-items: center; }
 .path .pathway-btn span, .pathway-name span { display: inline; color: inherit; font-size: inherit; }
+.hs-guide-list li { flex-wrap: wrap; }
+.hs-guide-btn { font-size: 12px; padding: 6px 12px; text-decoration: none; }
+.hs-name { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
