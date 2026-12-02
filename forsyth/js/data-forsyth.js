@@ -6219,6 +6219,7 @@ window.FOCO = {
   "denmark": {
    "name": "Denmark High School",
    "short": "DHS",
+   "logo": "img/logos/hs-denmark.png",
    "url": "https://dhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/DenmarkHSCTAEPathwayGuide",
    "pathwayPages": {
