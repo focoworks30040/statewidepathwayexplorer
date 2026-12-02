@@ -6207,6 +6207,7 @@ window.FOCO = {
   "alliance": {
    "name": "Alliance Academy for Innovation",
    "short": "AAI",
+   "logo": "img/logos/hs-alliance.png",
    "url": "https://alliance.forsyth.k12.ga.us/",
    "guideUrl": "https://forsythk12org-my.sharepoint.com/personal/f38141_forsythk12_org",
    "pathwayPages": {
