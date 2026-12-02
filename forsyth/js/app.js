@@ -867,8 +867,8 @@
       <div class="tag-list pathway-tags">${pw.inds.map((i) => `<span><i class="ind-dot" style="--ind:${indById[i].color}"></i>${esc(indById[i].name)}</span>`).join("")}<span>Career, technical &amp; agricultural education</span></div>
       <h3 class="dlg-h">High schools offering this pathway</h3>
       ${pw.highSchools.length ? `<ul class="feeder-list hs-guide-list">${pw.highSchools.map((k) => { const hs = HIGH_SCHOOLS[k]; return `<li style="--school:${SCHOOLS.fcs.color}">
-          <a class="link hs-guide-list__name" href="${esc(hs.url)}" target="_blank" rel="noopener">${esc(hs.name)}</a>
-          ${hs.guideUrl ? `<a class="pill pill--outline hs-guide-btn" href="${esc(hs.guideUrl)}" target="_blank" rel="noopener">CTAE pathway guide ↗</a>` : `<span>Visit site ↗</span>`}</li>`; }).join("")}</ul>
+          <a class="link hs-guide-list__name" href="${esc(hsPage(k, pw.name) || hs.url)}" target="_blank" rel="noopener">${esc(hs.name)}</a>
+          ${hsPage(k, pw.name) ? `<a class="pill pill--outline hs-guide-btn" href="${esc(hsPage(k, pw.name))}" target="_blank" rel="noopener">Pathway page ↗</a>` : hs.guideUrl ? `<a class="pill pill--outline hs-guide-btn" href="${esc(hs.guideUrl)}" target="_blank" rel="noopener">CTAE pathway guide ↗</a>` : `<span>Visit site ↗</span>`}</li>`; }).join("")}</ul>
         <p class="fine">Each school's CTAE pathway guide lists the courses in this pathway. Confirm current availability with your school's CTAE counselor.</p>`
         : `<p class="dlg-text">Specific high schools weren't listed for this pathway. Visit the <a class="link" href="${esc(SCHOOLS.fcs.programsUrl)}" target="_blank" rel="noopener">Forsyth County Schools CTAE site</a> or ask a school counselor.</p>`}
       <h3 class="dlg-h">Careers this pathway leads to</h3>
@@ -976,6 +976,9 @@
     </div>`;
   }
 
+  // A school's own web page for one of its pathways, when we have it.
+  const hsPage = (k, name) => (HIGH_SCHOOLS[k] && HIGH_SCHOOLS[k].pathwayPages || {})[name] || "";
+
   function highSchoolCard() {
     const c = state.career ? CAREERS[state.career] : null;
     const keys = Object.keys(HIGH_SCHOOLS);
@@ -991,6 +994,7 @@
         <p class="muted-note">${list.length} career pathway${list.length === 1 ? "" : "s"} in Forsyth's top industries. Tap a career to learn more.</p>
         <ul class="pathway-list">${list.map((p) => `<li class="${matches("fcs", p.name) ? "is-match" : ""}">
           <button class="name pathway-name" type="button" data-pathway="${esc(p.name)}">${esc(p.name)} <span aria-hidden="true">›</span></button>
+          ${hsPage(state.hs, p.name) ? `<a class="link pathway-page-link" href="${esc(hsPage(state.hs, p.name))}" target="_blank" rel="noopener">${esc(hs.name.replace(" High School", ""))} pathway page ↗</a>` : ""}
           <span class="pathway-inds">${p.inds.map((i) => `<span><i class="ind-dot" style="--ind:${indById[i].color}"></i>${esc(indById[i].name)}</span>`).join("")}</span>
           ${pathwayCareers(p.name).length ? `<span class="pathway-careers">${pathwayCareers(p.name).slice(0, 6).map((cid) => `<button class="mini-chip" type="button" data-career="${cid}">${esc(CAREERS[cid].title)}</button>`).join("")}</span>` : ""}
         </li>`).join("")}</ul>`;

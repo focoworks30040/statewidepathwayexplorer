@@ -6207,47 +6207,80 @@ window.FOCO = {
   "alliance": {
    "name": "Alliance Academy for Innovation",
    "url": "https://alliance.forsyth.k12.ga.us/",
-   "guideUrl": "https://forsythk12org-my.sharepoint.com/personal/f38141_forsythk12_org"
+   "guideUrl": "https://forsythk12org-my.sharepoint.com/personal/f38141_forsythk12_org",
+   "pathwayPages": {
+    "Clinical Lab": "https://alliance.forsyth.k12.ga.us/our-school/pathways/school-of-healthcare-and-public-safety",
+    "Emergency Medical Technician": "https://alliance.forsyth.k12.ga.us/our-school/pathways/school-of-healthcare-and-public-safety",
+    "Emergency Medical Responder": "https://alliance.forsyth.k12.ga.us/our-school/pathways/school-of-healthcare-and-public-safety"
+   }
   },
   "denmark": {
    "name": "Denmark High School",
    "url": "https://dhs.forsyth.k12.ga.us/",
-   "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/DenmarkHSCTAEPathwayGuide"
+   "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/DenmarkHSCTAEPathwayGuide",
+   "pathwayPages": {
+    "Allied Health & Medicine": "https://dhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/denmark-pathway-options"
+   }
   },
   "east": {
    "name": "East Forsyth High School",
    "url": "https://efhs.forsyth.k12.ga.us/",
-   "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/EFHSCTAEPathwayguidesheet"
+   "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/EFHSCTAEPathwayguidesheet",
+   "pathwayPages": {
+    "Allied Health & Medicine": "https://efhs.forsyth.k12.ga.us/academics/career-tech-pathways"
+   }
   },
   "central": {
    "name": "Forsyth Central High School",
    "url": "https://fchs.forsyth.k12.ga.us/",
-   "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/FCHSCTAEPathwayGuide"
+   "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/FCHSCTAEPathwayGuide",
+   "pathwayPages": {
+    "Biotechnology": "https://fchs.forsyth.k12.ga.us/academics/academies/stem-academy"
+   }
   },
   "fva": {
    "name": "Forsyth Virtual Academy",
    "url": "https://ace.forsyth.k12.ga.us/forsyth-virtual-academy",
-   "guideUrl": "https://docs.google.com/document/d/1i4Zj6Nxy4n0LRuj-z7vqL9iNLrfbATQtC7UiB4vUVPk/edit?tab=t.0"
+   "guideUrl": "https://docs.google.com/document/d/1i4Zj6Nxy4n0LRuj-z7vqL9iNLrfbATQtC7UiB4vUVPk/edit?tab=t.0",
+   "pathwayPages": {
+    "Public Health": "https://ace.forsyth.k12.ga.us/forsyth-virtual-academy/our-program"
+   }
   },
   "lambert": {
    "name": "Lambert High School",
    "url": "https://lhs.forsyth.k12.ga.us/",
-   "guideUrl": "https://resources.finalsite.net/images/v1786123797/forsythk12gaus/LambertHSCTAEPathway"
+   "guideUrl": "https://resources.finalsite.net/images/v1786123797/forsythk12gaus/LambertHSCTAEPathway",
+   "pathwayPages": {
+    "Biotechnology": "https://lhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare",
+    "Phlebotomy": "https://lhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare",
+    "Sports Medicine": "https://lhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare"
+   }
   },
   "north": {
    "name": "North Forsyth High School",
    "url": "https://nfhs.forsyth.k12.ga.us/",
-   "guideUrl": "https://resources.finalsite.net/images/v1786123743/forsythk12gaus/NFHSCTAEPathway"
+   "guideUrl": "https://resources.finalsite.net/images/v1786123743/forsythk12gaus/NFHSCTAEPathway",
+   "pathwayPages": {
+    "Sports Medicine": "https://nfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/sports-medicinepublic-health",
+    "Public Health": "https://nfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/sports-medicinepublic-health"
+   }
   },
   "south": {
    "name": "South Forsyth High School",
    "url": "https://sfhs.forsyth.k12.ga.us/",
-   "guideUrl": "https://resources.finalsite.net/images/v1786123714/forsythk12gaus/SFHSCTAEPathwayGuideSheets"
+   "guideUrl": "https://resources.finalsite.net/images/v1786123714/forsythk12gaus/SFHSCTAEPathwayGuideSheets",
+   "pathwayPages": {
+    "Biotechnology": "http://sfhs.forsyth.k12.ga.us/academics/career-tech/healthcarebiotechnology",
+    "Mental Health Professional": "http://sfhs.forsyth.k12.ga.us/academics/career-tech/essentials-of-healthcare"
+   }
   },
   "west": {
    "name": "West Forsyth High School",
    "url": "https://wfhs.forsyth.k12.ga.us/",
-   "guideUrl": "https://resources.finalsite.net/forsythk12gaus/WFHSCTAEPathwayGuideSheets"
+   "guideUrl": "https://resources.finalsite.net/forsythk12gaus/WFHSCTAEPathwayGuideSheets",
+   "pathwayPages": {
+    "Allied Health & Medicine": "https://wfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare"
+   }
   }
  },
  "eduLevels": {

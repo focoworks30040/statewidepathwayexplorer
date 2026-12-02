@@ -866,3 +866,4 @@ a { color: inherit; }
 a.hd-key, a.hd-badge { text-decoration: none; transition: box-shadow 0.15s ease; }
 a.hd-key:hover, a.hd-badge:hover { box-shadow: inset 0 0 0 1.5px var(--hd); }
 a.hd-key span, a.hd-badge span { margin-left: 4px; font-size: 0.9em; }
+.pathway-list .pathway-page-link { display: inline-block; margin: 0 0 2px; font-size: 13px; font-weight: 400; }
