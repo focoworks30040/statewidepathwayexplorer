@@ -11933,7 +11933,9 @@ window.FOCO = {
      "group": "usg",
      "site": "https://www.savannahstate.edu",
      "nearestCampus": "Savannah",
-     "miles": 234
+     "miles": 234,
+     "logo": "img/logos/savannah-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Savannah_state_univ_logo.png"
     },
     {
      "name": "Valdosta State University",
@@ -12177,7 +12179,9 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.scad.edu/",
      "nearestCampus": "Atlanta",
-     "miles": 34
+     "miles": 34,
+     "logo": "img/logos/savannah-college-of-art-and-design.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Scad_college_art_design_logo.png"
     },
     {
      "name": "Morehouse College",
@@ -12202,7 +12206,9 @@ window.FOCO = {
      "group": "private",
      "site": "https://morehouse.edu/",
      "nearestCampus": "Atlanta",
-     "miles": 37
+     "miles": 37,
+     "logo": "img/logos/morehouse-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Morehouse_college_textlogo.png"
     },
     {
      "name": "Spelman College",
@@ -12321,7 +12327,9 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.shorter.edu/",
      "nearestCampus": "Rome",
-     "miles": 61
+     "miles": 61,
+     "logo": "img/logos/shorter-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Shorter_univ_simplelogo.png"
     },
     {
      "name": "Covenant College",
@@ -12492,7 +12500,9 @@ window.FOCO = {
      "group": "other",
      "site": "https://www.gmc.edu/",
      "nearestCampus": "Milledgeville",
-     "miles": 94
+     "miles": 94,
+     "logo": "img/logos/georgia-military-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Military_College_logo.png"
     }
    ]
   }
