@@ -6267,6 +6267,7 @@ window.FOCO = {
   "north": {
    "name": "North Forsyth High School",
    "short": "NFHS",
+   "logo": "img/logos/hs-north.png",
    "url": "https://nfhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/v1786123743/forsythk12gaus/NFHSCTAEPathway",
    "pathwayPages": {
