@@ -327,7 +327,7 @@
       ${ind.growthSource ? `<p class="fine">Growth: ${esc(ind.growthSource)}.</p>` : ""}
 
       <h3 class="dlg-h dlg-h--center">Careers in ${esc(ind.name)}</h3>
-      ${careerIds.some((cid) => isHighDemand(CAREERS[cid])) ? `<p class="center-note"><span class="hd-key"><i class="hd-dot" aria-hidden="true"></i>Georgia High-Demand Career</span></p>` : `<p class="center-note">${careerIds.length} careers, A to Z.</p>`}
+      ${careerIds.some((cid) => isHighDemand(CAREERS[cid])) ? `<p class="center-note"><a class="hd-key" href="https://www.tcsg.edu/ga-high-demand/" target="_blank" rel="noopener"><i class="hd-dot" aria-hidden="true"></i>Georgia High-Demand Career List <span aria-hidden="true">↗</span></a></p>` : `<p class="center-note">${careerIds.length} careers, A to Z.</p>`}
       <div class="career-cols">${careerIds.map((cid) => {
         const hd = isHighDemand(CAREERS[cid]);
         return `<button class="career-btn${hd ? " is-hd" : ""}" type="button" data-career="${cid}"${hd ? ' aria-label="' + esc(CAREERS[cid].title) + ', Georgia High-Demand Career"' : ""}>${hd ? '<i class="hd-dot" aria-hidden="true"></i>' : ""}${esc(CAREERS[cid].title)}</button>`;
@@ -889,7 +889,7 @@
     $("#careerDialogBody").innerHTML = `
       <button class="sheet__close" type="button" data-close aria-label="Close">✕</button>
       <p class="dlg-sector">${c.inds.map((i) => esc(indById[i].name)).join(" · ")}${c.gem ? ' · <span class="gem-label">Hidden gem</span>' : ""}</p>
-      ${isHighDemand(c) ? `<p class="hd-badge"><i class="hd-dot" aria-hidden="true"></i>Georgia High-Demand Career</p>` : ""}
+      ${isHighDemand(c) ? `<p><a class="hd-badge" href="https://www.tcsg.edu/ga-high-demand/" target="_blank" rel="noopener"><i class="hd-dot" aria-hidden="true"></i>Georgia High-Demand Career <span aria-hidden="true">↗</span></a></p>` : ""}
       <h2 class="dlg-title" id="dlgTitle">${esc(c.title)}</h2>
       <p class="dlg-summary">${esc(c.summary)}</p>
       <div class="stats">
