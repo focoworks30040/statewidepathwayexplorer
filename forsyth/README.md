@@ -41,3 +41,7 @@ Industries, school programs, high-school pathways, employers, and the 43 careers
 The other 40 careers are statewide roles. They're there so "Dream bigger" can show the whole team around a familiar job (anesthesiologist, perfusionist, surgical tech, and so on), and their pay is an approximate Georgia median.
 
 Campus map locations are approximate.
+
+### High school logos
+Each high school in `highSchools` (js/data-forsyth.js) can take a `"logo": "img/logos/hs-<key>.png"` field.
+Until one is added, the site shows the school's initials (`"short"`) in a blue tile.

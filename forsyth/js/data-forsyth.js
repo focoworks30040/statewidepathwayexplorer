@@ -6206,6 +6206,7 @@ window.FOCO = {
  "highSchools": {
   "alliance": {
    "name": "Alliance Academy for Innovation",
+   "short": "AAI",
    "url": "https://alliance.forsyth.k12.ga.us/",
    "guideUrl": "https://forsythk12org-my.sharepoint.com/personal/f38141_forsythk12_org",
    "pathwayPages": {
@@ -6216,6 +6217,7 @@ window.FOCO = {
   },
   "denmark": {
    "name": "Denmark High School",
+   "short": "DHS",
    "url": "https://dhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/DenmarkHSCTAEPathwayGuide",
    "pathwayPages": {
@@ -6224,6 +6226,7 @@ window.FOCO = {
   },
   "east": {
    "name": "East Forsyth High School",
+   "short": "EFHS",
    "url": "https://efhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/EFHSCTAEPathwayguidesheet",
    "pathwayPages": {
@@ -6232,6 +6235,7 @@ window.FOCO = {
   },
   "central": {
    "name": "Forsyth Central High School",
+   "short": "FCHS",
    "url": "https://fchs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/FCHSCTAEPathwayGuide",
    "pathwayPages": {
@@ -6240,6 +6244,7 @@ window.FOCO = {
   },
   "fva": {
    "name": "Forsyth Virtual Academy",
+   "short": "FVA",
    "url": "https://ace.forsyth.k12.ga.us/forsyth-virtual-academy",
    "guideUrl": "https://docs.google.com/document/d/1i4Zj6Nxy4n0LRuj-z7vqL9iNLrfbATQtC7UiB4vUVPk/edit?tab=t.0",
    "pathwayPages": {
@@ -6248,6 +6253,7 @@ window.FOCO = {
   },
   "lambert": {
    "name": "Lambert High School",
+   "short": "LHS",
    "url": "https://lhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/v1786123797/forsythk12gaus/LambertHSCTAEPathway",
    "pathwayPages": {
@@ -6258,6 +6264,7 @@ window.FOCO = {
   },
   "north": {
    "name": "North Forsyth High School",
+   "short": "NFHS",
    "url": "https://nfhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/v1786123743/forsythk12gaus/NFHSCTAEPathway",
    "pathwayPages": {
@@ -6267,6 +6274,7 @@ window.FOCO = {
   },
   "south": {
    "name": "South Forsyth High School",
+   "short": "SFHS",
    "url": "https://sfhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/v1786123714/forsythk12gaus/SFHSCTAEPathwayGuideSheets",
    "pathwayPages": {
@@ -6276,6 +6284,7 @@ window.FOCO = {
   },
   "west": {
    "name": "West Forsyth High School",
+   "short": "WFHS",
    "url": "https://wfhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/forsythk12gaus/WFHSCTAEPathwayGuideSheets",
    "pathwayPages": {
