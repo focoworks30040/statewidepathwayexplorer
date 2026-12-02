@@ -6280,6 +6280,7 @@ window.FOCO = {
   "south": {
    "name": "South Forsyth High School",
    "short": "SFHS",
+   "logo": "img/logos/hs-south.png",
    "url": "https://sfhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/v1786123714/forsythk12gaus/SFHSCTAEPathwayGuideSheets",
    "pathwayPages": {
