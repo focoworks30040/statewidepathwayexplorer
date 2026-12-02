@@ -6228,6 +6228,7 @@ window.FOCO = {
   "east": {
    "name": "East Forsyth High School",
    "short": "EFHS",
+   "logo": "img/logos/hs-east.png",
    "url": "https://efhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/EFHSCTAEPathwayguidesheet",
    "pathwayPages": {
