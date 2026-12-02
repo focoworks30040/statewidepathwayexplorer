@@ -271,12 +271,14 @@
         <a class="link learn-school__all" href="${esc(S.programsUrl || S.site)}" target="_blank" rel="noopener">All programs ›</a>
       </header>
       <ul class="learn-grid">${list.map((p) => `<li class="learn-tile">
-        <a class="learn-tile__name" href="${esc(schoolUrl(school, p))}" target="_blank" rel="noopener">${esc(p.name)}</a>
+        ${school === "fcs"
+          ? `<button class="learn-tile__name learn-tile__name--btn" type="button" data-pathway="${esc(p.name)}">${esc(p.name)}</button>`
+          : `<a class="learn-tile__name" href="${esc(schoolUrl(school, p))}" target="_blank" rel="noopener">${esc(p.name)}</a>`}
         ${p.desc ? `<p class="learn-tile__desc">${esc(p.desc)}</p>` : ""}
         ${p.highSchools && p.highSchools.length ? `<p class="learn-tile__label">Offered at</p>
           <div class="learn-tile__chips">${p.highSchools.map((k) => `<span>${esc(HIGH_SCHOOLS[k].name.replace(" High School", ""))}</span>`).join("")}</div>` : ""}
-        ${p.careers.length ? `<p class="learn-tile__label">Leads to</p>
-          <div class="learn-tile__chips">${p.careers.map((cid) => `<button class="mini-chip" type="button" data-career="${cid}">${esc(CAREERS[cid].title)}</button>`).join("")}</div>` : ""}
+        ${(() => { const leads = school === "fcs" ? pathwayCareers(p.name).filter((id) => CAREERS[id].inds.includes(ind.id)).slice(0, 6) : p.careers; return leads.length ? `<p class="learn-tile__label">Leads to</p>
+          <div class="learn-tile__chips">${leads.map((cid) => `<button class="mini-chip" type="button" data-career="${cid}">${esc(CAREERS[cid].title)}</button>`).join("")}</div>` : ""; })()}
       </li>`).join("")}</ul>
     </section>`;
   }
@@ -719,7 +721,7 @@
       if (state.localOnly && !c.local) return false;
       if (state.hdOnly && !isHighDemand(c)) return false;
       if (q) {
-        const hay = [c.title, c.summary, ...c.inds.map((i) => indById[i].name), c.learn, c.dayText, c.tcsg, c.usg, ...(c.day || []), ...(c.hs || []), ...(c.employers || [])].join(" ").toLowerCase();
+        const hay = [c.title, c.summary, ...c.inds.map((i) => indById[i].name), c.learn, c.dayText, c.tcsg, c.usg, ...(c.day || []), ...(c.fcsPathways || []), ...(c.employers || [])].join(" ").toLowerCase();
         if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -755,31 +757,75 @@
   }
 
   // ── Career dialog ───────────────────────────────────────
+  function pathwayButtons(names) {
+    return `<span class="pathway-btns">${names.map((n) => `<button class="pathway-btn" type="button" data-pathway="${esc(n)}">${esc(n)} <span aria-hidden="true">›</span></button>`).join("")}</span>`;
+  }
+
   function pathSteps(c) {
     const steps = [];
+    const hs = c.fcsPathways || [];
+    steps.push({ h: "In high school · Forsyth County Schools CTAE pathways", html: hs.length
+      ? `${pathwayButtons(hs)}<span>Select a pathway to see which high schools offer it. Ask about Dual Enrollment to earn college credit early.</span>`
+      : `<span>Ask your counselor about related CTAE pathways and Dual Enrollment.</span>` });
     if (c.local) {
       const by = (school) => c.programs.filter((p) => p.school === school).map((p) => p.name);
-      const fcs = by("fcs"), lanier = by("lanier"), ung = by("ung");
-      const hsFor = (name) => {
-        for (const ind of INDUSTRIES) {
-          const p = ind.programs.fcs.find((x) => x.name === name);
-          if (p && p.highSchools && p.highSchools.length) return p.highSchools.map((k) => HIGH_SCHOOLS[k].name.replace(" High School", "")).join(", ");
-        }
-        return "";
-      };
-      steps.push({ h: "In high school · Forsyth County Schools", t: fcs.length
-        ? fcs.map((n) => `${n} pathway${hsFor(n) ? ` (${hsFor(n)})` : ""}`).join("; ") + ". Ask about Dual Enrollment to earn college credit early."
-        : "Ask your counselor about related CTAE pathways and Dual Enrollment." });
+      const lanier = by("lanier"), ung = by("ung");
       if (lanier.length) steps.push({ h: "Lanier Technical College", t: lanier.join(" · ") });
       if (ung.length) steps.push({ h: "University of North Georgia", t: ung.join(" · ") });
       steps.push({ h: "Start your career", t: `${c.title}. Recommended route: ${c.learn}.` });
     } else {
-      steps.push({ h: "In high school", t: (c.hs || []).join(" · ") + ". Ask about Dual Enrollment to earn college credit early." });
       if (c.tcsg) steps.push({ h: "Technical college", t: `${c.tcsg}. Ask Lanier Technical College what it offers.` });
       if (c.usg) steps.push({ h: "University", t: c.usg });
       steps.push({ h: "Start your career", t: `${c.title}, about ${c.years} of training after high school.` });
     }
     return steps;
+  }
+
+  // ── CTAE pathway sheet (like the original site's program drawer) ──
+  const PATHWAYS = {};
+  INDUSTRIES.forEach((ind) => ind.programs.fcs.forEach((p) => {
+    const pw = (PATHWAYS[p.name] ||= { name: p.name, desc: p.desc, inds: [], highSchools: [] });
+    if (!pw.desc && p.desc) pw.desc = p.desc;
+    if (!pw.inds.includes(ind.id)) pw.inds.push(ind.id);
+    (p.highSchools || []).forEach((k) => { if (!pw.highSchools.includes(k)) pw.highSchools.push(k); });
+  }));
+
+  // Careers whose CTAE pathways include this one; local careers first.
+  function pathwayCareers(name) {
+    return Object.keys(CAREERS).filter((id) => (CAREERS[id].fcsPathways || []).includes(name))
+      .sort((a, b) => (CAREERS[b].local - CAREERS[a].local) || CAREERS[a].title.localeCompare(CAREERS[b].title));
+  }
+
+  function openPathway(name) {
+    const pw = PATHWAYS[name];
+    if (!pw) return;
+    const careers = pathwayCareers(name);
+    const employers = [];
+    careers.forEach((id) => (CAREERS[id].employers || []).forEach((e) => { if (!employers.includes(e)) employers.push(e); }));
+    $("#pathwayDialogBody").innerHTML = `
+      <button class="sheet__close" type="button" data-close aria-label="Close">✕</button>
+      <p class="dlg-sector">Forsyth County Schools · CTAE pathway</p>
+      <h2 class="dlg-title dlg-title--sm" id="pathwayTitle">${esc(name)}</h2>
+      <p class="emp-meta">${esc(SCHOOLS.fcs.stage)}</p>
+      <h3 class="dlg-h">About this pathway</h3>
+      <p class="dlg-text">${esc(pw.desc || "A high school career pathway that builds skills valued by Forsyth County companies in this industry. Ask your school's CTAE counselor about courses and credentials.")}</p>
+      <h3 class="dlg-h">Part of</h3>
+      <div class="tag-list pathway-tags">${pw.inds.map((i) => `<span><i class="ind-dot" style="--ind:${indById[i].color}"></i>${esc(indById[i].name)}</span>`).join("")}<span>Career, technical &amp; agricultural education</span></div>
+      <h3 class="dlg-h">High schools offering this pathway</h3>
+      ${pw.highSchools.length ? `<ul class="feeder-list">${pw.highSchools.map((k) => `<li style="--school:${SCHOOLS.fcs.color}">
+          <a class="link" href="${esc(HIGH_SCHOOLS[k].url)}" target="_blank" rel="noopener">${esc(HIGH_SCHOOLS[k].name)}</a><span>Visit site ↗</span></li>`).join("")}</ul>
+        <p class="fine">Not every campus is listed. Confirm current pathway availability with your school's CTAE counselor.</p>`
+        : `<p class="dlg-text">Specific high schools weren't listed for this pathway. Visit the <a class="link" href="${esc(SCHOOLS.fcs.programsUrl)}" target="_blank" rel="noopener">Forsyth County Schools CTAE site</a> or ask a school counselor.</p>`}
+      <h3 class="dlg-h">Careers this pathway leads to</h3>
+      <div class="related">${careers.map((id) => `<button class="chip${CAREERS[id].local ? " chip--local" : ""}" type="button" data-career="${id}">${esc(CAREERS[id].title)}</button>`).join("")}</div>
+      ${employers.length ? `<h3 class="dlg-h">Forsyth companies that hire for this pathway</h3>
+        <ul class="emp-grid">${employers.slice(0, 10).map((n) => `<li>${employerLink(n)}</li>`).join("")}</ul>` : ""}
+      <div class="dlg-actions">
+        <a class="pill pill--outline pill--lg" href="${esc(SCHOOLS.fcs.programsUrl)}" target="_blank" rel="noopener">Forsyth County Schools CTAE ↗</a>
+      </div>`;
+    const dlg = $("#pathwayDialog");
+    if (!dlg.open) dlg.showModal();
+    dlg.scrollTop = 0;
   }
 
   function openCareer(id) {
@@ -801,7 +847,7 @@
       <h3 class="dlg-h">A day on the job</h3>
       ${c.local ? `<p class="dlg-text">${esc(c.dayText)}</p>` : `<ul class="dlg-list">${c.day.map((d) => `<li>${esc(d)}</li>`).join("")}</ul>`}
       <h3 class="dlg-h">Your path in Forsyth County</h3>
-      <ol class="path">${pathSteps(c).map((s) => `<li><strong>${esc(s.h)}</strong><span>${esc(s.t)}</span></li>`).join("")}</ol>
+      <ol class="path">${pathSteps(c).map((s) => `<li><strong>${esc(s.h)}</strong>${s.html || `<span>${esc(s.t)}</span>`}</li>`).join("")}</ol>
       ${c.local && c.employers.length ? `<h3 class="dlg-h">Forsyth companies that hire this role</h3>
         <ul class="emp-grid">${c.employers.map((n) => `<li>${employerLink(n)}</li>`).join("")}</ul>` : ""}
       <h3 class="dlg-h">Meet a recent grad</h3>
@@ -847,7 +893,9 @@
   // Does the selected career's training list include this program?
   const matches = (school, name) => {
     const c = state.career ? CAREERS[state.career] : null;
-    return !!(c && c.local && c.programs.some((x) => x.school === school && x.name === name));
+    if (!c) return false;
+    if (school === "fcs") return (c.fcsPathways || []).includes(name);
+    return !!(c.local && c.programs.some((x) => x.school === school && x.name === name));
   };
 
   function schoolCard(school) {
@@ -887,9 +935,9 @@
       body = `<p class="hs-name"><a class="link" href="${esc(hs.url)}" target="_blank" rel="noopener">${esc(hs.name)} ›</a></p>
         <p class="muted-note">${list.length} career pathway${list.length === 1 ? "" : "s"} in Forsyth's top industries. Tap a career to learn more.</p>
         <ul class="pathway-list">${list.map((p) => `<li class="${matches("fcs", p.name) ? "is-match" : ""}">
-          <span class="name">${esc(p.name)}</span>
+          <button class="name pathway-name" type="button" data-pathway="${esc(p.name)}">${esc(p.name)} <span aria-hidden="true">›</span></button>
           <span class="pathway-inds">${p.inds.map((i) => `<span><i class="ind-dot" style="--ind:${indById[i].color}"></i>${esc(indById[i].name)}</span>`).join("")}</span>
-          ${p.careers.length ? `<span class="pathway-careers">${p.careers.map((cid) => `<button class="mini-chip" type="button" data-career="${cid}">${esc(CAREERS[cid].title)}</button>`).join("")}</span>` : ""}
+          ${pathwayCareers(p.name).length ? `<span class="pathway-careers">${pathwayCareers(p.name).slice(0, 6).map((cid) => `<button class="mini-chip" type="button" data-career="${cid}">${esc(CAREERS[cid].title)}</button>`).join("")}</span>` : ""}
         </li>`).join("")}</ul>`;
     }
     return `<div class="panel-card">
@@ -972,6 +1020,8 @@
       if (progBtn) { openPrograms(progBtn.dataset.programs, progBtn.dataset.ind); return; }
       const pf = t.closest("[data-prog-filter]");
       if (pf) { progFilter = pf.dataset.progFilter || null; renderPrograms(); return; }
+      const pwBtn = t.closest("[data-pathway]");
+      if (pwBtn) { openPathway(pwBtn.dataset.pathway); return; }
       const emp = t.closest("[data-employer]");
       if (emp) { openEmployer(emp.dataset.employer); return; }
       const tab = t.closest("[data-ind-tab]");
@@ -1012,7 +1062,7 @@
       }
       const card = t.closest("[data-career]");
       if (card) {
-        ["#savedDialog", "#videoDialog", "#industryDialog", "#employerDialog", "#tcsgDialog"].forEach((sel) => { const d = $(sel); if (d.open) d.close(); });
+        ["#savedDialog", "#videoDialog", "#industryDialog", "#employerDialog", "#tcsgDialog", "#pathwayDialog"].forEach((sel) => { const d = $(sel); if (d.open) d.close(); });
         openCareer(card.dataset.career);
       }
     });

@@ -15,6 +15,9 @@
 // usgPrograms lists university programs (University System of Georgia, then
 // private Georgia colleges), by industry, for the university options view.
 //
+// Each career's fcsPathways lists the Forsyth County Schools CTAE pathways that
+// lead to it (the original FOCO Works mapping where it exists).
+//
 // Edit this file directly to change what the site shows.
 window.FOCO = {
  "careers": {
@@ -34,10 +37,6 @@ window.FOCO = {
    "wage": 53500,
    "learn": "Lanier Tech Welding & Joining Technology or equivalent certificate",
    "dayText": "You read blueprints, set up welding equipment, and join metal parts for local manufacturers. Mornings often involve inspecting completed welds and adjusting settings for precision work. High demand and strong overtime opportunities.",
-   "hs": [
-    "Welding pathway",
-    "Geometry"
-   ],
    "programs": [
     {
      "school": "lanier",
@@ -54,6 +53,10 @@ window.FOCO = {
    "also": [
     "cnc",
     "maintenancetech"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology",
+    "Construction & Carpentry"
    ]
   },
   "cnc": {
@@ -72,9 +75,6 @@ window.FOCO = {
    "wage": 51000,
    "learn": "Lanier Tech Precision Machining & Manufacturing",
    "dayText": "You program and operate CNC equipment to cut metal parts to exact tolerances. Work includes reading technical drawings, setting up tooling, and checking finished parts with measuring instruments.",
-   "hs": [
-    "Automotive Technology"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -95,6 +95,9 @@ window.FOCO = {
     "welder",
     "qualitytech",
     "mecheng"
+   ],
+   "fcsPathways": [
+    "Automotive Technology"
    ]
   },
   "mechatronics": {
@@ -114,9 +117,6 @@ window.FOCO = {
    "wage": 58500,
    "learn": "Lanier Tech Mechatronics Technology (A.A.S.)",
    "dayText": "You maintain and troubleshoot automated production lines — part electrical, part mechanical, part software. A typical shift might involve diagnosing a sensor fault, then programming a small fix on a PLC.",
-   "hs": [
-    "Mechatronics"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -150,6 +150,9 @@ window.FOCO = {
     "robotics",
     "mecheng",
     "evtech"
+   ],
+   "fcsPathways": [
+    "Mechatronics"
    ]
   },
   "automationtech": {
@@ -169,10 +172,6 @@ window.FOCO = {
    "wage": 62000,
    "learn": "Lanier Tech Automation Technology (A.A.S.) or Mechatronics",
    "dayText": "You install, program, and service robotic systems and automated assembly equipment. Forsyth County's manufacturing base — especially electronics and machining — keeps demand high year-round.",
-   "hs": [
-    "Engineering & Technology",
-    "Mechatronics"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -213,6 +212,10 @@ window.FOCO = {
     "mechatronics",
     "robotics",
     "electricaltech"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology",
+    "Mechatronics"
    ]
   },
   "mfgeng": {
@@ -231,9 +234,6 @@ window.FOCO = {
    "wage": 77000,
    "learn": "UNG Engineering Technology (A.S.) or B.S. Engineering",
    "dayText": "You design production processes, improve efficiency, and solve quality problems on the floor. Expect a mix of desk work analyzing data and time walking the line with operators.",
-   "hs": [
-    "Engineering & Technology"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -267,6 +267,9 @@ window.FOCO = {
     "mecheng",
     "qualitytech",
     "drafter"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
    ]
   },
   "qualitytech": {
@@ -285,11 +288,6 @@ window.FOCO = {
    "wage": 46500,
    "learn": "Lanier Tech Precision Machining or any manufacturing certificate",
    "dayText": "You measure and test finished parts using calipers, gauges, and inspection software to verify they meet spec. Attention to detail is the core skill — a missed defect can affect safety.",
-   "hs": [
-    "Automotive Technology",
-    "Heavy Equipment Operations",
-    "Construction & Carpentry"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -318,6 +316,11 @@ window.FOCO = {
     "indeng",
     "cnc",
     "foodscientist"
+   ],
+   "fcsPathways": [
+    "Automotive Technology",
+    "Heavy Equipment Operations",
+    "Construction & Carpentry"
    ]
   },
   "drafter": {
@@ -336,9 +339,6 @@ window.FOCO = {
    "wage": 55000,
    "learn": "Lanier Tech Drafting Technology or FCS Engineering & Technology pathway",
    "dayText": "You translate engineer sketches and verbal specs into precise 2D and 3D digital models using AutoCAD or SolidWorks. Files you produce go directly to the shop floor.",
-   "hs": [
-    "Engineering & Technology"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -366,6 +366,9 @@ window.FOCO = {
     "mfgeng",
     "mecheng",
     "cnc"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
    ]
   },
   "electricaltech": {
@@ -384,7 +387,6 @@ window.FOCO = {
    "wage": 56000,
    "learn": "Lanier Tech Electrical Systems Technology or FCS Engineering & Technology pathway",
    "dayText": "You install, wire, and troubleshoot the electrical systems and control panels that keep production equipment running. Work ranges from new equipment installs to emergency repairs on the plant floor.",
-   "hs": [],
    "programs": [],
    "employers": [
     "Siemens Corporation",
@@ -396,6 +398,10 @@ window.FOCO = {
     "mechatronics",
     "automationtech",
     "eleceng"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology",
+    "Mechatronics"
    ]
   },
   "rn": {
@@ -414,10 +420,6 @@ window.FOCO = {
    "wage": 74000,
    "learn": "Lanier Tech A.S. in Nursing (ASN) or UNG BSN",
    "dayText": "Your day moves fast — assessing patients, administering medications, and coordinating care across a busy floor. Forsyth's hospitals and urgent care clinics are among the county's largest employers.",
-   "hs": [
-    "Allied Health & Medicine",
-    "Public Health"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -452,7 +454,11 @@ window.FOCO = {
     "crna",
     "cna"
    ],
-   "soc": "29-1141"
+   "soc": "29-1141",
+   "fcsPathways": [
+    "Allied Health & Medicine",
+    "Public Health"
+   ]
   },
   "dentalhyg": {
    "title": "Dental Hygienist",
@@ -470,10 +476,6 @@ window.FOCO = {
    "wage": 69000,
    "learn": "Lanier Tech Dental Hygiene (A.A.S.)",
    "dayText": "You clean teeth, take X-rays, and screen patients for gum disease and oral cancer — often seeing six or more patients per day in one of Forsyth County's many dental practices.",
-   "hs": [
-    "Biology",
-    "Chemistry"
-   ],
    "programs": [
     {
      "school": "lanier",
@@ -491,7 +493,10 @@ window.FOCO = {
     "radtech",
     "dentalasst"
    ],
-   "soc": "29-1292"
+   "soc": "29-1292",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "medassist": {
    "title": "Medical Assistant",
@@ -509,12 +514,6 @@ window.FOCO = {
    "wage": 39000,
    "learn": "Lanier Tech Medical Assisting (diploma or A.A.S.)",
    "dayText": "You room patients, take vitals, assist physicians during exams, and handle administrative tasks like scheduling and insurance forms. A great entry point into healthcare.",
-   "hs": [
-    "Allied Health & Medicine",
-    "Sports Medicine",
-    "Mental Health Professional",
-    "Public Health"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -564,7 +563,13 @@ window.FOCO = {
     "pa",
     "phlebotomist"
    ],
-   "soc": "31-9092"
+   "soc": "31-9092",
+   "fcsPathways": [
+    "Allied Health & Medicine",
+    "Sports Medicine",
+    "Mental Health Professional",
+    "Public Health"
+   ]
   },
   "paramedic": {
    "title": "EMT / Paramedic",
@@ -582,10 +587,6 @@ window.FOCO = {
    "wage": 45000,
    "learn": "Lanier Tech EMS Education (EMT or Paramedic certificate)",
    "dayText": "You respond to 911 calls, stabilize patients, and transport them to care. Shifts are high-energy and unpredictable — Forsyth County's rapid growth keeps call volume rising.",
-   "hs": [
-    "Sports Medicine",
-    "Emergency Medical Services"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -611,6 +612,10 @@ window.FOCO = {
    "also": [
     "rn",
     "pa"
+   ],
+   "fcsPathways": [
+    "Sports Medicine",
+    "Emergency Medical Services"
    ]
   },
   "radtech": {
@@ -630,11 +635,6 @@ window.FOCO = {
    "wage": 63000,
    "learn": "Lanier Tech Radiologic Technology / CT (A.A.S.)",
    "dayText": "You position patients and operate X-ray, CT, and MRI equipment to produce the diagnostic images doctors use to guide treatment. Precision and patient communication are both key.",
-   "hs": [
-    "Physics",
-    "Anatomy",
-    "Health Science pathway"
-   ],
    "programs": [
     {
      "school": "lanier",
@@ -655,7 +655,10 @@ window.FOCO = {
     "physician",
     "surgtech"
    ],
-   "soc": "29-2034"
+   "soc": "29-2034",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "pta": {
    "title": "Physical Therapist Assistant",
@@ -673,10 +676,6 @@ window.FOCO = {
    "wage": 58000,
    "learn": "Lanier Tech Physical Therapist Assistant (A.A.S.)",
    "dayText": "You guide patients through exercises and treatments prescribed by a physical therapist, track progress, and help people recover mobility after injury or surgery. Most days are spent hands-on in a clinic or rehab setting.",
-   "hs": [
-    "Anatomy",
-    "Sports Medicine pathway"
-   ],
    "programs": [],
    "employers": [
     "Encompass Health Rehabilitation Hospital",
@@ -688,7 +687,11 @@ window.FOCO = {
     "athletictrainer",
     "ota"
    ],
-   "soc": "31-2021"
+   "soc": "31-2021",
+   "fcsPathways": [
+    "Sports Medicine",
+    "Allied Health & Medicine"
+   ]
   },
   "healthinfo": {
    "title": "Health Information Specialist",
@@ -706,7 +709,6 @@ window.FOCO = {
    "wage": 48000,
    "learn": "Lanier Tech Health Information Management",
    "dayText": "You manage patient records, code diagnoses and procedures for billing, and make sure health data stays accurate and secure under HIPAA rules. A behind-the-scenes role essential to every clinic and hospital.",
-   "hs": [],
    "programs": [],
    "employers": [
     "Northside Hospital-Forsyth",
@@ -717,7 +719,11 @@ window.FOCO = {
     "medassist",
     "dataanalyst"
    ],
-   "soc": "29-2072"
+   "soc": "29-2072",
+   "fcsPathways": [
+    "Allied Health & Medicine",
+    "Computer Science & IT"
+   ]
   },
   "phlebotomist": {
    "title": "Phlebotomist",
@@ -736,10 +742,6 @@ window.FOCO = {
    "wage": 36000,
    "learn": "FCS Phlebotomy pathway or Lanier Tech certificate",
    "dayText": "You draw blood specimens for lab testing — a fast-paced role with lots of patient interaction across hospitals, clinics, and standalone lab sites.",
-   "hs": [
-    "Clinical Lab",
-    "Phlebotomy"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -765,7 +767,11 @@ window.FOCO = {
     "cna",
     "medassist"
    ],
-   "soc": "31-9097"
+   "soc": "31-9097",
+   "fcsPathways": [
+    "Clinical Lab",
+    "Phlebotomy"
+   ]
   },
   "labtech": {
    "title": "Lab Technician",
@@ -784,11 +790,6 @@ window.FOCO = {
    "wage": 48000,
    "learn": "Lanier Tech or UNG Clinical Health Sciences / Biology",
    "dayText": "You run tests on blood, tissue, and other specimens using analyzers and microscopes, then report results to physicians. Forsyth's growing lab and life-sciences sector has strong demand.",
-   "hs": [
-    "Clinical Lab",
-    "Biotechnology",
-    "Public Health"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -822,7 +823,12 @@ window.FOCO = {
     "phlebotomist",
     "researchasst"
    ],
-   "soc": "29-2018"
+   "soc": "29-2018",
+   "fcsPathways": [
+    "Clinical Lab",
+    "Biotechnology",
+    "Public Health"
+   ]
   },
   "biologist": {
    "title": "Biologist",
@@ -840,7 +846,6 @@ window.FOCO = {
    "wage": 64000,
    "learn": "UNG Biology (B.S.) or Chemistry (B.S.)",
    "dayText": "You design and conduct experiments, analyze data, and write reports in a laboratory or field setting. Entry-level roles often support senior researchers at biotech and pharmaceutical firms.",
-   "hs": [],
    "programs": [
     {
      "school": "ung",
@@ -864,6 +869,9 @@ window.FOCO = {
     "chemist",
     "researchasst",
     "labtech"
+   ],
+   "fcsPathways": [
+    "Biotechnology"
    ]
   },
   "chemist": {
@@ -882,7 +890,6 @@ window.FOCO = {
    "wage": 67000,
    "learn": "UNG Chemistry (B.S.) or Chemistry with Biochemistry Concentration",
    "dayText": "You run chemical analyses, formulate or test compounds, and document results to support product development or quality programs. Work happens mostly in a lab, often alongside biologists and engineers.",
-   "hs": [],
    "programs": [],
    "employers": [
     "SYENSQO",
@@ -892,6 +899,10 @@ window.FOCO = {
     "biologist",
     "qcanalyst",
     "chemeng"
+   ],
+   "fcsPathways": [
+    "Biotechnology",
+    "Clinical Lab"
    ]
   },
   "qcanalyst": {
@@ -911,7 +922,6 @@ window.FOCO = {
    "wage": 52000,
    "learn": "UNG Clinical Health Sciences (A.S.) or Lanier Tech lab coursework",
    "dayText": "You test raw materials and finished products against specifications, document results, and flag anything out of range. Strong attention to detail keeps manufacturers and labs compliant with safety standards.",
-   "hs": [],
    "programs": [],
    "employers": [
     "SYENSQO",
@@ -922,6 +932,10 @@ window.FOCO = {
     "qualitytech",
     "chemist",
     "labtech"
+   ],
+   "fcsPathways": [
+    "Biotechnology",
+    "Clinical Lab"
    ]
   },
   "researchasst": {
@@ -940,9 +954,6 @@ window.FOCO = {
    "wage": 43500,
    "learn": "UNG Biology, Chemistry, or Clinical Health Sciences",
    "dayText": "You support scientists by preparing samples, maintaining equipment, recording data, and running standard assays. A strong launching pad for graduate school or a lab scientist role.",
-   "hs": [
-    "Biotechnology"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -969,6 +980,9 @@ window.FOCO = {
    "also": [
     "biologist",
     "labtech"
+   ],
+   "fcsPathways": [
+    "Biotechnology"
    ]
   },
   "vettech": {
@@ -988,9 +1002,6 @@ window.FOCO = {
    "wage": 40000,
    "learn": "Lanier Tech or FCS Veterinary Science pathway",
    "dayText": "You assist veterinarians with exams, anesthesia, lab work, and patient care in small-animal clinics across Forsyth. Busy practices often have openings year-round.",
-   "hs": [
-    "Veterinary Science"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1003,6 +1014,9 @@ window.FOCO = {
    ],
    "also": [
     "vet"
+   ],
+   "fcsPathways": [
+    "Veterinary Science"
    ]
   },
   "pharmtech": {
@@ -1022,11 +1036,6 @@ window.FOCO = {
    "wage": 39000,
    "learn": "FCS Clinical Lab or pharmacy tech certificate",
    "dayText": "You fill prescriptions, manage inventory, and work with insurance companies under a pharmacist's supervision. Community pharmacies and hospital settings both hire from Forsyth programs.",
-   "hs": [
-    "Chemistry",
-    "Math",
-    "Health Science pathway"
-   ],
    "programs": [],
    "employers": [
     "Magnolia Pharmacy"
@@ -1035,7 +1044,11 @@ window.FOCO = {
     "pharmacist",
     "medassist"
    ],
-   "soc": "29-2052"
+   "soc": "29-2052",
+   "fcsPathways": [
+    "Clinical Lab",
+    "Allied Health & Medicine"
+   ]
   },
   "marketing": {
    "title": "Marketing Specialist",
@@ -1053,10 +1066,6 @@ window.FOCO = {
    "wage": 58000,
    "learn": "UNG Marketing (B.B.A.) or FCS Digital Media & Communications",
    "dayText": "You create campaigns, manage social media, analyze performance data, and coordinate with designers and copywriters. Forsyth's cluster of agencies and in-house marketing teams are active hirers.",
-   "hs": [
-    "Marketing",
-    "Digital Media & Communications"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1091,6 +1100,10 @@ window.FOCO = {
     "accountexec",
     "graphicdesigner",
     "uxdesigner"
+   ],
+   "fcsPathways": [
+    "Marketing",
+    "Digital Media & Communications"
    ]
   },
   "businessanalyst": {
@@ -1110,9 +1123,6 @@ window.FOCO = {
    "wage": 67000,
    "learn": "UNG Business Administration (B.B.A.) or Accounting",
    "dayText": "You gather data on processes or performance, identify inefficiencies, and present recommendations to leadership. A role that bridges IT and operations at companies headquartered in Forsyth.",
-   "hs": [
-    "Business & Entrepreneurship"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1133,6 +1143,9 @@ window.FOCO = {
     "dataanalyst",
     "projectmgr",
     "opsmgr"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
    ]
   },
   "financialadvisor": {
@@ -1151,9 +1164,6 @@ window.FOCO = {
    "wage": 69000,
    "learn": "UNG Business Administration or Accounting (B.B.A.)",
    "dayText": "You help individuals and businesses plan for retirement, investments, and insurance needs. Many Forsyth County residents work with local advisors — a strong market for new professionals.",
-   "hs": [
-    "Finance & Accounting"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1176,6 +1186,9 @@ window.FOCO = {
     "accountant",
     "finanalyst",
     "actuary"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting"
    ]
   },
   "sales": {
@@ -1195,7 +1208,6 @@ window.FOCO = {
    "wage": 62500,
    "learn": "Any business or communications degree; FCS Business & Entrepreneurship pathway",
    "dayText": "You prospect for new clients, present solutions, and manage account relationships. Forsyth's HQ companies and agencies offer both inside and field sales roles.",
-   "hs": [],
    "programs": [],
    "employers": [
     "Sandler Sales Institute",
@@ -1206,6 +1218,10 @@ window.FOCO = {
    "also": [
     "accountexec",
     "marketing"
+   ],
+   "fcsPathways": [
+    "Marketing",
+    "Business & Entrepreneurship"
    ]
   },
   "projectmgr": {
@@ -1225,7 +1241,6 @@ window.FOCO = {
    "wage": 77500,
    "learn": "UNG Business Administration or Organizational Leadership; Lanier Tech Project Management Certificate",
    "dayText": "You scope projects, assign tasks, manage budgets, and keep teams on schedule. PM roles appear across every industry — manufacturing, healthcare IT, and professional services all need them.",
-   "hs": [],
    "programs": [
     {
      "school": "lanier",
@@ -1241,6 +1256,9 @@ window.FOCO = {
    "also": [
     "opsmgr",
     "businessanalyst"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
    ]
   },
   "hrspecialist": {
@@ -1259,10 +1277,6 @@ window.FOCO = {
    "wage": 57000,
    "learn": "UNG Business Administration or Organizational Leadership (B.A.S.)",
    "dayText": "You handle recruiting, onboarding, benefits administration, and employee relations for a company or division. Many of Forsyth's larger employers and HQ companies hire HR staff locally.",
-   "hs": [
-    "Business",
-    "Psychology"
-   ],
    "programs": [
     {
      "school": "lanier",
@@ -1281,6 +1295,9 @@ window.FOCO = {
    "also": [
     "accountant",
     "payrollspec"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
    ]
   },
   "opsmgr": {
@@ -1300,11 +1317,6 @@ window.FOCO = {
    "wage": 79000,
    "learn": "UNG Business Administration (B.B.A.) or Technology Management (B.A.S.)",
    "dayText": "You oversee day-to-day business functions — staffing, supply chain, facilities, and quality. A senior role reachable within 5–8 years from entry-level positions at local companies.",
-   "hs": [
-    "Heavy Equipment Operations",
-    "Construction & Carpentry",
-    "Business & Entrepreneurship"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1345,6 +1357,11 @@ window.FOCO = {
     "projectmgr",
     "mfgeng",
     "businessanalyst"
+   ],
+   "fcsPathways": [
+    "Heavy Equipment Operations",
+    "Construction & Carpentry",
+    "Business & Entrepreneurship"
    ]
   },
   "accountexec": {
@@ -1363,7 +1380,6 @@ window.FOCO = {
    "wage": 62500,
    "learn": "UNG Marketing (B.B.A.) or Communication (B.A.); FCS Marketing pathway",
    "dayText": "You manage a portfolio of client accounts — checking in regularly, spotting upsell opportunities, and making sure campaigns or contracts deliver results. Strong communication skills matter as much as the numbers.",
-   "hs": [],
    "programs": [],
    "employers": [
     "AWE! Creative & Marketing",
@@ -1374,6 +1390,9 @@ window.FOCO = {
    "also": [
     "sales",
     "marketing"
+   ],
+   "fcsPathways": [
+    "Marketing"
    ]
   },
   "softwaredev": {
@@ -1392,10 +1411,6 @@ window.FOCO = {
    "wage": 92500,
    "learn": "UNG Computer Science (B.S.) or Lanier Tech Computer Information Systems",
    "dayText": "You write, test, and maintain code for web apps, internal tools, or client software. Remote-friendly and in high demand — Forsyth's tech companies and HQs hire developers at all levels.",
-   "hs": [
-    "Computer Science & IT",
-    "Engineering & Technology"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1427,6 +1442,10 @@ window.FOCO = {
     "cyberanalyst",
     "datascientist",
     "cloudeng"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT",
+    "Engineering & Technology"
    ]
   },
   "networkadmin": {
@@ -1445,9 +1464,6 @@ window.FOCO = {
    "wage": 66000,
    "learn": "Lanier Tech Networking Technology or Computer Information Systems",
    "dayText": "You install and maintain the servers, switches, and firewalls that keep a business running. On-site roles at Forsyth companies offer stability; managed-services firms offer variety.",
-   "hs": [
-    "Engineering & Technology"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1477,6 +1493,9 @@ window.FOCO = {
     "itsupport",
     "cloudeng",
     "cyberanalyst"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
    ]
   },
   "cyberanalyst": {
@@ -1495,9 +1514,6 @@ window.FOCO = {
    "wage": 85000,
    "learn": "Lanier Tech Cybersecurity (A.A.S.) or UNG Cybersecurity Certificate",
    "dayText": "You monitor networks for threats, investigate alerts, and harden systems against attack. One of the fastest-growing roles in IT — every company from healthcare to manufacturing needs cyber talent.",
-   "hs": [
-    "Cybersecurity"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1522,6 +1538,9 @@ window.FOCO = {
     "pentester",
     "networkadmin",
     "softwaredev"
+   ],
+   "fcsPathways": [
+    "Cybersecurity"
    ]
   },
   "itsupport": {
@@ -1540,10 +1559,6 @@ window.FOCO = {
    "wage": 45000,
    "learn": "Lanier Tech IT Support Specialist Certificate or CompTIA A+",
    "dayText": "You're the first responder for tech problems — resetting passwords, replacing hardware, diagnosing software issues, and walking users through fixes. A strong entry point into IT careers.",
-   "hs": [
-    "IT pathway",
-    "CompTIA A+"
-   ],
    "programs": [
     {
      "school": "lanier",
@@ -1567,6 +1582,9 @@ window.FOCO = {
    "also": [
     "networkadmin",
     "cyberanalyst"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT"
    ]
   },
   "dataanalyst": {
@@ -1586,10 +1604,6 @@ window.FOCO = {
    "wage": 70000,
    "learn": "UNG Data Analytics Certificate or Computer Science (B.S.)",
    "dayText": "You pull data from business systems, clean it, analyze trends, and present findings to help leaders make decisions. SQL and Excel are daily tools; Python and Tableau are strong add-ons.",
-   "hs": [
-    "Computer Science & IT",
-    "Artificial Intelligence"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1614,6 +1628,10 @@ window.FOCO = {
     "datascientist",
     "businessanalyst",
     "aieng"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT",
+    "Artificial Intelligence"
    ]
   },
   "cloudeng": {
@@ -1632,9 +1650,6 @@ window.FOCO = {
    "wage": 90000,
    "learn": "UNG Cybersecurity Certificate / Computer Science (B.S.) or Lanier Tech Networking Technology",
    "dayText": "You build and manage cloud infrastructure — servers, storage, and networking — that businesses run their applications on. Automation, monitoring, and security are part of the daily routine.",
-   "hs": [
-    "Cloud Computing"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1651,6 +1666,9 @@ window.FOCO = {
     "networkadmin",
     "softwaredev",
     "datacentertech"
+   ],
+   "fcsPathways": [
+    "Cloud Computing"
    ]
   },
   "sysadmin": {
@@ -1669,7 +1687,6 @@ window.FOCO = {
    "wage": 70000,
    "learn": "Lanier Tech Computer Information Systems or Networking Technology",
    "dayText": "You keep servers, user accounts, and internal systems running smoothly — applying updates, managing backups, and troubleshooting outages before they affect the whole company.",
-   "hs": [],
    "programs": [],
    "employers": [
     "MDSi Inc",
@@ -1681,6 +1698,10 @@ window.FOCO = {
     "networkadmin",
     "itsupport",
     "cloudeng"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT",
+    "Cloud Computing"
    ]
   },
   "uxdesigner": {
@@ -1700,10 +1721,6 @@ window.FOCO = {
    "wage": 71500,
    "learn": "UNG Communication (B.A.) + portfolio; FCS Digital Media & Communications",
    "dayText": "You research how users navigate digital products, then design wireframes, prototypes, and final interfaces. Forsyth's tech startups and agencies look for designers who can work closely with developers.",
-   "hs": [
-    "Digital Media & Communications",
-    "Graphic Design"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1732,6 +1749,10 @@ window.FOCO = {
     "graphicdesigner",
     "softwaredev",
     "marketing"
+   ],
+   "fcsPathways": [
+    "Digital Media & Communications",
+    "Graphic Design"
    ]
   },
   "dronepilot": {
@@ -1751,9 +1772,6 @@ window.FOCO = {
    "wage": 55000,
    "learn": "FCS Drone & Unmanned Aircraft Systems pathway + FAA Part 107 certification; Lanier Tech or UNG aviation/engineering coursework",
    "dayText": "You fly and maintain drones for mapping, inspection, and aerial imaging work — programming flight paths, processing captured data, and keeping equipment FAA-compliant. Growing demand from construction, agriculture, and public safety clients.",
-   "hs": [
-    "Drone & Unmanned Aircraft Systems"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1765,7 +1783,10 @@ window.FOCO = {
     "L3 Harris",
     "Macrovey"
    ],
-   "also": []
+   "also": [],
+   "fcsPathways": [
+    "Drone & Unmanned Aircraft Systems"
+   ]
   },
   "gamedev": {
    "title": "Game Designer",
@@ -1783,9 +1804,6 @@ window.FOCO = {
    "wage": 64000,
    "learn": "FCS Game Design pathway + UNG Computer Science (B.S.) or portfolio-based hiring",
    "dayText": "You design game mechanics, levels, and systems, then prototype and playtest with a small team. Most roles blend creative design work with scripting in tools like Unity or Unreal Engine.",
-   "hs": [
-    "Game Design"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1800,6 +1818,9 @@ window.FOCO = {
    "also": [
     "softwaredev",
     "aieng"
+   ],
+   "fcsPathways": [
+    "Game Design"
    ]
   },
   "aieng": {
@@ -1818,9 +1839,6 @@ window.FOCO = {
    "wage": 100000,
    "learn": "FCS Artificial Intelligence pathway + UNG Computer Science (B.S.) with data/AI coursework",
    "dayText": "You build and train models that power predictive tools, automation, and data-driven products. Work includes cleaning data, testing models, and collaborating with developers to put AI features into production.",
-   "hs": [
-    "Artificial Intelligence"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1836,6 +1854,9 @@ window.FOCO = {
     "datascientist",
     "softwaredev",
     "robotics"
+   ],
+   "fcsPathways": [
+    "Artificial Intelligence"
    ]
   },
   "graphicdesigner": {
@@ -1855,9 +1876,6 @@ window.FOCO = {
    "wage": 51000,
    "learn": "FCS Graphic Design pathway + UNG Communication (B.A.) or portfolio-based hiring",
    "dayText": "You design visual content — branding, social graphics, web layouts, and print materials — working closely with marketing teams to bring campaigns to life. A strong portfolio matters more than a specific degree.",
-   "hs": [
-    "Graphic Design"
-   ],
    "programs": [
     {
      "school": "fcs",
@@ -1873,6 +1891,9 @@ window.FOCO = {
    "also": [
     "uxdesigner",
     "marketing"
+   ],
+   "fcsPathways": [
+    "Graphic Design"
    ]
   },
   "physician": {
@@ -1892,12 +1913,6 @@ window.FOCO = {
     "Order and read lab tests",
     "Coordinate care with nurses, PAs, and specialists"
    ],
-   "hs": [
-    "Biology",
-    "Chemistry",
-    "AP/Dual Enrollment science",
-    "Health Science pathway"
-   ],
    "tcsg": null,
    "usg": "Pre-med bachelor's (biology, chemistry) → MD at the Medical College of Georgia (Augusta University)",
    "also": [
@@ -1908,7 +1923,10 @@ window.FOCO = {
     "internist",
     "erphysician"
    ],
-   "soc": "29-1215"
+   "soc": "29-1215",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "anesthesiologist": {
    "title": "Anesthesiologist",
@@ -1927,12 +1945,6 @@ window.FOCO = {
     "Deliver and adjust anesthesia in the OR",
     "Manage pain and emergencies after surgery"
    ],
-   "hs": [
-    "Chemistry",
-    "Biology",
-    "Physics",
-    "Calculus"
-   ],
    "tcsg": null,
    "usg": "Pre-med bachelor's → MD → 4-year anesthesiology residency",
    "also": [
@@ -1940,6 +1952,9 @@ window.FOCO = {
     "anesthesiatech",
     "surgeon",
     "perfusionist"
+   ],
+   "fcsPathways": [
+    "Allied Health & Medicine"
    ]
   },
   "surgeon": {
@@ -1959,12 +1974,6 @@ window.FOCO = {
     "Round on recovering patients",
     "Consult with families on treatment options"
    ],
-   "hs": [
-    "Biology",
-    "Chemistry",
-    "Anatomy",
-    "Precision hobbies (art, music, models)"
-   ],
    "tcsg": null,
    "usg": "Pre-med bachelor's → MD → 5–7 year surgical residency",
    "also": [
@@ -1972,6 +1981,9 @@ window.FOCO = {
     "anesthesiologist",
     "pa",
     "sterileproc"
+   ],
+   "fcsPathways": [
+    "Allied Health & Medicine"
    ]
   },
   "pa": {
@@ -1991,12 +2003,6 @@ window.FOCO = {
     "Prescribe treatment plans",
     "Work in ERs, surgery, or family practice"
    ],
-   "hs": [
-    "Biology",
-    "Chemistry",
-    "Health Science pathway",
-    "Volunteer or patient-care job"
-   ],
    "tcsg": "Start with EMT, CNA, or Medical Assisting to earn required patient-care hours",
    "usg": "Bachelor's (biology, health science) → Master of Physician Assistant Studies (e.g., Augusta University)",
    "also": [
@@ -2005,7 +2011,10 @@ window.FOCO = {
     "surgtech",
     "paramedic"
    ],
-   "soc": "29-1071"
+   "soc": "29-1071",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "np": {
    "title": "Nurse Practitioner",
@@ -2024,12 +2033,6 @@ window.FOCO = {
     "Prescribe medications",
     "Specialize in family, pediatrics, psych, or acute care"
    ],
-   "hs": [
-    "Biology",
-    "Chemistry",
-    "Psychology",
-    "Health Science pathway"
-   ],
    "tcsg": "Associate Degree Nursing (ADN) as a starting point",
    "usg": "BSN → Master's or Doctor of Nursing Practice",
    "also": [
@@ -2038,7 +2041,10 @@ window.FOCO = {
     "crna",
     "physician"
    ],
-   "soc": "29-1171"
+   "soc": "29-1171",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "crna": {
    "title": "Nurse Anesthetist (CRNA)",
@@ -2057,11 +2063,6 @@ window.FOCO = {
     "Monitor vital signs throughout surgery",
     "Handle airways and emergencies"
    ],
-   "hs": [
-    "Chemistry",
-    "Biology",
-    "Anatomy & Physiology"
-   ],
    "tcsg": null,
    "usg": "BSN → ICU nursing experience → Doctor of Nurse Anesthesia Practice",
    "also": [
@@ -2069,6 +2070,9 @@ window.FOCO = {
     "rn",
     "anesthesiatech",
     "np"
+   ],
+   "fcsPathways": [
+    "Allied Health & Medicine"
    ]
   },
   "perfusionist": {
@@ -2088,18 +2092,15 @@ window.FOCO = {
     "Manage blood flow and oxygen",
     "Work on cardiac surgery teams"
    ],
-   "hs": [
-    "Chemistry",
-    "Biology",
-    "Physics",
-    "Math"
-   ],
    "tcsg": null,
    "usg": "Bachelor's in biology/chemistry → Master's in perfusion science",
    "also": [
     "anesthesiologist",
     "resptherapist",
     "surgeon"
+   ],
+   "fcsPathways": [
+    "Allied Health & Medicine"
    ]
   },
   "surgtech": {
@@ -2119,10 +2120,6 @@ window.FOCO = {
     "Pass instruments during surgery",
     "Count every sponge and tool"
    ],
-   "hs": [
-    "Anatomy & Physiology",
-    "Health Science pathway"
-   ],
    "tcsg": "Surgical Technology diploma or AAS",
    "usg": null,
    "also": [
@@ -2131,7 +2128,10 @@ window.FOCO = {
     "anesthesiatech",
     "pa"
    ],
-   "soc": "29-2055"
+   "soc": "29-2055",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "anesthesiatech": {
    "title": "Anesthesia Technologist",
@@ -2150,11 +2150,6 @@ window.FOCO = {
     "Assist during airway procedures",
     "Maintain monitors and supplies"
    ],
-   "hs": [
-    "Biology",
-    "Physics",
-    "Health Science pathway"
-   ],
    "tcsg": "Allied health AAS (programs vary — ask your college)",
    "usg": null,
    "also": [
@@ -2162,6 +2157,9 @@ window.FOCO = {
     "crna",
     "surgtech",
     "resptherapist"
+   ],
+   "fcsPathways": [
+    "Allied Health & Medicine"
    ]
   },
   "sterileproc": {
@@ -2181,17 +2179,16 @@ window.FOCO = {
     "Assemble instrument trays",
     "Run sterilizers and track quality"
    ],
-   "hs": [
-    "Health Science pathway",
-    "Biology"
-   ],
    "tcsg": "Sterile Supply Processing certificate",
    "usg": null,
    "also": [
     "surgtech",
     "medlabtech"
    ],
-   "soc": "31-9093"
+   "soc": "31-9093",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "sonographer": {
    "title": "Diagnostic Medical Sonographer",
@@ -2210,18 +2207,16 @@ window.FOCO = {
     "Capture images for physicians",
     "Specialize in cardiac or OB imaging"
    ],
-   "hs": [
-    "Physics",
-    "Anatomy",
-    "Health Science pathway"
-   ],
    "tcsg": "Diagnostic Medical Sonography or Cardiovascular Technology AAS",
    "usg": null,
    "also": [
     "radtech",
     "physician"
    ],
-   "soc": "29-2032"
+   "soc": "29-2032",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "resptherapist": {
    "title": "Respiratory Therapist",
@@ -2240,11 +2235,6 @@ window.FOCO = {
     "Give breathing treatments",
     "Respond to codes and trauma"
    ],
-   "hs": [
-    "Biology",
-    "Chemistry",
-    "Health Science pathway"
-   ],
    "tcsg": "Respiratory Care AAS",
    "usg": "B.S. in Respiratory Therapy",
    "also": [
@@ -2253,7 +2243,10 @@ window.FOCO = {
     "anesthesiatech",
     "perfusionist"
    ],
-   "soc": "29-1126"
+   "soc": "29-1126",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "pharmacist": {
    "title": "Pharmacist",
@@ -2273,11 +2266,6 @@ window.FOCO = {
     "Counsel patients",
     "Work with doctors on dosing"
    ],
-   "hs": [
-    "Chemistry",
-    "Biology",
-    "Math"
-   ],
    "tcsg": "Pharmacy Technology to get started",
    "usg": "Pre-pharmacy → PharmD (e.g., UGA College of Pharmacy)",
    "also": [
@@ -2285,7 +2273,11 @@ window.FOCO = {
     "medlabtech",
     "physician"
    ],
-   "soc": "29-1051"
+   "soc": "29-1051",
+   "fcsPathways": [
+    "Allied Health & Medicine",
+    "Clinical Lab"
+   ]
   },
   "pt": {
    "title": "Physical Therapist",
@@ -2304,11 +2296,6 @@ window.FOCO = {
     "Design exercise programs",
     "Track recovery progress"
    ],
-   "hs": [
-    "Anatomy",
-    "Biology",
-    "Sports Medicine pathway"
-   ],
    "tcsg": null,
    "usg": "Bachelor's (exercise science) → Doctor of Physical Therapy",
    "also": [
@@ -2316,7 +2303,10 @@ window.FOCO = {
     "athletictrainer",
     "ot"
    ],
-   "soc": "29-1123"
+   "soc": "29-1123",
+   "fcsPathways": [
+    "Sports Medicine"
+   ]
   },
   "athletictrainer": {
    "title": "Athletic Trainer",
@@ -2335,16 +2325,15 @@ window.FOCO = {
     "Respond to injuries on the field",
     "Run rehab programs"
    ],
-   "hs": [
-    "Sports Medicine pathway",
-    "Anatomy"
-   ],
    "tcsg": null,
    "usg": "Bachelor's → Master's in Athletic Training",
    "also": [
     "pt",
     "pta",
     "physician"
+   ],
+   "fcsPathways": [
+    "Sports Medicine"
    ]
   },
   "ot": {
@@ -2364,11 +2353,6 @@ window.FOCO = {
     "Adapt homes and tools",
     "Work in schools, hospitals, and clinics"
    ],
-   "hs": [
-    "Psychology",
-    "Biology",
-    "Anatomy"
-   ],
    "tcsg": null,
    "usg": "Bachelor's → Master's or Doctorate in Occupational Therapy",
    "also": [
@@ -2376,7 +2360,11 @@ window.FOCO = {
     "pt",
     "slp"
    ],
-   "soc": "29-1122"
+   "soc": "29-1122",
+   "fcsPathways": [
+    "Allied Health & Medicine",
+    "Sports Medicine"
+   ]
   },
   "ota": {
    "title": "Occupational Therapy Assistant",
@@ -2395,17 +2383,17 @@ window.FOCO = {
     "Teach use of adaptive equipment",
     "Record progress"
    ],
-   "hs": [
-    "Psychology",
-    "Health Science pathway"
-   ],
    "tcsg": "Occupational Therapy Assistant AAS",
    "usg": null,
    "also": [
     "ot",
     "pta"
    ],
-   "soc": "31-2011"
+   "soc": "31-2011",
+   "fcsPathways": [
+    "Allied Health & Medicine",
+    "Sports Medicine"
+   ]
   },
   "dentist": {
    "title": "Dentist",
@@ -2424,11 +2412,6 @@ window.FOCO = {
     "Read X-rays",
     "Run a practice and lead a team"
    ],
-   "hs": [
-    "Biology",
-    "Chemistry",
-    "Art (fine motor skills)"
-   ],
    "tcsg": null,
    "usg": "Pre-dental bachelor's → DMD at the Dental College of Georgia (Augusta University)",
    "also": [
@@ -2437,7 +2420,10 @@ window.FOCO = {
     "dentalasst",
     "dentallab"
    ],
-   "soc": "29-1021"
+   "soc": "29-1021",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "slp": {
    "title": "Speech-Language Pathologist",
@@ -2456,17 +2442,15 @@ window.FOCO = {
     "Run therapy sessions",
     "Work in schools or hospitals"
    ],
-   "hs": [
-    "Psychology",
-    "English",
-    "World Language"
-   ],
    "tcsg": null,
    "usg": "Bachelor's in communication sciences → Master's in Speech-Language Pathology",
    "also": [
     "ot"
    ],
-   "soc": "29-1127"
+   "soc": "29-1127",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "cna": {
    "title": "Certified Nursing Assistant",
@@ -2485,9 +2469,6 @@ window.FOCO = {
     "Record vital signs",
     "Report changes to nurses"
    ],
-   "hs": [
-    "Health Science pathway (often earn it in high school!)"
-   ],
    "tcsg": "Nurse Aide certificate",
    "usg": null,
    "also": [
@@ -2496,7 +2477,10 @@ window.FOCO = {
     "medassist",
     "pa"
    ],
-   "soc": "31-1131"
+   "soc": "31-1131",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "lpn": {
    "title": "Licensed Practical Nurse",
@@ -2515,10 +2499,6 @@ window.FOCO = {
     "Give medications",
     "Help patients with daily care"
    ],
-   "hs": [
-    "Health Science pathway",
-    "Biology"
-   ],
    "tcsg": "Practical Nursing diploma",
    "usg": null,
    "also": [
@@ -2526,7 +2506,10 @@ window.FOCO = {
     "cna",
     "medassist"
    ],
-   "soc": "29-2061"
+   "soc": "29-2061",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "medlabtech": {
    "title": "Medical Laboratory Scientist",
@@ -2546,18 +2529,17 @@ window.FOCO = {
     "Run lab instruments",
     "Report critical results to doctors"
    ],
-   "hs": [
-    "Chemistry",
-    "Biology",
-    "Lab science electives"
-   ],
    "tcsg": "Medical Laboratory Technology AAS",
    "usg": "B.S. in Medical Laboratory Science",
    "also": [
     "phlebotomist",
     "pharmacist"
    ],
-   "soc": "29-2018"
+   "soc": "29-2018",
+   "fcsPathways": [
+    "Clinical Lab",
+    "Biotechnology"
+   ]
   },
   "vet": {
    "title": "Veterinarian",
@@ -2576,16 +2558,14 @@ window.FOCO = {
     "Perform surgery",
     "Protect the food supply"
    ],
-   "hs": [
-    "Biology",
-    "Chemistry",
-    "Ag Science / FFA"
-   ],
    "tcsg": null,
    "usg": "Pre-vet bachelor's → DVM at UGA College of Veterinary Medicine",
    "also": [
     "vettech",
     "foodscientist"
+   ],
+   "fcsPathways": [
+    "Veterinary Science"
    ]
   },
   "foodscientist": {
@@ -2605,16 +2585,14 @@ window.FOCO = {
     "Test food safety",
     "Scale up production"
    ],
-   "hs": [
-    "Chemistry",
-    "Culinary pathway",
-    "Biology"
-   ],
    "tcsg": "Food processing / culinary programs",
    "usg": "B.S. in Food Science (UGA)",
    "also": [
     "qualitytech",
     "chemeng"
+   ],
+   "fcsPathways": [
+    "Biotechnology"
    ]
   },
   "robotics": {
@@ -2634,17 +2612,16 @@ window.FOCO = {
     "Calibrate vision systems",
     "Repair robot arms and grippers"
    ],
-   "hs": [
-    "Robotics team",
-    "Computer Science",
-    "Engineering pathway"
-   ],
    "tcsg": "Industrial Systems / Robotics certificates",
    "usg": "Robotics/mechatronics engineering",
    "also": [
     "mechatronics",
     "maintenancetech",
     "softwaredev"
+   ],
+   "fcsPathways": [
+    "Mechatronics",
+    "Engineering & Technology"
    ]
   },
   "evtech": {
@@ -2664,17 +2641,16 @@ window.FOCO = {
     "Follow high-voltage safety procedures",
     "Diagnose EV systems"
    ],
-   "hs": [
-    "Chemistry",
-    "Engineering pathway",
-    "Automotive pathway"
-   ],
    "tcsg": "Electric Vehicle / Automotive Technology and Industrial Systems programs",
    "usg": "Electrical or chemical engineering",
    "also": [
     "maintenancetech",
     "chemeng",
     "eleceng"
+   ],
+   "fcsPathways": [
+    "Automotive Technology",
+    "Engineering & Technology"
    ]
   },
   "maintenancetech": {
@@ -2694,17 +2670,16 @@ window.FOCO = {
     "Program and repair PLCs",
     "Prevent breakdowns before they happen"
    ],
-   "hs": [
-    "Engineering & Technology pathway",
-    "Physics",
-    "Robotics team"
-   ],
    "tcsg": "Industrial Systems Technology diploma/AAS",
    "usg": null,
    "also": [
     "mechatronics",
     "robotics",
     "evtech"
+   ],
+   "fcsPathways": [
+    "Mechatronics",
+    "Engineering & Technology"
    ]
   },
   "mecheng": {
@@ -2724,17 +2699,15 @@ window.FOCO = {
     "Test prototypes",
     "Solve production problems"
    ],
-   "hs": [
-    "Calculus",
-    "Physics",
-    "Engineering pathway"
-   ],
    "tcsg": "Engineering Technology AAS as a starting point",
    "usg": "B.S. in Mechanical Engineering (Georgia Tech, Kennesaw State, Georgia Southern, UGA)",
    "also": [
     "eleceng",
     "indeng",
     "mechatronics"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
    ]
   },
   "eleceng": {
@@ -2755,17 +2728,15 @@ window.FOCO = {
     "Simulate and test",
     "Lead projects with technicians"
    ],
-   "hs": [
-    "Calculus",
-    "Physics",
-    "Computer Science"
-   ],
    "tcsg": "Electrical Engineering Technology AAS",
    "usg": "B.S. in Electrical Engineering (Georgia Tech, Kennesaw State, Georgia Southern, UGA)",
    "also": [
     "mecheng",
     "evtech",
     "softwaredev"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
    ]
   },
   "indeng": {
@@ -2785,17 +2756,15 @@ window.FOCO = {
     "Analyze data",
     "Design layouts and workflows"
    ],
-   "hs": [
-    "Statistics",
-    "Calculus",
-    "Business"
-   ],
    "tcsg": null,
    "usg": "B.S. in Industrial Engineering (Georgia Tech, Kennesaw State, Georgia Southern)",
    "also": [
     "qualitytech",
     "mecheng",
     "supplychain"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
    ]
   },
   "chemeng": {
@@ -2816,17 +2785,16 @@ window.FOCO = {
     "Improve safety and yield",
     "Work in plants and labs"
    ],
-   "hs": [
-    "Chemistry",
-    "Calculus",
-    "Physics"
-   ],
    "tcsg": null,
    "usg": "B.S. in Chemical Engineering (Georgia Tech, UGA, Augusta University)",
    "also": [
     "evtech",
     "foodscientist",
     "mecheng"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology",
+    "Biotechnology"
    ]
   },
   "pentester": {
@@ -2846,16 +2814,14 @@ window.FOCO = {
     "Write exploit reports",
     "Teach teams to fix flaws"
    ],
-   "hs": [
-    "Computer Science",
-    "CyberPatriot",
-    "Capture-the-Flag contests"
-   ],
    "tcsg": "Cybersecurity AAS + certifications",
    "usg": "B.S. in Cybersecurity or Computer Science",
    "also": [
     "cyberanalyst",
     "softwaredev"
+   ],
+   "fcsPathways": [
+    "Cybersecurity"
    ]
   },
   "datascientist": {
@@ -2875,11 +2841,6 @@ window.FOCO = {
     "Build predictive models",
     "Explain findings to leaders"
    ],
-   "hs": [
-    "Statistics",
-    "Calculus",
-    "Computer Science"
-   ],
    "tcsg": null,
    "usg": "B.S. in Data Science, Statistics, or Computer Science",
    "also": [
@@ -2887,6 +2848,10 @@ window.FOCO = {
     "softwaredev",
     "actuary",
     "finanalyst"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT",
+    "Artificial Intelligence"
    ]
   },
   "datacentertech": {
@@ -2906,15 +2871,15 @@ window.FOCO = {
     "Run cabling",
     "Monitor power and cooling"
    ],
-   "hs": [
-    "IT pathway",
-    "Electrical basics"
-   ],
    "tcsg": "IT Support / Networking / Electrical certificates",
    "usg": null,
    "also": [
     "cloudeng",
     "networkadmin"
+   ],
+   "fcsPathways": [
+    "Cloud Computing",
+    "Computer Science & IT"
    ]
   },
   "accountant": {
@@ -2934,17 +2899,15 @@ window.FOCO = {
     "Do taxes and audits",
     "Advise on money decisions"
    ],
-   "hs": [
-    "Business pathway",
-    "Math",
-    "Accounting"
-   ],
    "tcsg": "Accounting AAS",
    "usg": "B.B.A. in Accounting",
    "also": [
     "finanalyst",
     "actuary",
     "payrollspec"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting"
    ]
   },
   "finanalyst": {
@@ -2964,17 +2927,15 @@ window.FOCO = {
     "Research companies and markets",
     "Present recommendations"
    ],
-   "hs": [
-    "Statistics",
-    "Business",
-    "Economics"
-   ],
    "tcsg": null,
    "usg": "B.B.A. in Finance",
    "also": [
     "accountant",
     "datascientist",
     "fintechdev"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting"
    ]
   },
   "actuary": {
@@ -2994,17 +2955,15 @@ window.FOCO = {
     "Price insurance products",
     "Pass professional exams"
    ],
-   "hs": [
-    "Calculus",
-    "Statistics",
-    "AP Math"
-   ],
    "tcsg": null,
    "usg": "B.S. in Actuarial Science, Mathematics, or Statistics (e.g., Georgia State)",
    "also": [
     "datascientist",
     "finanalyst",
     "accountant"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting"
    ]
   },
   "fintechdev": {
@@ -3025,16 +2984,16 @@ window.FOCO = {
     "Protect financial data",
     "Work with banks and merchants"
    ],
-   "hs": [
-    "AP Computer Science",
-    "Business"
-   ],
    "tcsg": "Computer Programming AAS",
    "usg": "B.S. in Computer Science; FinTech programs (Georgia State, Kennesaw State, UGA)",
    "also": [
     "softwaredev",
     "cyberanalyst",
     "finanalyst"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT",
+    "Finance & Accounting"
    ]
   },
   "payrollspec": {
@@ -3054,15 +3013,14 @@ window.FOCO = {
     "Reconcile accounts",
     "Use accounting software"
    ],
-   "hs": [
-    "Accounting",
-    "Business pathway"
-   ],
    "tcsg": "Accounting / Payroll certificates",
    "usg": null,
    "also": [
     "accountant",
     "hrspecialist"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting"
    ]
   },
   "supplychain": {
@@ -3082,16 +3040,14 @@ window.FOCO = {
     "Forecast demand",
     "Recommend improvements"
    ],
-   "hs": [
-    "Statistics",
-    "Business",
-    "Excel skills"
-   ],
    "tcsg": "Supply Chain Management AAS",
    "usg": "B.B.A. in Supply Chain Management",
    "also": [
     "datascientist",
     "indeng"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
    ]
   },
   "hes": {
@@ -3111,10 +3067,6 @@ window.FOCO = {
     "Teach classes in clinics, schools, or workplaces",
     "Track whether programs are working"
    ],
-   "hs": [
-    "Public Health",
-    "Health Science pathway"
-   ],
    "tcsg": null,
    "usg": "B.S. in Public Health or Health Promotion",
    "also": [
@@ -3122,7 +3074,10 @@ window.FOCO = {
     "healthmgr",
     "rn"
    ],
-   "soc": "21-1091"
+   "soc": "21-1091",
+   "fcsPathways": [
+    "Public Health"
+   ]
   },
   "hcsw": {
    "title": "Healthcare Social Worker",
@@ -3141,10 +3096,6 @@ window.FOCO = {
     "Plan safe discharges home",
     "Connect people to community resources"
    ],
-   "hs": [
-    "Mental Health Professional",
-    "Psychology"
-   ],
    "tcsg": null,
    "usg": "Bachelor's → Master of Social Work (MSW)",
    "also": [
@@ -3152,7 +3103,10 @@ window.FOCO = {
     "mhcounselor",
     "rn"
    ],
-   "soc": "21-1022"
+   "soc": "21-1022",
+   "fcsPathways": [
+    "Mental Health Professional"
+   ]
   },
   "massage": {
    "title": "Massage Therapist",
@@ -3171,10 +3125,6 @@ window.FOCO = {
     "Give therapeutic massage",
     "Work in spas, clinics, or sports settings"
    ],
-   "hs": [
-    "Allied Health & Medicine",
-    "Sports Medicine"
-   ],
    "tcsg": "Massage Therapy diploma",
    "usg": null,
    "also": [
@@ -3182,7 +3132,11 @@ window.FOCO = {
     "athletictrainer",
     "pt"
    ],
-   "soc": "31-9011"
+   "soc": "31-9011",
+   "fcsPathways": [
+    "Sports Medicine",
+    "Allied Health & Medicine"
+   ]
   },
   "healthmgr": {
    "title": "Medical & Health Services Manager",
@@ -3201,10 +3155,6 @@ window.FOCO = {
     "Improve patient experience and quality",
     "Keep the practice compliant with health laws"
    ],
-   "hs": [
-    "Allied Health & Medicine",
-    "Business & Entrepreneurship"
-   ],
    "tcsg": "Health Information Management as a starting point",
    "usg": "B.S. in Health Informatics & Administration or Healthcare Management",
    "also": [
@@ -3212,7 +3162,11 @@ window.FOCO = {
     "medsec",
     "rn"
    ],
-   "soc": "11-9111"
+   "soc": "11-9111",
+   "fcsPathways": [
+    "Allied Health & Medicine",
+    "Business & Entrepreneurship"
+   ]
   },
   "medsec": {
    "title": "Medical Secretary",
@@ -3231,10 +3185,6 @@ window.FOCO = {
     "Update patient records",
     "Handle insurance and billing questions"
    ],
-   "hs": [
-    "Allied Health & Medicine",
-    "Business & Entrepreneurship"
-   ],
    "tcsg": "Medical Administrative Assistant certificate",
    "usg": null,
    "also": [
@@ -3242,7 +3192,11 @@ window.FOCO = {
     "healthinfo",
     "healthmgr"
    ],
-   "soc": "43-6013"
+   "soc": "43-6013",
+   "fcsPathways": [
+    "Allied Health & Medicine",
+    "Business & Entrepreneurship"
+   ]
   },
   "mhsw": {
    "title": "Mental Health Social Worker",
@@ -3261,10 +3215,6 @@ window.FOCO = {
     "Coordinate treatment plans",
     "Connect families to support services"
    ],
-   "hs": [
-    "Mental Health Professional",
-    "Psychology"
-   ],
    "tcsg": null,
    "usg": "Bachelor's → Master of Social Work (MSW)",
    "also": [
@@ -3272,7 +3222,10 @@ window.FOCO = {
     "hcsw",
     "psychtech"
    ],
-   "soc": "21-1023"
+   "soc": "21-1023",
+   "fcsPathways": [
+    "Mental Health Professional"
+   ]
   },
   "ohsspec": {
    "title": "Occupational Health & Safety Specialist",
@@ -3291,10 +3244,6 @@ window.FOCO = {
     "Investigate accidents",
     "Train employees on safety"
    ],
-   "hs": [
-    "Public Health",
-    "Engineering & Technology"
-   ],
    "tcsg": null,
    "usg": "B.S. in Occupational Safety, Environmental Health, or Engineering",
    "also": [
@@ -3302,7 +3251,11 @@ window.FOCO = {
     "hes",
     "qualitytech"
    ],
-   "soc": "19-5011"
+   "soc": "19-5011",
+   "fcsPathways": [
+    "Public Health",
+    "Engineering & Technology"
+   ]
   },
   "ohstech": {
    "title": "Occupational Health & Safety Technician",
@@ -3321,17 +3274,17 @@ window.FOCO = {
     "Check safety equipment",
     "Help write safety reports"
    ],
-   "hs": [
-    "Public Health",
-    "Engineering & Technology"
-   ],
    "tcsg": "Occupational safety certificates (ask Lanier Tech)",
    "usg": null,
    "also": [
     "ohsspec",
     "qualitytech"
    ],
-   "soc": "19-5012"
+   "soc": "19-5012",
+   "fcsPathways": [
+    "Public Health",
+    "Engineering & Technology"
+   ]
   },
   "ophlab": {
    "title": "Ophthalmic Lab Technician",
@@ -3350,16 +3303,16 @@ window.FOCO = {
     "Cut and polish lenses",
     "Fit lenses into frames"
    ],
-   "hs": [
-    "Allied Health & Medicine"
-   ],
    "tcsg": "Optical / opticianry coursework or on-the-job training",
    "usg": null,
    "also": [
     "optician",
     "ophtech"
    ],
-   "soc": "51-9083"
+   "soc": "51-9083",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "ophtech": {
    "title": "Ophthalmic Medical Technician",
@@ -3378,9 +3331,6 @@ window.FOCO = {
     "Take images of the eye",
     "Assist during minor procedures"
    ],
-   "hs": [
-    "Allied Health & Medicine"
-   ],
    "tcsg": "Ophthalmic technician certificate",
    "usg": null,
    "also": [
@@ -3388,7 +3338,10 @@ window.FOCO = {
     "ophlab",
     "medassist"
    ],
-   "soc": "29-2057"
+   "soc": "29-2057",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "optician": {
    "title": "Dispensing Optician",
@@ -3407,16 +3360,16 @@ window.FOCO = {
     "Help customers choose frames",
     "Adjust and repair glasses"
    ],
-   "hs": [
-    "Allied Health & Medicine"
-   ],
    "tcsg": "Opticianry diploma or associate degree",
    "usg": null,
    "also": [
     "ophtech",
     "ophlab"
    ],
-   "soc": "29-2081"
+   "soc": "29-2081",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "psychtech": {
    "title": "Psychiatric Technician",
@@ -3435,10 +3388,6 @@ window.FOCO = {
     "Lead group activities",
     "Help patients with daily care"
    ],
-   "hs": [
-    "Mental Health Professional",
-    "Allied Health & Medicine"
-   ],
    "tcsg": "Certificate or diploma in mental health / human services",
    "usg": null,
    "also": [
@@ -3446,7 +3395,11 @@ window.FOCO = {
     "cna",
     "rn"
    ],
-   "soc": "29-2053"
+   "soc": "29-2053",
+   "fcsPathways": [
+    "Mental Health Professional",
+    "Allied Health & Medicine"
+   ]
   },
   "mhcounselor": {
    "title": "Mental Health & Substance Abuse Counselor",
@@ -3465,10 +3418,6 @@ window.FOCO = {
     "Build recovery plans",
     "Work with families and doctors"
    ],
-   "hs": [
-    "Mental Health Professional",
-    "Psychology"
-   ],
    "tcsg": null,
    "usg": "Bachelor's in Psychology or Human Services → Master's in Counseling",
    "also": [
@@ -3476,7 +3425,10 @@ window.FOCO = {
     "psychtech",
     "rehabcounselor"
    ],
-   "soc": "21-1018"
+   "soc": "21-1018",
+   "fcsPathways": [
+    "Mental Health Professional"
+   ]
   },
   "chw": {
    "title": "Community Health Worker",
@@ -3495,9 +3447,6 @@ window.FOCO = {
     "Help people sign up for services",
     "Share health information in the community"
    ],
-   "hs": [
-    "Public Health"
-   ],
    "tcsg": "Community health worker certificate",
    "usg": null,
    "also": [
@@ -3505,7 +3454,10 @@ window.FOCO = {
     "hcsw",
     "medassist"
    ],
-   "soc": "21-1094"
+   "soc": "21-1094",
+   "fcsPathways": [
+    "Public Health"
+   ]
   },
   "rehabcounselor": {
    "title": "Rehabilitation Counselor",
@@ -3524,10 +3476,6 @@ window.FOCO = {
     "Plan training and job placement",
     "Coordinate with doctors and employers"
    ],
-   "hs": [
-    "Mental Health Professional",
-    "Psychology"
-   ],
    "tcsg": null,
    "usg": "Bachelor's → Master's in Rehabilitation Counseling",
    "also": [
@@ -3535,7 +3483,10 @@ window.FOCO = {
     "ot",
     "pt"
    ],
-   "soc": "21-1015"
+   "soc": "21-1015",
+   "fcsPathways": [
+    "Mental Health Professional"
+   ]
   },
   "cardiotech": {
    "title": "Cardiovascular Technologist",
@@ -3554,10 +3505,6 @@ window.FOCO = {
     "Take ultrasound images of the heart",
     "Assist doctors during heart procedures"
    ],
-   "hs": [
-    "Allied Health & Medicine",
-    "Anatomy & Physiology"
-   ],
    "tcsg": "Cardiovascular Technology AAS",
    "usg": null,
    "also": [
@@ -3565,7 +3512,10 @@ window.FOCO = {
     "perfusionist",
     "rn"
    ],
-   "soc": "29-2031"
+   "soc": "29-2031",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "psychologist": {
    "title": "Clinical Psychologist",
@@ -3584,10 +3534,6 @@ window.FOCO = {
     "Give psychological tests",
     "Work in clinics, hospitals, or private practice"
    ],
-   "hs": [
-    "Mental Health Professional",
-    "Psychology"
-   ],
    "tcsg": null,
    "usg": "Bachelor's in Psychology → Doctorate (Ph.D. or Psy.D.)",
    "also": [
@@ -3595,7 +3541,10 @@ window.FOCO = {
     "mhsw",
     "rehabcounselor"
    ],
-   "soc": "19-3033"
+   "soc": "19-3033",
+   "fcsPathways": [
+    "Mental Health Professional"
+   ]
   },
   "dentalasst": {
    "title": "Dental Assistant",
@@ -3614,9 +3563,6 @@ window.FOCO = {
     "Hand instruments during procedures",
     "Take X-rays and impressions"
    ],
-   "hs": [
-    "Allied Health & Medicine"
-   ],
    "tcsg": "Dental Assisting diploma (Lanier Tech offers Dental Hygiene & Dental Assisting)",
    "usg": null,
    "also": [
@@ -3624,7 +3570,10 @@ window.FOCO = {
     "dentist",
     "dentallab"
    ],
-   "soc": "31-9091"
+   "soc": "31-9091",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "dentallab": {
    "title": "Dental Lab Technician",
@@ -3643,10 +3592,6 @@ window.FOCO = {
     "Shape crowns and dentures",
     "Use 3D design and milling tools"
    ],
-   "hs": [
-    "Allied Health & Medicine",
-    "Engineering & Technology"
-   ],
    "tcsg": "Dental laboratory coursework or on-the-job training",
    "usg": null,
    "also": [
@@ -3654,7 +3599,10 @@ window.FOCO = {
     "dentist",
     "ophlab"
    ],
-   "soc": "51-9081"
+   "soc": "51-9081",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   },
   "dietitian": {
    "title": "Dietitian & Nutritionist",
@@ -3673,10 +3621,6 @@ window.FOCO = {
     "Build meal plans",
     "Work in hospitals, clinics, schools, or sports"
    ],
-   "hs": [
-    "Allied Health & Medicine",
-    "Public Health"
-   ],
    "tcsg": null,
    "usg": "B.S. in Nutrition / Dietetics → master's and supervised internship to become a Registered Dietitian",
    "also": [
@@ -3684,7 +3628,11 @@ window.FOCO = {
     "rn",
     "athletictrainer"
    ],
-   "soc": "29-1031"
+   "soc": "29-1031",
+   "fcsPathways": [
+    "Public Health",
+    "Allied Health & Medicine"
+   ]
   },
   "erphysician": {
    "title": "Emergency Medicine Physician",
@@ -3703,11 +3651,6 @@ window.FOCO = {
     "Make quick, life-saving decisions",
     "Lead the ER care team"
    ],
-   "hs": [
-    "Biology",
-    "Chemistry",
-    "Health Science pathway"
-   ],
    "tcsg": null,
    "usg": "Pre-med bachelor's → MD or DO → 3–4 year emergency medicine residency",
    "also": [
@@ -3715,7 +3658,11 @@ window.FOCO = {
     "physician",
     "pa"
    ],
-   "soc": "29-1214"
+   "soc": "29-1214",
+   "fcsPathways": [
+    "Allied Health & Medicine",
+    "Emergency Medical Services"
+   ]
   },
   "internist": {
    "title": "Internal Medicine Physician",
@@ -3734,11 +3681,6 @@ window.FOCO = {
     "Diagnose complex conditions",
     "Coordinate care with specialists"
    ],
-   "hs": [
-    "Biology",
-    "Chemistry",
-    "Health Science pathway"
-   ],
    "tcsg": null,
    "usg": "Pre-med bachelor's → MD or DO → 3-year internal medicine residency",
    "also": [
@@ -3746,7 +3688,10 @@ window.FOCO = {
     "np",
     "pa"
    ],
-   "soc": "29-1216"
+   "soc": "29-1216",
+   "fcsPathways": [
+    "Allied Health & Medicine"
+   ]
   }
  },
  "industries": [

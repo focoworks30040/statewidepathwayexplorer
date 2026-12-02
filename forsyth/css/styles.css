@@ -827,3 +827,14 @@ a { color: inherit; }
 @media (max-width: 680px) {
   .ind-grid { grid-template-columns: 1fr; }
 }
+
+/* CTAE pathway buttons (career page, industry sheet, high school picker) */
+.path .pathway-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.pathway-btn { border: 0; cursor: pointer; padding: 8px 14px; border-radius: var(--r-pill); background: var(--hover); color: var(--link); font-size: 14px; font-weight: 600; letter-spacing: -0.224px; }
+.pathway-btn:hover { box-shadow: inset 0 0 0 1.5px var(--blue); }
+.learn-tile__name--btn { border: 0; background: none; padding: 0; cursor: pointer; text-align: left; font-family: inherit; }
+.pathway-name { border: 0; background: none; padding: 0; cursor: pointer; text-align: left; font: inherit; font-weight: 600; color: var(--link); }
+.pathway-name:hover { text-decoration: underline; }
+.pathway-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+.pathway-tags span { font-size: 12px; padding: 5px 12px; border-radius: var(--r-pill); background: var(--mist); display: inline-flex; align-items: center; }
+.path .pathway-btn span, .pathway-name span { display: inline; color: inherit; font-size: inherit; }
