@@ -843,3 +843,8 @@ a { color: inherit; }
 .hs-name { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .program-head { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
 .program-head .dlg-sector { margin: 0; }
+
+/* Parent cards: official links pinned to the bottom of each card */
+.info-card { display: flex; flex-direction: column; }
+.info-card .info-card__links { margin-top: auto; padding-top: 16px; display: flex; flex-direction: column; gap: 6px; }
+.info-card__links a { font-size: 15px; font-weight: 600; color: var(--link); }
