@@ -6289,6 +6289,7 @@ window.FOCO = {
   "west": {
    "name": "West Forsyth High School",
    "short": "WFHS",
+   "logo": "img/logos/hs-west.png",
    "url": "https://wfhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/forsythk12gaus/WFHSCTAEPathwayGuideSheets",
    "pathwayPages": {
