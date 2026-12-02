@@ -273,7 +273,7 @@
       <ul class="learn-grid">${list.map((p) => `<li class="learn-tile">
         ${school === "fcs"
           ? `<button class="learn-tile__name learn-tile__name--btn" type="button" data-pathway="${esc(p.name)}">${esc(p.name)}</button>`
-          : `<a class="learn-tile__name" href="${esc(schoolUrl(school, p))}" target="_blank" rel="noopener">${esc(p.name)}</a>`}
+          : `<button class="learn-tile__name learn-tile__name--btn" type="button" data-program="${esc(school)}" data-program-name="${esc(p.name)}">${esc(p.name)}</button>`}
         ${p.desc ? `<p class="learn-tile__desc">${esc(p.desc)}</p>` : ""}
         ${p.highSchools && p.highSchools.length ? `<p class="learn-tile__label">Offered at</p>
           <div class="learn-tile__chips">${p.highSchools.map((k) => `<span>${esc(HIGH_SCHOOLS[k].name.replace(" High School", ""))}</span>`).join("")}</div>` : ""}
@@ -761,6 +761,10 @@
     return `<span class="pathway-btns">${names.map((n) => `<button class="pathway-btn" type="button" data-pathway="${esc(n)}">${esc(n)} <span aria-hidden="true">›</span></button>`).join("")}</span>`;
   }
 
+  function programButtons(school, names) {
+    return `${`<span class="pathway-btns">${names.map((n) => `<button class="pathway-btn" type="button" data-program="${esc(school)}" data-program-name="${esc(n)}">${esc(n)} <span aria-hidden="true">›</span></button>`).join("")}</span>`}<span>Select a program to see what it covers and where it leads.</span>`;
+  }
+
   function pathSteps(c) {
     const steps = [];
     const hs = c.fcsPathways || [];
@@ -770,8 +774,8 @@
     if (c.local) {
       const by = (school) => c.programs.filter((p) => p.school === school).map((p) => p.name);
       const lanier = by("lanier"), ung = by("ung");
-      if (lanier.length) steps.push({ h: "Lanier Technical College", t: lanier.join(" · ") });
-      if (ung.length) steps.push({ h: "University of North Georgia", t: ung.join(" · ") });
+      if (lanier.length) steps.push({ h: "Lanier Technical College", html: programButtons("lanier", lanier) });
+      if (ung.length) steps.push({ h: "University of North Georgia", html: programButtons("ung", ung) });
       steps.push({ h: "Start your career", t: `${c.title}. Recommended route: ${c.learn}.` });
     } else {
       if (c.tcsg) steps.push({ h: "Technical college", t: `${c.tcsg}. Ask Lanier Technical College what it offers.` });
@@ -789,6 +793,46 @@
     if (!pw.inds.includes(ind.id)) pw.inds.push(ind.id);
     (p.highSchools || []).forEach((k) => { if (!pw.highSchools.includes(k)) pw.highSchools.push(k); });
   }));
+
+  // ── College program sheet (Lanier Tech, UNG) ─────────────
+  function openProgram(school, name) {
+    const S = SCHOOLS[school];
+    let prog = null; const inds = [];
+    INDUSTRIES.forEach((ind) => ind.programs[school].forEach((p) => {
+      if (p.name !== name) return;
+      if (!prog) prog = p;
+      if (!inds.includes(ind.id)) inds.push(ind.id);
+    }));
+    if (!prog) return;
+    const careers = Object.keys(CAREERS).filter((id) => (CAREERS[id].programs || []).some((x) => x.school === school && x.name === name))
+      .sort((a, b) => CAREERS[a].title.localeCompare(CAREERS[b].title));
+    const employers = [];
+    careers.forEach((id) => (CAREERS[id].employers || []).forEach((e) => { if (!employers.includes(e)) employers.push(e); }));
+    const url = schoolUrl(school, prog);
+    $("#pathwayDialogBody").innerHTML = `
+      <button class="sheet__close" type="button" data-close aria-label="Close">✕</button>
+      <div class="program-head">
+        ${S.logo ? `<span class="school-logo${S.logoFill ? " school-logo--fill" : ""}"><img src="${esc(S.logo)}" alt="${esc(S.name)} logo"></span>` : ""}
+        <p class="dlg-sector">${esc(S.name)} · Program</p>
+      </div>
+      <h2 class="dlg-title dlg-title--sm" id="pathwayTitle">${esc(name)}</h2>
+      <p class="emp-meta">${esc(S.stage)} · ${esc(S.sub)}</p>
+      <h3 class="dlg-h">About this program</h3>
+      <p class="dlg-text">${esc(prog.desc || `A ${S.name} program that builds skills valued by Forsyth County companies in this industry. Check the college's site for current courses, entry requirements, and start dates.`)}</p>
+      <h3 class="dlg-h">Part of</h3>
+      <div class="tag-list pathway-tags">${inds.map((i) => `<span><i class="ind-dot" style="--ind:${indById[i].color}"></i>${esc(indById[i].name)}</span>`).join("")}</div>
+      ${careers.length ? `<h3 class="dlg-h">Careers this program trains for</h3>
+        <div class="related">${careers.map((id) => `<button class="chip chip--local" type="button" data-career="${id}">${esc(CAREERS[id].title)}</button>`).join("")}</div>` : ""}
+      ${employers.length ? `<h3 class="dlg-h">Forsyth companies that hire for this program</h3>
+        <ul class="emp-grid">${employers.slice(0, 10).map((n) => `<li>${employerLink(n)}</li>`).join("")}</ul>` : ""}
+      <div class="dlg-actions">
+        <a class="pill pill--blue pill--lg" href="${esc(url)}" target="_blank" rel="noopener">${prog.url ? `View this program on ${esc(S.siteLabel)}` : `Browse programs on ${esc(S.siteLabel)}`} ↗</a>
+      </div>
+      ${prog.url ? "" : `<p class="fine">This opens ${esc(S.name)}'s full program list. Search there for the most current details on this program.</p>`}`;
+    const dlg = $("#pathwayDialog");
+    if (!dlg.open) dlg.showModal();
+    dlg.scrollTop = 0;
+  }
 
   // Careers whose CTAE pathways include this one; local careers first.
   function pathwayCareers(name) {
@@ -1021,6 +1065,8 @@
       if (progBtn) { openPrograms(progBtn.dataset.programs, progBtn.dataset.ind); return; }
       const pf = t.closest("[data-prog-filter]");
       if (pf) { progFilter = pf.dataset.progFilter || null; renderPrograms(); return; }
+      const progBtnEl = t.closest("[data-program]");
+      if (progBtnEl) { openProgram(progBtnEl.dataset.program, progBtnEl.dataset.programName); return; }
       const pwBtn = t.closest("[data-pathway]");
       if (pwBtn) { openPathway(pwBtn.dataset.pathway); return; }
       const emp = t.closest("[data-employer]");

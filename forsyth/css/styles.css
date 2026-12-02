@@ -841,3 +841,5 @@ a { color: inherit; }
 .hs-guide-list li { flex-wrap: wrap; }
 .hs-guide-btn { font-size: 12px; padding: 6px 12px; text-decoration: none; }
 .hs-name { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.program-head { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+.program-head .dlg-sector { margin: 0; }
