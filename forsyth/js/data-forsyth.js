@@ -19963,7 +19963,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.reinhardt.edu/",
      "nearestCampus": "Waleska",
-     "miles": 25
+     "miles": 25,
+     "logo": "img/logos/reinhardt-university.png"
     },
     {
      "name": "Oglethorpe University",
@@ -20202,7 +20203,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.spelman.edu/",
      "nearestCampus": "Atlanta",
-     "miles": 37
+     "miles": 37,
+     "logo": "img/logos/spelman-college.png"
     },
     {
      "name": "Piedmont University",
@@ -21464,7 +21466,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.reinhardt.edu/",
      "nearestCampus": "Waleska",
-     "miles": 25
+     "miles": 25,
+     "logo": "img/logos/reinhardt-university.png"
     },
     {
      "name": "Oglethorpe University",
@@ -21712,7 +21715,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.spelman.edu/",
      "nearestCampus": "Atlanta",
-     "miles": 37
+     "miles": 37,
+     "logo": "img/logos/spelman-college.png"
     },
     {
      "name": "Piedmont University",
@@ -23414,7 +23418,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.reinhardt.edu/",
      "nearestCampus": "Waleska",
-     "miles": 25
+     "miles": 25,
+     "logo": "img/logos/reinhardt-university.png"
     },
     {
      "name": "Oglethorpe University",
@@ -23662,7 +23667,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.spelman.edu/",
      "nearestCampus": "Atlanta",
-     "miles": 37
+     "miles": 37,
+     "logo": "img/logos/spelman-college.png"
     },
     {
      "name": "Piedmont University",
