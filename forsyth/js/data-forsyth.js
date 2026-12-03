@@ -20293,7 +20293,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.covenant.edu/",
      "nearestCampus": "Lookout Mountain",
-     "miles": 87
+     "miles": 87,
+     "logo": "img/logos/covenant-college.png"
     },
     {
      "name": "LaGrange College",
@@ -20424,7 +20425,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://point.edu/",
      "nearestCampus": "West Point",
-     "miles": 111
+     "miles": 111,
+     "logo": "img/logos/point-university.png"
     },
     {
      "name": "Georgia Military College",
@@ -21928,7 +21930,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.covenant.edu/",
      "nearestCampus": "Lookout Mountain",
-     "miles": 87
+     "miles": 87,
+     "logo": "img/logos/covenant-college.png"
     },
     {
      "name": "Wesleyan College",
@@ -22068,7 +22071,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://point.edu/",
      "nearestCampus": "West Point",
-     "miles": 111
+     "miles": 111,
+     "logo": "img/logos/point-university.png"
     },
     {
      "name": "Paine College",
@@ -23790,7 +23794,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.covenant.edu/",
      "nearestCampus": "Lookout Mountain",
-     "miles": 87
+     "miles": 87,
+     "logo": "img/logos/covenant-college.png"
     },
     {
      "name": "Wesleyan College",
@@ -23954,7 +23959,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://point.edu/",
      "nearestCampus": "West Point",
-     "miles": 111
+     "miles": 111,
+     "logo": "img/logos/point-university.png"
     },
     {
      "name": "Paine College",
