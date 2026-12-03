@@ -368,8 +368,8 @@ a { color: inherit; }
   background: var(--control); color: var(--ink); font-size: 18px; z-index: 2;
 }
 /* Industry banner photo at the top of each industry sheet */
-.ind-hero { margin: 0 0 24px; aspect-ratio: 3 / 1; border-radius: 22px; background: var(--mist); }
-.ind-hero img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+.ind-hero { position: relative; margin: 0 0 24px; aspect-ratio: 3 / 1; border-radius: 22px; background: var(--mist); }
+.ind-hero img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
 .ind-hero--empty { background: linear-gradient(135deg, color-mix(in srgb, var(--ind) 14%, #fff), color-mix(in srgb, var(--ind) 38%, #fff)); }
 @media (max-width: 734px) { .ind-hero { aspect-ratio: 16 / 9; border-radius: 18px; margin-bottom: 20px; } }
 .dlg-sector { font-size: 14px; color: var(--slate); margin: 0 0 6px; }

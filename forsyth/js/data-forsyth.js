@@ -6368,7 +6368,10 @@ window.FOCO = {
      "Quest Diagnostics",
      "Transmed Co"
     ]
-   }
+   },
+   "hero": "img/industries/health.jpg",
+   "heroAlt": "A surgical team in blue scrubs operating under bright lights",
+   "heroPos": "center 45%"
   },
   {
    "id": "bio",
@@ -6558,7 +6561,10 @@ window.FOCO = {
      "In-Quest Medical Research",
      "Fusion Life Sciences Tech"
     ]
-   }
+   },
+   "hero": "img/industries/bio.jpg",
+   "heroAlt": "A lab technician in a hairnet and gloves working at a microscope",
+   "heroPos": "center 40%"
   },
   {
    "id": "pro",
