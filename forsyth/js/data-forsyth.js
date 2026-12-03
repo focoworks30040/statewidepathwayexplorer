@@ -7576,7 +7576,10 @@ window.FOCO = {
      "Redshift Enterprise Consulting Solutions",
      "Aavtek Consulting Llc"
     ]
-   }
+   },
+   "hero": "img/industries/tech.jpg",
+   "heroAlt": "A team writing code on laptops around a shared table",
+   "heroPos": "center 50%"
   }
  ],
  "dreams": [
