@@ -18740,7 +18740,7 @@ window.FOCO = {
      "logoSource": "https://en.wikipedia.org/wiki/File:Piedmont_University_2021_Logo.png"
     },
     {
-     "name": "Toccoa Falls College",
+     "name": "University of Toccoa Falls",
      "programs": [
       {
        "name": "Nursing",
@@ -18778,7 +18778,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://tfc.edu/",
      "nearestCampus": "Toccoa Falls",
-     "miles": 50
+     "miles": 50,
+     "logo": "img/logos/university-of-toccoa-falls.png"
     },
     {
      "name": "Young Harris College",
@@ -21749,7 +21750,7 @@ window.FOCO = {
      "logoSource": "https://en.wikipedia.org/wiki/File:Piedmont_University_2021_Logo.png"
     },
     {
-     "name": "Toccoa Falls College",
+     "name": "University of Toccoa Falls",
      "programs": [
       {
        "name": "Biology",
@@ -21771,7 +21772,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://tfc.edu/",
      "nearestCampus": "Toccoa Falls",
-     "miles": 50
+     "miles": 50,
+     "logo": "img/logos/university-of-toccoa-falls.png"
     },
     {
      "name": "Young Harris College",
