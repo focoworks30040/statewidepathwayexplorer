@@ -11543,6 +11543,340 @@ window.FOCO = {
      ]
     }
    ]
+  },
+  "bio": {
+   "source": "TCSG bio & life sciences programs list",
+   "note": "Program names link to each college's page; where a program had no working college link, it goes to the college's website. Distances are straight-line miles from the center of Forsyth County to each college's closest campus.",
+   "colleges": [
+    {
+     "name": "Gwinnett Technical College",
+     "city": "Lawrenceville",
+     "site": "https://www.gwinnetttech.edu/",
+     "nearestCampus": "Alpharetta",
+     "miles": 14,
+     "logo": "img/logos/gwinnett.png",
+     "logoBg": "#0a2c74",
+     "programs": [
+      {
+       "name": "Bioscience Technology, AAS",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Good Laboratory Practices Technician, Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Chattahoochee Technical College",
+     "city": "Marietta",
+     "site": "https://www.chattahoocheetech.edu/",
+     "nearestCampus": "Canton",
+     "miles": 21,
+     "logo": "img/logos/chattahoochee.png",
+     "programs": [
+      {
+       "name": "Medical Laboratory Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Laboratory Clinic Assistant",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Environmental Science",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Brewing and Fermentation Production Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Athens Technical College",
+     "city": "Athens",
+     "site": "https://www.athenstech.edu/",
+     "nearestCampus": "Monroe",
+     "miles": 38,
+     "logo": "img/logos/athens.png",
+     "programs": [
+      {
+       "name": "Precision Agriculture",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Stormwater and Erosion Control Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Veterinary Technician Assistant TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Veterinary Technology Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Agricultural Science",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Agricultural Systems and Mechanics",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Animal Science TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Biological Sciences Laboratory Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Bioscience Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Environmental Chemistry Laboratory Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Ornamental Horticultural Production TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Poultry Production and Processing",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      }
+     ]
+    },
+    {
+     "name": "Atlanta Technical College",
+     "city": "Atlanta",
+     "site": "https://atlantatech.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 39,
+     "logo": "img/logos/atlanta.png",
+     "programs": [
+      {
+       "name": "Environmental Horticulture Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Horticulture AAS",
+       "url": null
+      },
+      {
+       "name": "Horticulture Diploma",
+       "url": null
+      },
+      {
+       "name": "Sustainable Urban Agriculture Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Bioscience Environmental Laboratory Technologist TCC",
+       "url": null
+      },
+      {
+       "name": "Bioscience Regulatory Assurance Technologist TCC",
+       "url": null
+      },
+      {
+       "name": "Bioscience Technology AAS Degree",
+       "url": null
+      },
+      {
+       "name": "Forensics TCC",
+       "url": null
+      }
+     ]
+    },
+    {
+     "name": "Georgia Northwestern Technical College",
+     "city": "Rome",
+     "site": "https://www.gntc.edu/",
+     "nearestCampus": "Calhoun",
+     "miles": 51,
+     "logo": "img/logos/georgia-northwestern.png",
+     "programs": [
+      {
+       "name": "Chemical Laboratory Technician Assistant I",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Chemical Technology Laboratory Technician certificate",
+       "url": "https://www.gntc.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Southern Crescent Technical College",
+     "city": "Griffin",
+     "site": "https://www.sctech.edu/",
+     "nearestCampus": "McDonough",
+     "miles": 54,
+     "logo": "img/logos/southern-crescent.png",
+     "programs": [
+      {
+       "name": "Horticulture (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Garden Center Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Sustainable Urban Agriculture Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Landscape Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Central Georgia Technical College",
+     "city": "Warner Robins / Macon",
+     "site": "https://www.centralgatech.edu/",
+     "nearestCampus": "Milledgeville",
+     "miles": 94,
+     "logo": "img/logos/central-georgia.jpg",
+     "programs": [
+      {
+       "name": "Biotechnology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Medical Laboratory Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Pharmacy Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Cardiovascular Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Hemodialysis Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Orthopedic Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Polysomnographic Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Radiologic Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Biotechnology Laboratory Assistant",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Dental Hygiene",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Nursing",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Physical Therapist Assistant",
+       "url": "https://www.centralgatech.edu/academics"
+      }
+     ]
+    },
+    {
+     "name": "Columbus Technical College",
+     "city": "Columbus",
+     "site": "https://www.columbustech.edu/",
+     "nearestCampus": "Columbus",
+     "miles": 129,
+     "logo": "img/logos/columbus.png",
+     "programs": [
+      {
+       "name": "Biology, Associate of Science, AFS3",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Biological Laboratory Technician, BL21",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      }
+     ]
+    },
+    {
+     "name": "Southeastern Technical College",
+     "city": "Vidalia",
+     "site": "https://www.southeasterntech.edu/",
+     "nearestCampus": "Swainsboro",
+     "miles": 153,
+     "logo": "img/logos/southeastern.png",
+     "programs": [
+      {
+       "name": "Medical Laboratory Technology Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Ogeechee Technical College",
+     "city": "Statesboro",
+     "site": "https://www.ogeecheetech.edu/",
+     "nearestCampus": "Statesboro",
+     "miles": 183,
+     "logo": "img/logos/ogeechee.png",
+     "programs": [
+      {
+       "name": "Veterinary Technology AAS Degree (VT23)*",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Veterinary Technology Sonographer Certificate (VT11)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Fish and Wildlife Management AAS Degree (GAF3)*",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Conservation Law Enforcement AAS Degree (CL13)*",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Agribusiness AAS Degree (AG13)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      }
+     ]
+    },
+    {
+     "name": "Coastal Pines Technical College",
+     "city": "Waycross",
+     "site": "https://www.coastalpines.edu/",
+     "nearestCampus": "Hazlehurst",
+     "miles": 185,
+     "logo": "img/logos/coastal-pines.png",
+     "logoBg": "#1f3e7c",
+     "programs": [
+      {
+       "name": "Forestry",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Horticulture",
+       "url": "https://catalog.coastalpines.edu/classes"
+      }
+     ]
+    }
+   ]
   }
  },
  "usgPrograms": {

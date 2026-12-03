@@ -392,7 +392,13 @@
       data: TCSG_PROGRAMS,
       kicker: "Technical College System of Georgia",
       title: (ind) => `${ind.name} programs across Georgia`,
-      summary: (ind) => `Beyond Lanier Tech, every technical college in Georgia offers ${ind.name.toLowerCase()} programs. Colleges are listed closest to Forsyth County first. Select a program to visit its page.`,
+      summary: (ind) => {
+        const cols = (TCSG_PROGRAMS[ind.id] || { colleges: [] }).colleges;
+        const lead = cols.length >= 22
+          ? `Beyond Lanier Tech, every technical college in Georgia offers ${ind.name.toLowerCase()} programs.`
+          : `${cols.length} of Georgia's 22 technical colleges offer ${ind.name.toLowerCase()} programs.`;
+        return `${lead} Colleges are listed closest to Forsyth County first. Select a program to visit its page.`;
+      },
       unit: "college",
       filters: { health: [
         ["Nursing", ["nurs"]], ["Dental", ["dental", "coronal"]],
@@ -417,6 +423,12 @@
         ["Construction", ["construction", "carpentry", "flooring", "plumb", "masonry", "building"]],
         ["Quality & production", ["quality", "manufacturing", "production", "lean", "six sigma", "plastics", "polymer"]],
         ["Supply chain & logistics", ["logistic", "supply chain", "warehous", "distribution", "forklift"]]
+      ], bio: [
+        ["Lab & bioscience", ["laborator", "bioscience", "biotech", "biological", "chemistry", "forensic"]],
+        ["Agriculture & horticulture", ["agricultur", "horticultur", "poultry", "animal", "farm", "precision", "turf", "landscape"]],
+        ["Veterinary", ["veterinar", "animal"]],
+        ["Environmental", ["environment", "stormwater", "erosion", "water", "sustainab"]],
+        ["Health technology", ["medical", "pharmacy", "cardio", "hemodialysis", "orthopedic", "polysomno", "radiolog", "dental", "nursing", "therap"]]
       ] }
     },
     usg: {
@@ -515,7 +527,7 @@
       <p class="dlg-sector">${esc(list.kicker)}</p>
       <h2 class="dlg-title" id="tcsgTitle">${esc(list.title(ind))}</h2>
       <p class="dlg-summary">${esc(list.summary(ind))}</p>
-      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : "“nursing” or “therapy”"}" autocomplete="off"></label>
+      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : indId === "bio" ? "“bioscience” or “veterinary”" : "“nursing” or “therapy”"}" autocomplete="off"></label>
       <div class="filter-row tcsg-filters" role="group" aria-label="Program types">
         <button class="chip is-on" type="button" data-prog-filter="">All programs</button>
         ${(list.filters[indId] || []).map(([label]) => `<button class="chip" type="button" data-prog-filter="${esc(label)}">${esc(label)}</button>`).join("")}
