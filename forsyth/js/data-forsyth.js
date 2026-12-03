@@ -21529,7 +21529,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.life.edu/",
      "nearestCampus": "Marietta",
-     "miles": 31
+     "miles": 31,
+     "logo": "img/logos/life-university.png"
     },
     {
      "name": "Emory University",
@@ -22113,7 +22114,9 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.bpc.edu/",
      "nearestCampus": "Mount Vernon",
-     "miles": 167
+     "miles": 167,
+     "logo": "img/logos/brewton-parker-college.png",
+     "logoBg": "#f58e1e"
     },
     {
      "name": "Andrew College",
@@ -22130,7 +22133,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.andrewcollege.edu/",
      "nearestCampus": "Cuthbert",
-     "miles": 174
+     "miles": 174,
+     "logo": "img/logos/andrew-college.png"
     },
     {
      "name": "Thomas University",
@@ -22143,7 +22147,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.thomasu.edu/",
      "nearestCampus": "Thomasville",
-     "miles": 233
+     "miles": 233,
+     "logo": "img/logos/thomas-university.png"
     },
     {
      "name": "Georgia Military College",
@@ -23470,7 +23475,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.life.edu/",
      "nearestCampus": "Marietta",
-     "miles": 31
+     "miles": 31,
+     "logo": "img/logos/life-university.png"
     },
     {
      "name": "Emory University",
@@ -23992,7 +23998,9 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.bpc.edu/",
      "nearestCampus": "Mount Vernon",
-     "miles": 167
+     "miles": 167,
+     "logo": "img/logos/brewton-parker-college.png",
+     "logoBg": "#f58e1e"
     },
     {
      "name": "Thomas University",
@@ -24009,7 +24017,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.thomasu.edu/",
      "nearestCampus": "Thomasville",
-     "miles": 233
+     "miles": 233,
+     "logo": "img/logos/thomas-university.png"
     },
     {
      "name": "Georgia Military College",
