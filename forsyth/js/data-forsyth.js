@@ -4138,7 +4138,6 @@ window.FOCO = {
       "desc": null,
       "url": null,
       "highSchools": [
-       "alliance",
        "denmark",
        "east",
        "central",
@@ -6096,7 +6095,6 @@ window.FOCO = {
       "desc": null,
       "url": null,
       "highSchools": [
-       "alliance",
        "denmark",
        "east",
        "central",
@@ -6657,7 +6655,7 @@ window.FOCO = {
    "pathwayPages": {
     "Biotechnology": "https://fchs.forsyth.k12.ga.us/academics/academies/stem-academy",
     "Engineering & Technology": "https://fchs.forsyth.k12.ga.us/academics/academic-departments/ctaecareer-pathways/engineering-technology",
-    "Automotive Technology": "https://fchs.forsyth.k12.ga.us/academics/academic-departments/ctaecareer-pathways/engineering-technology"
+    "Automotive Technology": "https://fchs.forsyth.k12.ga.us/academics/academic-departments/ctaecareer-pathways/automotive-technology"
    }
   },
   "fva": {
