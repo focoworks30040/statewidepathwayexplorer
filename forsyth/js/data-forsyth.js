@@ -6466,7 +6466,7 @@ window.FOCO = {
      {
       "name": "Medical lab support coursework",
       "desc": null,
-      "url": null,
+      "url": "https://careertraining.laniertech.edu/health-and-fitness-medical-programs/",
       "careers": [
        "labtech"
       ]
@@ -7373,7 +7373,7 @@ window.FOCO = {
      {
       "name": "Networking Technology",
       "desc": "Build and maintain the network infrastructure that keeps businesses connected and secure.",
-      "url": null,
+      "url": "https://laniertech.smartcatalogiq.com/en/2026-2027/catalog/programs-of-study/computer-information-systems/degree-level-programs/networking-specialist-degree-program",
       "careers": [
        "networkadmin"
       ]
@@ -7393,14 +7393,6 @@ window.FOCO = {
       "careers": [
        "softwaredev",
        "uxdesigner"
-      ]
-     },
-     {
-      "name": "IT Support Specialist Certificate",
-      "desc": null,
-      "url": null,
-      "careers": [
-       "itsupport"
       ]
      }
     ],
@@ -9044,91 +9036,91 @@ window.FOCO = {
      "programs": [
       {
        "name": "Central Sterile Supply Processing Technician Advanced TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/central-sterile-supply-processing/central-sterile-supply-processing-technician-advanced-tcc"
       },
       {
        "name": "Advanced Dental Assisting TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/dental-assisting/advanced-dental-assisting"
       },
       {
        "name": "Basic Dental Assisting TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/dental-assisting/basic-dental-assisting-tcc"
       },
       {
        "name": "Dental Assisting Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/dental-assisting/dental-assisting-diploma"
       },
       {
        "name": "Dental Hygiene AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/dental-hygiene/dental-hygiene-aas"
       },
       {
        "name": "Health Information Coding Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/health-information-management-technology/health-information-management-coding-diploma"
       },
       {
        "name": "Health Information Management Technology AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/health-information-management-technology/health-information-management-technology-aas"
       },
       {
        "name": "Health Information Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/health-information-management-technology/health-information-specialist"
       },
       {
        "name": "Health Information Systems TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/health-information-management-technology/health-information-systems-tcc"
       },
       {
        "name": "Patient Account Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/health-information-management-technology/copy-of-patient-account-specialist-tcc"
       },
       {
        "name": "Medical Assisting Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/medical-assisting/medical-assisting-diploma"
       },
       {
        "name": "Associate of Science Degree in Nursing",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/nursing-and-related-programs/associate-of-science-degree-in-nursing"
       },
       {
        "name": "Hemodialysis Patient Care Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/nursing-and-related-programs/hemodialysis-patient-care-specialist-tcc"
       },
       {
        "name": "LPN to RN Bridge",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/nursing-and-related-programs/lpn-to-rn-bridge"
       },
       {
        "name": "Nurse Aide TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/nursing-and-related-programs/nurse-aide-tcc"
       },
       {
        "name": "Paramedicine",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/paramedicine"
       },
       {
        "name": "Pharmacy Assistant Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/pharmacy-technology/pharmacy-assistant-diploma"
       },
       {
        "name": "Pharmacy Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/pharmacy-technology/basic-pharmacy-technology-tcc"
       },
       {
        "name": "Pharmacy Technology AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/pharmacy-technology/pharmacy-technology-aas"
       },
       {
        "name": "Phlebotomy Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/medical-laboratory-technology/phlebotomy-technician-tcc"
       },
       {
        "name": "Physical Therapist Assistant AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/physical-therapist-assistant/physical-therapist-assistant-aas"
       },
       {
        "name": "Radiologic Technology",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/radiologic-technology/radiologic-technology-aas"
       }
      ],
      "logo": "img/logos/atlanta.png"
@@ -11114,291 +11106,291 @@ window.FOCO = {
      "programs": [
       {
        "name": "Air Conditioning Electrical Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/air-conditioning-technology/air-conditioning-electrical-technician-tcc"
       },
       {
        "name": "Air Conditioning System Maintenance Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/air-conditioning-technology"
       },
       {
        "name": "Air Conditioning Technician Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/air-conditioning-technology/air-conditioning-technician-assistant-tcc"
       },
       {
        "name": "Air Conditioning Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/air-conditioning-technology/air-conditioning-technology-diploma"
       },
       {
        "name": "Apartment Maintenance Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/air-conditioning-technology/apartment-maintenance-technician-tcc"
       },
       {
        "name": "Heating and Air Conditioning Installation Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/air-conditioning-technology/heating-and-air-conditioning-installation-technician-tcc"
       },
       {
        "name": "Natural Gas Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/air-conditioning-technology/copy-of-air-conditioning-technician-assistant-tcc"
       },
       {
        "name": "Auto Collision Repair Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/auto-collision-repair/auto-collision-repair-diploma"
       },
       {
        "name": "Automotive Collision Repair Assistant I TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/auto-collision-repair/automotive-collision-repair-assistant-i-tcc"
       },
       {
        "name": "Automotive Collision Repair Assistant II TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/auto-collision-repair/automotive-collision-repair-assistant-ii-tcc"
       },
       {
        "name": "Automation Technology AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automation-technology/automation-technology"
       },
       {
        "name": "Automation Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automation-technology/industrial-systems-technology-diploma"
       },
       {
        "name": "Automation Technology Mechatronics TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automation-technology/automation-technology-mechatronics-tcc"
       },
       {
        "name": "Auto Electrical/Electronic System Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automotive-technology/auto-electrical-electronic-system-technician-tcc"
       },
       {
        "name": "Automotive Chassis Technician Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automotive-technology/automotive-chassis-technician-specialist-tcc"
       },
       {
        "name": "Automotive Climate Control Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automotive-technology/automotive-climate-control-technician-tcc"
       },
       {
        "name": "Automotive Engine Performance Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automotive-technology/automotive-engine-performance-technician-tcc"
       },
       {
        "name": "Automotive Engine Repair Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automotive-technology/automotive-engine-repair-technician-tcc"
       },
       {
        "name": "Automotive Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automotive-technology/automotive-technology-diploma"
       },
       {
        "name": "Automotive Transmission/Transaxle Tech Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/automotive-technology/automotive-transmission-transaxle-tech-specialist-tcc"
       },
       {
        "name": "Aviation Maintenance Technician-Airframe TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/aviation-maintenance-technology/copy-of-copy-of-aviation-maintenance-technician-airframe-tcc"
       },
       {
        "name": "Aviation Maintenance Technician-Power Plant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/aviation-maintenance-technology/aviation-maintenance-technician-power-plant-tcc"
       },
       {
        "name": "Avionics Bench Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/avionics/avionics-bench-technician-tcc"
       },
       {
        "name": "Avionics Installer Certificate TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/avionics/avionics-installer-certificate-tcc"
       },
       {
        "name": "Avionics Technician Certificate TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/avionics/avionics-technician-certificate-tcc"
       },
       {
        "name": "Carpentry Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/carpentry/carpentry-diploma"
       },
       {
        "name": "Certified Construction Worker TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/carpentry/certified-construction-worker-tcc"
       },
       {
        "name": "Commercial Carpenter TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/carpentry/commercial-carpenter-tcc"
       },
       {
        "name": "Flooring Installation Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/carpentry/copy-of-framing-carpenter-tcc"
       },
       {
        "name": "Framing Carpenter TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/carpentry/framing-carpenter-tcc"
       },
       {
        "name": "NCCER Advanced Carpentry TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/carpentry/nccer-advanced-carpentry-tcc"
       },
       {
        "name": "NCCER Carpentry Fundamentals TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/carpentry/nccer-carpentry-fundamentals-tcc"
       },
       {
        "name": "Civil Engineering Technology AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/civil-engineering-technology/industrial-engineering-technology-aas"
       },
       {
        "name": "Engineering Technology Fundamentals TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/civil-engineering-technology/industrial-mechatronics-tcc"
       },
       {
        "name": "Commercial Truck Driving TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/commercial-truck-driving/commercial-truck-driving-tcc"
       },
       {
        "name": "Construction Management AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/construction-management/copy-of-criminal-justice-technology-aas"
       },
       {
        "name": "Construction Management Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/construction-management/construction-management-diploma"
       },
       {
        "name": "Construction Manager TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/construction-management/construction-manager-tcc"
       },
       {
        "name": "Diesel Electrical and Electronic Systems Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/diesel-equipment-technology/diesel-electrical-and-electronic-systems-technician-tcc"
       },
       {
        "name": "Diesel Engine Service Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/diesel-equipment-technology/diesel-engine-service-technician-tcc"
       },
       {
        "name": "Diesel Equipment Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/diesel-equipment-technology/diesel-equipment-technology-diploma"
       },
       {
        "name": "Diesel Truck Maintenance Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/diesel-equipment-technology/diesel-truck-maintenance-technician-tcc"
       },
       {
        "name": "Logistics Management Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/distribution-materials-management/logistics-management-specialist"
       },
       {
        "name": "Logistics Management Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/distribution-materials-management/logistics-management-technician"
       },
       {
        "name": "Logistics and Supply Chain Management AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/distribution-materials-management/copy-of-logistics-and-supply-chain-management-aas"
       },
       {
        "name": "Logistics and Supply Chain Management Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/distribution-materials-management/logistics-and-supply-chain-management-diploma"
       },
       {
        "name": "Logistics and Supply Chain Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/distribution-materials-management/logistics-and-supply-chain-technician"
       },
       {
        "name": "Procurement AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/distribution-materials-management/procurement-aas"
       },
       {
        "name": "Supply Chain Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/distribution-materials-management/copy-of-copy-of-logistics-and-supply-chain-technician"
       },
       {
        "name": "Commercial Wiring TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/electrical-construction-and-maintenance/commercial-wiring-tcc"
       },
       {
        "name": "Electrical Lineworker TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/electrical-construction-and-maintenance/electrical-lineworker"
       },
       {
        "name": "Electrical Systems Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/electrical-construction-and-maintenance/electrical-systems-technology-diploma"
       },
       {
        "name": "Electrical Utility Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/electrical-construction-and-maintenance/electrical-utility-technology-diploma"
       },
       {
        "name": "Industrial Electrical Controls TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/electrical-construction-and-maintenance/industrial-electrical-controls-tcc"
       },
       {
        "name": "Residential Wiring TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/electrical-construction-and-maintenance/residential-wiring-tcc"
       },
       {
        "name": "Basic Electricity Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/electronics-and-telecommunications/copy-of-basic-electricity-technician-tcc"
       },
       {
        "name": "Basic Electronic Assembler TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/electronics-and-telecommunications/basic-electronic-assembler-tcc"
       },
       {
        "name": "Basic Electronics Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/electronics-and-telecommunications/basic-electronics-technician-tcc"
       },
       {
        "name": "Advanced CAD Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/drafting-and-computer-aided-design/advanced-cad-technician"
       },
       {
        "name": "CAD Operator TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/drafting-and-computer-aided-design/cad-operator-tcc"
       },
       {
        "name": "Drafters Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/drafting-and-computer-aided-design/drafters-assistant"
       },
       {
        "name": "Drafting Aide TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/drafting-and-computer-aided-design/drafting-aide"
       },
       {
        "name": "Drafting Technology AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/drafting-and-computer-aided-design/drafting-technology-aas"
       },
       {
        "name": "Drafting Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/drafting-and-computer-aided-design/drafting-technology-diploma"
       },
       {
        "name": "Industrial Engineering Technology AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/industrial-engineering-technology/industrial-engineering-technology-aas"
       },
       {
        "name": "Plumbing",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/plumbing"
       },
       {
        "name": "Advanced Shielded Metal Arc Welder TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/welding-and-joining-technology/copy-of-copy-of-welding-blueprint-reading-tcc"
       },
       {
        "name": "Basic Shielded Metal Arc Welder TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/welding-and-joining-technology/basic-shielded-metal-arc-welder-tcc"
       },
       {
        "name": "Flux Cored Arc Welder TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/welding-and-joining-technology/copy-of-copy-of-copy-of-welding-blueprint-reading-tcc"
       },
       {
        "name": "Gas Metal Arc Welder TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/welding-and-joining-technology/copy-of-welding-blueprint-reading-tcc"
       },
       {
        "name": "Welding Blueprint Reading TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/welding-and-joining-technology/welding-blueprint-reading-tcc"
       },
       {
        "name": "Welding and Joining Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/welding-and-joining-technology/welding-and-joining-technology-diploma"
       }
      ]
     },
@@ -13127,35 +13119,35 @@ window.FOCO = {
      "programs": [
       {
        "name": "Environmental Horticulture Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/copy-of-horticulture/environmental-horticulture-technician-tcc"
       },
       {
        "name": "Horticulture AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/copy-of-horticulture/horticulture-aas"
       },
       {
        "name": "Horticulture Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/copy-of-horticulture/horticulture-diploma"
       },
       {
        "name": "Sustainable Urban Agriculture Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/copy-of-horticulture/sustainable-urban-agriculture-technician-tcc"
       },
       {
        "name": "Bioscience Environmental Laboratory Technologist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/bioscience/bioscience-environmental-laboratory-technologist-tcc"
       },
       {
        "name": "Bioscience Regulatory Assurance Technologist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/bioscience/bioscience-regulatory-assurance-technologist-tcc"
       },
       {
        "name": "Bioscience Technology AAS Degree",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/bioscience/bioscience-technology-aas-degree"
       },
       {
        "name": "Forensics TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/criminal-justice-technology/forensics-tcc"
       }
      ]
     },
@@ -13645,175 +13637,175 @@ window.FOCO = {
      "programs": [
       {
        "name": "Microsoft Application Professional Excel TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/microsoft-application-professional-excel-tcc"
       },
       {
        "name": "Microsoft Office Application Professional TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/microsoft-office-application-professional-tcc"
       },
       {
        "name": "Microsoft Word Application Professional TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/microsoft-word-application-professional-tcc"
       },
       {
        "name": "AWS Cloud Solutions Specialist",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/aws-cloud-solutions-specialist"
       },
       {
        "name": "Advanced CompTIA A+ Certified Technician Preparation TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/copy-of-comptia-certification-prep"
       },
       {
        "name": "C# Programmer TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/c-programmer-tcc"
       },
       {
        "name": "C++ Programmer TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/copy-of-c-programmer-tcc"
       },
       {
        "name": "Cisco Network Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/cisco-network-specialist"
       },
       {
        "name": "CompTIA A+ Certified Preparation TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/comptia-certification-prep"
       },
       {
        "name": "Computer Hardware Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/computer-hardware-specialist"
       },
       {
        "name": "Computer Hardware and Network Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/computer-hardware-and-network-technician-tcc"
       },
       {
        "name": "Computer Programming AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/computer-programming-aas"
       },
       {
        "name": "Computer Programming Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/computer-programming-diploma"
       },
       {
        "name": "Cybersecurity AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/cybersecurity-aas"
       },
       {
        "name": "Cybersecurity Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/cybersecurity-diploma"
       },
       {
        "name": "Cybersecurity Fundamentals TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/cybersecurity-tcc"
       },
       {
        "name": "Cybersecurity TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/copy-of-cybersecurity-tcc"
       },
       {
        "name": "Database Administrator TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/database-administrator-tcc"
       },
       {
        "name": "Database Specialist AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/database-specialist-aas"
       },
       {
        "name": "Database Specialist Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/database-specialist-diploma"
       },
       {
        "name": "Foundations of Computer Programming TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/foundations-of-computer-programing-tcc"
       },
       {
        "name": "Help Desk Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/help-desk-specialist-tcc"
       },
       {
        "name": "Home and Small Business Networking TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/home-and-small-business-networking"
       },
       {
        "name": "Information Technology Fundamentals TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/information-technology-fundamentals"
       },
       {
        "name": "Java Programmer TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/java-programmer-tcc"
       },
       {
        "name": "Linux/Unix System Administrator TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/linux-unix-system-administrator-tcc"
       },
       {
        "name": "Microsoft Network Administrator TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/microsoft-network-administrator-tcc"
       },
       {
        "name": "Network Support Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/network-support-specialist"
       },
       {
        "name": "Network Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/network-technician"
       },
       {
        "name": "Networking Specialist AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/networking-specialist-aas"
       },
       {
        "name": "Networking Specialist Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/networking-specialist-diploma"
       },
       {
        "name": "PC Repair and Network Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/computer-information-systems/pc-repair-and-network-technician-tcc"
       },
       {
        "name": "Advertising Layout Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/advertising-layout-specialist-tcc"
       },
       {
        "name": "Animation Technology TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/animation-technology-tcc"
       },
       {
        "name": "Camera Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/camera-assistant-tcc"
       },
       {
        "name": "Design and Media Production Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/design-and-media-production-specialist-tcc"
       },
       {
        "name": "Design and Media Production Technology AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/design-and-media-production-technology-aas"
       },
       {
        "name": "Design and Media Production Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/design-and-media-production-technology-diploma"
       },
       {
        "name": "Digital Illustration Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/digital-illustration-specialist-tcc"
       },
       {
        "name": "Graphic Design and Prepress Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/graphic-design-and-prepress-technician-tcc"
       },
       {
        "name": "Motion Graphics Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/motion-graphics-assistant-tcc"
       },
       {
        "name": "Video and Film Editor TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/design-and-media-production-technology-film-photography-and-design/video-and-film-editing-tcc"
       },
       {
        "name": "Photography",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/photography"
       }
      ]
     },
@@ -15238,255 +15230,255 @@ window.FOCO = {
      "programs": [
       {
        "name": "Accounting",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/accounting"
       },
       {
        "name": "Barber II TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/barbering/barber-ii-tcc"
       },
       {
        "name": "Barbering Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/barbering/copy-of-copy-of-barbering-for-cosmetologists-tcc"
       },
       {
        "name": "Barbering Instructor Training TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/barbering/copy-of-barbering-for-cosmetologists-tcc"
       },
       {
        "name": "Barbering for Cosmetologists TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/barbering/barbering-for-cosmetologists-tcc"
       },
       {
        "name": "Master Barber TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/barbering/master-barber-tcc"
       },
       {
        "name": "Business Management AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-management/business-management-aas"
       },
       {
        "name": "Business Management Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-management/business-management-diploma"
       },
       {
        "name": "Human Resource Management Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-management/human-resource-management-specialist-tcc"
       },
       {
        "name": "Organization Leadership Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-management/organization-leadership-specialist"
       },
       {
        "name": "Service Supervision Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-management/service-supervision-specialist"
       },
       {
        "name": "Administrative Support Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/administrative-support-assistant-tcc"
       },
       {
        "name": "Assistant Office Manager TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/assistant-office-manager-tcc"
       },
       {
        "name": "Business Analytics TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/business-analytics-tcc"
       },
       {
        "name": "Business Technology AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/business-technology-aas"
       },
       {
        "name": "Business Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/business-technology-diploma"
       },
       {
        "name": "Executive Administrative Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/executive-administrative-assistant-tcc"
       },
       {
        "name": "Human Resources Administrative Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/human-resources-administrative-assistant-tcc"
       },
       {
        "name": "Social Media Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/business-technology/social-media-specialist-tcc"
       },
       {
        "name": "Cosmetology Instructor Training TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/cosmetology/copy-of-shampoo-technician-tcc"
       },
       {
        "name": "Cosmetology for Licensure TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/cosmetology/cosmetology-for-licensure-tcc"
       },
       {
        "name": "Esthetician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/cosmetology/esthetician-tcc"
       },
       {
        "name": "Hair Designer TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/cosmetology/hair-designer-tcc"
       },
       {
        "name": "Nail Technician TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/cosmetology/nail-technician-tcc"
       },
       {
        "name": "Salon and Spa Support Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/cosmetology/salon-and-spa-support-specialist-tcc"
       },
       {
        "name": "Criminal Investigation Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/criminal-justice-technology/criminal-investigation-specialist-tcc"
       },
       {
        "name": "Criminal Justice Fundamentals TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/criminal-justice-technology/criminal-justice-fundamentals"
       },
       {
        "name": "Criminal Justice Technology AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/criminal-justice-technology/criminal-justice-technology-aas"
       },
       {
        "name": "Criminal Justice Technology Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/criminal-justice-technology/criminal-justice-technology-diploma"
       },
       {
        "name": "Criminal Justice Technology Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/criminal-justice-technology/criminal-justice-technology-specialist-tcc"
       },
       {
        "name": "Homeland Security TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/criminal-justice-technology/homeland-security-tcc"
       },
       {
        "name": "Culinary Arts AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/culinary-arts/culinary-arts-aas"
       },
       {
        "name": "Culinary Arts Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/culinary-arts/culinary-arts-diploma"
       },
       {
        "name": "Culinary Nutrition Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/culinary-arts/culinary-nutrition-assistant-tcc"
       },
       {
        "name": "Food Production Worker I TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/culinary-arts/food-production-worker-i-tcc"
       },
       {
        "name": "Prep Cook TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/culinary-arts/prep-cook-tcc"
       },
       {
        "name": "Early Childhood Care and Education AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/early-childhood-care-and-education/early-childhood-care-and-education-aas"
       },
       {
        "name": "Early Childhood Care and Education Basics TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/early-childhood-care-and-education/early-childhood-care-and-education-basics"
       },
       {
        "name": "Early Childhood Care and Education Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/early-childhood-care-and-education/early-childhood-care-and-education-diploma"
       },
       {
        "name": "Early Childhood Exceptionalities TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/early-childhood-care-and-education/early-childhood-exceptionalities-tcc"
       },
       {
        "name": "Early Childhood Program Administration TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/early-childhood-care-and-education/early-childhood-program-administration-tcc"
       },
       {
        "name": "Infant/Toddler Child Care Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/early-childhood-care-and-education/infant-toddler-child-care-specialist-tcc"
       },
       {
        "name": "Fire Science Technology",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/fire-science-technology"
       },
       {
        "name": "Event Coordinator TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/hotel-restaurant-tourism-management/event-coordinator-tcc"
       },
       {
        "name": "Food and Beverage Director TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/hotel-restaurant-tourism-management/food-and-beverage-director-tcc"
       },
       {
        "name": "Front Office Manager TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/hotel-restaurant-tourism-management/front-office-manager-tcc"
       },
       {
        "name": "Hospitality Industry Human Resources Assistant TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/hotel-restaurant-tourism-management/copy-of-travel-agency-operations-specialist-tcc"
       },
       {
        "name": "Hotel Management Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/hotel-restaurant-tourism-management/hotel-management-specialist-tcc"
       },
       {
        "name": "Hotel/Restaurant/Tourism Management AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/hotel-restaurant-tourism-management/hotel-restaurant-tourism-management-aas"
       },
       {
        "name": "Hotel/Restaurant/Tourism Management Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/hotel-restaurant-tourism-management/hotel-restaurant-tourism-management-diploma"
       },
       {
        "name": "Restaurant Manager TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/hotel-restaurant-tourism-management/restaurant-manager-tcc"
       },
       {
        "name": "Travel Agency Operations Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/hotel-restaurant-tourism-management/travel-agency-operations-specialist-tcc"
       },
       {
        "name": "Certified Customer Service Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/marketing-management/certified-customer-service-specialist-tcc"
       },
       {
        "name": "Entrepreneurship TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/marketing-management/entrepreneurship-tcc"
       },
       {
        "name": "Marketing Management AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/marketing-management/marketing-management-aas"
       },
       {
        "name": "Marketing Management Diploma",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/marketing-management/marketing-management-diploma"
       },
       {
        "name": "Marketing Specialist TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/marketing-management/marketing-specialist-tcc"
       },
       {
        "name": "Sales Professional TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/marketing-management/sales-professional"
       },
       {
        "name": "Small Business Marketing Manager TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/marketing-management/small-business-marketing-manager-tcc"
       },
       {
        "name": "Small Business Ownership TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/marketing-management/small-business-ownership"
       },
       {
        "name": "Sports Management TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/marketing-management/copy-of-entrepreneurship-tcc"
       },
       {
        "name": "Paralegal Studies AAS",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/legal-studies/legal-studies-aas"
       },
       {
        "name": "Paralegal Studies Professional TCC",
-       "url": null
+       "url": "https://atlantatech.smartcatalogiq.com/en/2026-2027/college-catalog/programs-of-study/legal-studies/legal-studies-professional-tcc"
       }
      ]
     },
@@ -21538,7 +21530,7 @@ window.FOCO = {
       },
       {
        "name": "Sustainability (Minor)",
-       "url": "https://german.emory.edu/sustainability-minor"
+       "url": "https://catalog.college.emory.edu/academics/concentrations/minors/SUSTAINMIN.html"
       },
       {
        "name": "Sustainability Sciences (Minor)",
@@ -21721,19 +21713,19 @@ window.FOCO = {
      "programs": [
       {
        "name": "Biology",
-       "url": "https://utf.edu/degree/biology/"
+       "url": "https://tfc.edu/degree/biology/"
       },
       {
        "name": "Pre-Professional Biology",
-       "url": "https://utf.edu/degree/pre-professional-biology/"
+       "url": "https://tfc.edu/degree/pre-professional-biology/"
       },
       {
        "name": "Agriculture & Conservation",
-       "url": "https://utf.edu/degree/agriculture-conservation/"
+       "url": "https://tfc.edu/degree/agriculture-conservation/"
       },
       {
        "name": "Environmental Science & Sustainability",
-       "url": "https://utf.edu/degree/environmental-science-sustainability/"
+       "url": "https://tfc.edu/degree/environmental-science-sustainability/"
       }
      ],
      "group": "private",
