@@ -344,7 +344,7 @@
           const n = t.colleges.reduce((a, c) => a + c.programs.length, 0);
           cols.push(`<div class="edu-panel__col">
             <h3>Technical College System of Georgia</h3>
-            <p>${t.colleges.length} technical colleges offer ${n} ${esc(ind.name.toLowerCase())} programs across the state.</p>
+            <p>${t.colleges.length} technical colleges offer ${n} ${esc(indLower(ind))} programs across the state.</p>
             <p class="edu-panel__action"><button class="pill pill--blue pill--lg" type="button" data-programs="tcsg" data-ind="${ind.id}">Explore technical college programs ›</button></p>
           </div>`);
         }
@@ -356,14 +356,14 @@
           const other = u.colleges.filter((c) => c.group !== "usg" && c.group !== "private").map((c) => c.name);
           cols.push(`<div class="edu-panel__col">
             <h3>University System of Georgia</h3>
-            <p>${pub.length} public universities and colleges offer ${n} ${esc(ind.name.toLowerCase())} programs${priv ? `, plus ${priv} private colleges in Georgia${other.length ? ` and ${esc(other.join(", "))}` : ""}` : ""}.</p>
+            <p>${pub.length} public universities and colleges offer ${n} ${esc(indLower(ind))} programs${priv ? `, plus ${priv} private colleges in Georgia${other.length ? ` and ${esc(other.join(", "))}` : ""}` : ""}.</p>
             <p class="edu-panel__action"><button class="pill pill--blue pill--lg" type="button" data-programs="usg" data-ind="${ind.id}">Explore university programs ›</button></p>
           </div>`);
         }
         if (!cols.length) return "";
         return `<section class="edu-panel" aria-labelledby="eduPanelTitle">
           <h2 class="edu-panel__title" id="eduPanelTitle">Additional education options across Georgia</h2>
-          <p class="edu-panel__sub">Find ${esc(ind.name.toLowerCase())} programs at colleges and universities statewide.</p>
+          <p class="edu-panel__sub">Find ${esc(indLower(ind))} programs at colleges and universities statewide.</p>
           <div class="edu-panel__grid${cols.length === 1 ? " edu-panel__grid--single" : ""}">${cols.join("")}</div>
         </section>`;
       })()}
@@ -384,6 +384,8 @@
   }
 
   // ── Statewide program lists (technical colleges, universities) ──
+  // Industry name for use mid-sentence: lowercase, but keep acronyms like IT and HQs.
+  const indLower = (ind) => ind.name.split(" ").map((w) => ((w.match(/[A-Z]/g) || []).length > 1 ? w : w.toLowerCase())).join(" ");
   const TCSG_PROGRAMS = D.tcsgPrograms || {};
   const USG_PROGRAMS = D.usgPrograms || {};
   // Quick filters: label → words a program name can contain.
@@ -395,8 +397,8 @@
       summary: (ind) => {
         const cols = (TCSG_PROGRAMS[ind.id] || { colleges: [] }).colleges;
         const lead = cols.length >= 22
-          ? `Beyond Lanier Tech, every technical college in Georgia offers ${ind.name.toLowerCase()} programs.`
-          : `${cols.length} of Georgia's 22 technical colleges offer ${ind.name.toLowerCase()} programs.`;
+          ? `Beyond Lanier Tech, every technical college in Georgia offers ${indLower(ind)} programs.`
+          : `${cols.length} of Georgia's 22 technical colleges offer ${indLower(ind)} programs.`;
         return `${lead} Colleges are listed closest to Forsyth County first. Select a program to visit its page.`;
       },
       unit: "college",
@@ -435,7 +437,7 @@
       data: USG_PROGRAMS,
       kicker: "University System of Georgia",
       title: (ind) => `${ind.name} degrees across Georgia`,
-      summary: (ind) => `Beyond UNG's Cumming campus, public universities and colleges across Georgia offer ${ind.name.toLowerCase()} degrees. University System of Georgia schools come first, then private colleges, each listed closest to Forsyth County first.`,
+      summary: (ind) => `Beyond UNG's Cumming campus, public universities and colleges across Georgia offer ${indLower(ind)} degrees. University System of Georgia schools come first, then private colleges, each listed closest to Forsyth County first.`,
       unit: "school",
       filters: { health: [
         ["Nursing", ["nurs"]],
@@ -473,6 +475,17 @@
         ["Agriculture & food", ["agricultur", "animal", "poultry", "food", "plant", "horticultur", "crop", "soil", "turf"]],
         ["Health & pre-professional", ["pre-", "health", "pharma", "veterinar", "medical", "nursing", "kinesiolog", "exercise"]],
         ["Graduate degrees", ["(ms", "(m.s", "m.s.", "(phd", "ph.d", "phd", "master", "doctor", "graduate"]]
+      ], tech: [
+        ["Computer science & software", ["computer science", "software", "computing", "programming", "web", "mobile app", "computer engineering", "bscs"]],
+        ["Information technology & systems", ["information technology", "information systems", "bit ", "(bit)", "bit with", "informatics", "information science", "computer systems", "systems management"]],
+        ["Cybersecurity", ["cyber", "security", "information assurance"]],
+        ["Data science & analytics", ["data", "analytics", "statistic", "business intelligence"]],
+        ["AI & machine learning", ["artificial intelligence", "(ai)", "applied ai", "machine learning"]],
+        ["Games, media & design", ["game", "media", "design", "animation", "visual effects", "film", "sound", "music", "extended reality", "user experience", "interactive", "graphic", "art"]],
+        ["GIS & geospatial", ["geospatial", "geographic", "geography", "spatial"]],
+        ["FinTech", ["fintech", "financial technolog"]],
+        ["Math", ["math", "actuarial", "quantitative"]],
+        ["Graduate degrees", ["(ms", "m.s", "(phd", "phd", "master", "mba", "mpa", "graduate", "(ma)", "m.s.e", "doctor"]]
       ] }
     }
   };
@@ -536,7 +549,7 @@
       <p class="dlg-sector">${esc(list.kicker)}</p>
       <h2 class="dlg-title" id="tcsgTitle">${esc(list.title(ind))}</h2>
       <p class="dlg-summary">${esc(list.summary(ind))}</p>
-      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : indId === "bio" ? (sys === "tcsg" ? "“bioscience” or “veterinary”" : "“biology” or “chemistry”") : "“nursing” or “therapy”"}" autocomplete="off"></label>
+      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : indId === "bio" ? (sys === "tcsg" ? "“bioscience” or “veterinary”" : "“biology” or “chemistry”") : indId === "tech" ? "“cybersecurity” or “data science”" : "“nursing” or “therapy”"}" autocomplete="off"></label>
       <div class="filter-row tcsg-filters" role="group" aria-label="Program types">
         <button class="chip is-on" type="button" data-prog-filter="">All programs</button>
         ${(list.filters[indId] || []).map(([label]) => `<button class="chip" type="button" data-prog-filter="${esc(label)}">${esc(label)}</button>`).join("")}

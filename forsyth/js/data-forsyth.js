@@ -16996,6 +16996,1873 @@ window.FOCO = {
      "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Military_College_logo.png"
     }
    ]
+  },
+  "tech": {
+   "source": "Georgia college and university technology & IT programs list",
+   "note": "Program names are links to each school's website; check there for current details. Distances are straight-line miles from the center of Forsyth County to each school's closest campus.",
+   "groups": {
+    "usg": "University System of Georgia",
+    "private": "Private colleges & universities in Georgia",
+    "other": "Other Georgia colleges"
+   },
+   "colleges": [
+    {
+     "name": "University of North Georgia",
+     "programs": [
+      {
+       "name": "Computer Science (B.S.)",
+       "url": null
+      },
+      {
+       "name": "Computer Science Endorsement",
+       "url": null
+      },
+      {
+       "name": "Computer Science Pathway",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (B.S.)",
+       "url": null
+      },
+      {
+       "name": "Data Science Minor",
+       "url": null
+      },
+      {
+       "name": "Information Assurance & Security Minor",
+       "url": null
+      },
+      {
+       "name": "Information Systems (B.B.A.)",
+       "url": null
+      },
+      {
+       "name": "Machine Learning Minor",
+       "url": null
+      },
+      {
+       "name": "Mobile App Development Minor",
+       "url": null
+      },
+      {
+       "name": "FinTech Minor",
+       "url": null
+      },
+      {
+       "name": "Geographic Information Science Certificate",
+       "url": null
+      },
+      {
+       "name": "Geospatial Intelligence Certificate",
+       "url": null
+      },
+      {
+       "name": "Geospatial Science & Technology Graduate Certificate",
+       "url": null
+      },
+      {
+       "name": "Geospatial Science and Technology Minor",
+       "url": null
+      },
+      {
+       "name": "Spatial Information & Data Sciences (M.S.)",
+       "url": null
+      },
+      {
+       "name": "Technology Leadership Graduate Certificate",
+       "url": null
+      },
+      {
+       "name": "Technology Management (B.A.S.)",
+       "url": null
+      },
+      {
+       "name": "Digital Design & Fabrication Certificate",
+       "url": null
+      },
+      {
+       "name": "Digital Design & Fabrication Minor",
+       "url": null
+      },
+      {
+       "name": "Digital Arts Minor",
+       "url": null
+      },
+      {
+       "name": "Game Studies Minor",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://ung.edu",
+     "nearestCampus": "Cumming",
+     "miles": 2,
+     "logo": "img/logos/ung.png",
+     "logoFill": true
+    },
+    {
+     "name": "Georgia State University",
+     "programs": [
+      {
+       "name": "Computer Information Systems (B.B.A.)",
+       "url": null
+      },
+      {
+       "name": "Computer Science Pathway (A.S.)",
+       "url": null
+      },
+      {
+       "name": "Computer Science (B.S.; B.S./M.S.)",
+       "url": null
+      },
+      {
+       "name": "Data Science (B.S.; Certificate)",
+       "url": null
+      },
+      {
+       "name": "Geographic Information Science (Certificate)",
+       "url": null
+      },
+      {
+       "name": "Game Design (B.A.) and Game Development (B.S.)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (BIT)",
+       "url": null
+      },
+      {
+       "name": "Social Science Data Analytics (Certificate)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gsu.edu",
+     "nearestCampus": "Alpharetta",
+     "miles": 14,
+     "short": "GSU",
+     "logo": "img/logos/georgia-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_State_University_Logo.svg"
+    },
+    {
+     "name": "Georgia Gwinnett College",
+     "programs": [
+      {
+       "name": "Information Technology (B.S.; Minor)",
+       "url": null
+      },
+      {
+       "name": "Management Information Systems (B.S.)",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (Certificate)",
+       "url": null
+      },
+      {
+       "name": "Business Intelligence (Certificate)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (B.S.; Minor)",
+       "url": null
+      },
+      {
+       "name": "Statistics (Minor)",
+       "url": null
+      },
+      {
+       "name": "Geography (Minor)",
+       "url": null
+      },
+      {
+       "name": "Professional Editing for Film and Television (Nexus)",
+       "url": null
+      },
+      {
+       "name": "Professional Sound Design (Nexus)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.ggc.edu",
+     "nearestCampus": "Lawrenceville",
+     "miles": 18,
+     "logo": "img/logos/georgia-gwinnett-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Georgia_Gwinnett_College_logo.png"
+    },
+    {
+     "name": "Kennesaw State University",
+     "programs": [
+      {
+       "name": "Artificial Intelligence (BS)",
+       "url": null
+      },
+      {
+       "name": "Computer Engineering (BS)",
+       "url": null
+      },
+      {
+       "name": "Computer Game Design and Development (BS)",
+       "url": null
+      },
+      {
+       "name": "Computer Science (BS)",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (BS)",
+       "url": null
+      },
+      {
+       "name": "Data Science and Analytics (BS)",
+       "url": null
+      },
+      {
+       "name": "Financial Technologies (BS)",
+       "url": null
+      },
+      {
+       "name": "Geospatial Sciences (BS)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (BS)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (BAS)",
+       "url": null
+      },
+      {
+       "name": "Information Systems (BBA)",
+       "url": null
+      },
+      {
+       "name": "Software Engineering (BS)",
+       "url": null
+      },
+      {
+       "name": "Artificial Intelligence (MS)",
+       "url": null
+      },
+      {
+       "name": "Computer Science (MS)",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (MS)",
+       "url": null
+      },
+      {
+       "name": "Data Science and Analytics (MS)",
+       "url": null
+      },
+      {
+       "name": "Digital Financial Technologies (MS)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (MS)",
+       "url": null
+      },
+      {
+       "name": "Software Engineering (MS)",
+       "url": null
+      },
+      {
+       "name": "Technology Management and Leadership (MSTML)",
+       "url": null
+      },
+      {
+       "name": "MBA–MSTML Dual Degree",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.kennesaw.edu",
+     "nearestCampus": "Kennesaw",
+     "miles": 29,
+     "logo": "img/logos/kennesaw-state-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Kennesaw_State_University.svg"
+    },
+    {
+     "name": "Georgia Highlands College",
+     "programs": [
+      {
+       "name": "Computer Science Pathway (A.S.)",
+       "url": null
+      },
+      {
+       "name": "Computer Information Systems Pathway (A.S.)",
+       "url": null
+      },
+      {
+       "name": "Financial Technology Pathway (A.S.)",
+       "url": null
+      },
+      {
+       "name": "Mathematics Pathway (A.S.)",
+       "url": null
+      },
+      {
+       "name": "Digital Media & Communication (B.S.)",
+       "url": null
+      },
+      {
+       "name": "Graphic Design Pathway (A.A.)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.highlands.edu",
+     "nearestCampus": "Marietta",
+     "miles": 29,
+     "logo": "img/logos/georgia-highlands-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Highlands_College_wordmark.png"
+    },
+    {
+     "name": "Georgia Institute of Technology",
+     "programs": [
+      {
+       "name": "Algorithms, Combinatorics, and Optimization (PhD)",
+       "url": null
+      },
+      {
+       "name": "Analytics (MS)",
+       "url": null
+      },
+      {
+       "name": "Applications of Artificial Intelligence and Machine Learning (Minor)",
+       "url": null
+      },
+      {
+       "name": "Computation and Cognition (Minor)",
+       "url": null
+      },
+      {
+       "name": "Computational Data Analysis (Minor)",
+       "url": null
+      },
+      {
+       "name": "Computational Media (BS)",
+       "url": null
+      },
+      {
+       "name": "Computational Media & Digital Media (BS/MS)",
+       "url": null
+      },
+      {
+       "name": "Computational Science and Engineering (MS) · Computational Science and Engineering (PhD)",
+       "url": null
+      },
+      {
+       "name": "Computer Engineering (BS)",
+       "url": null
+      },
+      {
+       "name": "Computer Science (BS) · Computer Science (MS) · Computer Science (PhD)",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (MS)",
+       "url": null
+      },
+      {
+       "name": "Digital Media (MS) · Digital Media (PhD)",
+       "url": null
+      },
+      {
+       "name": "Geographic Information Science and Technology (MS)",
+       "url": null
+      },
+      {
+       "name": "Human-Centered Computing (PhD)",
+       "url": null
+      },
+      {
+       "name": "Human-Computer Interaction (MS)",
+       "url": null
+      },
+      {
+       "name": "Machine Learning (PhD)",
+       "url": null
+      },
+      {
+       "name": "Mathematics and Computing (BS)",
+       "url": null
+      },
+      {
+       "name": "Quantum Sciences and Technology (Minor)",
+       "url": null
+      },
+      {
+       "name": "Scientific and Engineering Computing (Minor)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gatech.edu",
+     "nearestCampus": "Atlanta",
+     "miles": 35,
+     "short": "GT",
+     "logo": "img/logos/georgia-institute-of-technology.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Tech_logo_2021.svg"
+    },
+    {
+     "name": "Atlanta Metropolitan State College",
+     "programs": [
+      {
+       "name": "Business Administration, Financial Technology (B.B.A.)",
+       "url": null
+      },
+      {
+       "name": "Financial Technology (A.S., eMajor)",
+       "url": null
+      },
+      {
+       "name": "Financial Technology (A.S. and B.B.A. Certificates)",
+       "url": null
+      },
+      {
+       "name": "Computer Information Systems (A.S. Pathway)",
+       "url": null
+      },
+      {
+       "name": "Cyber Security (A.S. Pathway; Certificate)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (Certificate)",
+       "url": null
+      },
+      {
+       "name": "Digital Entertainment, eSports, and Game Development (Certificate)",
+       "url": null
+      },
+      {
+       "name": "Film & Television Post-Production (Certificate)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.atlm.edu",
+     "nearestCampus": "Atlanta",
+     "miles": 39,
+     "logo": "img/logos/atlanta-metropolitan.png"
+    },
+    {
+     "name": "Clayton State University",
+     "programs": [
+      {
+       "name": "Data Analytics for Business Decision Making (Minor)",
+       "url": null
+      },
+      {
+       "name": "FinTech (Minor)",
+       "url": null
+      },
+      {
+       "name": "BIT with MS in Cyber Technology",
+       "url": null
+      },
+      {
+       "name": "BIT with MS in Data Science",
+       "url": null
+      },
+      {
+       "name": "BS in Computer Science with MS in Cyber Technology",
+       "url": null
+      },
+      {
+       "name": "BSCS with MS in Data Science",
+       "url": null
+      },
+      {
+       "name": "Cyber Technology (MS)",
+       "url": null
+      },
+      {
+       "name": "Data Science (MS)",
+       "url": null
+      },
+      {
+       "name": "Bachelor of Science in Cybersecurity",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (Certificate)",
+       "url": null
+      },
+      {
+       "name": "Artificial Intelligence (Certificate)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (AAS)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (BIT)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (Minor)",
+       "url": null
+      },
+      {
+       "name": "Computer Science (BS)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.clayton.edu",
+     "nearestCampus": "Morrow",
+     "miles": 46,
+     "short": "CLSU",
+     "logo": "img/logos/clayton-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Clayton_state_university_textlogo.png"
+    },
+    {
+     "name": "University of Georgia",
+     "programs": [
+      {
+       "name": "Graphic Design",
+       "url": null
+      },
+      {
+       "name": "Scientific Illustration",
+       "url": null
+      },
+      {
+       "name": "Journalism and Digital Media",
+       "url": null
+      },
+      {
+       "name": "Advertising",
+       "url": null
+      },
+      {
+       "name": "Communication Studies",
+       "url": null
+      },
+      {
+       "name": "Digital Media",
+       "url": null
+      },
+      {
+       "name": "User Experience / UX-related programs",
+       "url": null
+      },
+      {
+       "name": "Management Information Systems",
+       "url": null
+      },
+      {
+       "name": "Business Analytics, M.S.",
+       "url": null
+      },
+      {
+       "name": "Marketing Analytics",
+       "url": null
+      },
+      {
+       "name": "Applied Consumer Analytics",
+       "url": null
+      },
+      {
+       "name": "Geography",
+       "url": null
+      },
+      {
+       "name": "Geographic Information Science",
+       "url": null
+      },
+      {
+       "name": "Geospatial Information Science",
+       "url": null
+      },
+      {
+       "name": "Computer Systems Engineering",
+       "url": null
+      },
+      {
+       "name": "Electrical and Electronics Engineering",
+       "url": null
+      },
+      {
+       "name": "Computer Science",
+       "url": null
+      },
+      {
+       "name": "Data Science",
+       "url": null
+      },
+      {
+       "name": "Artificial Intelligence",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity",
+       "url": null
+      },
+      {
+       "name": "Data Analytics",
+       "url": null
+      },
+      {
+       "name": "Statistics",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.uga.edu",
+     "nearestCampus": "Athens",
+     "miles": 47,
+     "short": "UGA",
+     "logo": "img/logos/university-of-georgia.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:University_of_Georgia_logo.svg"
+    },
+    {
+     "name": "Dalton State College",
+     "programs": [
+      {
+       "name": "Information Technology (BAS)",
+       "url": null
+      },
+      {
+       "name": "Management Information Systems (BBA)",
+       "url": null
+      },
+      {
+       "name": "General Studies (AS), Computer Science Pathway",
+       "url": null
+      },
+      {
+       "name": "Mathematics (BS)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (BS), Actuarial Science concentration",
+       "url": null
+      },
+      {
+       "name": "Mathematics (Minor)",
+       "url": null
+      },
+      {
+       "name": "Business Analytics (Minor)",
+       "url": null
+      },
+      {
+       "name": "Financial Technology (Minor, Online)",
+       "url": null
+      },
+      {
+       "name": "Communication (BA), Digital/Social Media concentration",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.daltonstate.edu",
+     "nearestCampus": "Dalton",
+     "miles": 60,
+     "logo": "img/logos/dalton-state-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Dalton_State_College_logo.png"
+    },
+    {
+     "name": "University of West Georgia",
+     "programs": [
+      {
+       "name": "Computer Science",
+       "url": null
+      },
+      {
+       "name": "Computing",
+       "url": null
+      },
+      {
+       "name": "Data Intelligence & Business Analytics",
+       "url": null
+      },
+      {
+       "name": "Management Information Systems",
+       "url": null
+      },
+      {
+       "name": "Mathematics — Applied Statistics & Data Analytics",
+       "url": null
+      },
+      {
+       "name": "Physics — Computational Physics",
+       "url": null
+      },
+      {
+       "name": "Earth & Environmental Sciences — Geographic Information Systems",
+       "url": null
+      },
+      {
+       "name": "Interdisciplinary Studies — Data Science Pathway",
+       "url": null
+      },
+      {
+       "name": "Interdisciplinary Studies — Materials Science Pathway",
+       "url": null
+      },
+      {
+       "name": "Interdisciplinary Studies — Film Pathway",
+       "url": null
+      },
+      {
+       "name": "Mass Communications — Digital Media & Entertainment",
+       "url": null
+      },
+      {
+       "name": "Film & Video Production",
+       "url": null
+      },
+      {
+       "name": "Art — Animation, Illustration & Digital Arts",
+       "url": null
+      },
+      {
+       "name": "Art — Graphic Design",
+       "url": null
+      },
+      {
+       "name": "Theatre — Design/Technology Concentration",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.westga.edu",
+     "nearestCampus": "Newnan",
+     "miles": 70,
+     "logo": "img/logos/university-of-west-georgia.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:UWG_Shield_Logo.png"
+    },
+    {
+     "name": "Gordon State College",
+     "programs": [
+      {
+       "name": "Information Technology (A.S.)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gordonstate.edu",
+     "nearestCampus": "Barnesville",
+     "miles": 81,
+     "logo": "img/logos/gordon-state-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Gordanstatelogo.svg"
+    },
+    {
+     "name": "Georgia College & State University",
+     "programs": [
+      {
+       "name": "Computer Science (B.S.; Minor)",
+       "url": null
+      },
+      {
+       "name": "Data Science (B.S.)",
+       "url": null
+      },
+      {
+       "name": "Management Information Systems (B.B.A.; Minor)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (B.S.; Minor)",
+       "url": null
+      },
+      {
+       "name": "Geography (B.A.; Minor)",
+       "url": null
+      },
+      {
+       "name": "Graphic Design (Minor)",
+       "url": null
+      },
+      {
+       "name": "Creative Music Media (Minor)",
+       "url": null
+      },
+      {
+       "name": "Information Studies (Minor)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gcsu.edu",
+     "nearestCampus": "Milledgeville",
+     "miles": 94,
+     "logo": "img/logos/georgia-college-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_College_Seal_(Updated).png"
+    },
+    {
+     "name": "Middle Georgia State University",
+     "programs": [
+      {
+       "name": "Applied Artificial Intelligence (B.S.), Data Science, Project Leadership, and Advanced AI concentrations",
+       "url": null
+      },
+      {
+       "name": "Computer Science (A.S.; B.S., Human Computer Interaction concentration)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (B.S.), Cyber Forensics, Cybersecurity, Data Analytics, Financial Technology, Health Informatics, Integrated Digital Media and Game Design, Networking Technologies and Administration, Software Engineering, Technology Entrepreneurship, and Web Applications Development concentrations",
+       "url": null
+      },
+      {
+       "name": "Financial Technology (A.S.)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (B.S.), Applied Statistics and General Mathematics concentrations",
+       "url": null
+      },
+      {
+       "name": "Applied Art and Design (B.A.), Digital Media, Graphic Design, and Multimedia concentrations",
+       "url": null
+      },
+      {
+       "name": "Music (B.A.), Production concentration",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.mga.edu",
+     "nearestCampus": "Macon",
+     "miles": 100,
+     "short": "MGA",
+     "logo": "img/logos/middle-georgia-state-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Middle_Georgia_State_University_logo.png"
+    },
+    {
+     "name": "Fort Valley State University",
+     "programs": [
+      {
+       "name": "Computer Science",
+       "url": null
+      },
+      {
+       "name": "Applied Statistics (Minor)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.fvsu.edu",
+     "nearestCampus": "Fort Valley",
+     "miles": 117,
+     "logo": "img/logos/fort-valley-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Fortvalley_state_univ_logo.png"
+    },
+    {
+     "name": "Columbus State University",
+     "programs": [
+      {
+       "name": "Computer Science (B.S.; M.S.; Minor)",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (Cert.; Adv. Cert.; B.S.; M.S.; Nexus)",
+       "url": null
+      },
+      {
+       "name": "Data Analytics (Cert.; Minor)",
+       "url": null
+      },
+      {
+       "name": "Geographic Information Systems (Cert.)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (B.S.)",
+       "url": null
+      },
+      {
+       "name": "Management Information Systems (B.B.A.; Minor)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.columbusstate.edu",
+     "nearestCampus": "Columbus",
+     "miles": 128,
+     "short": "CSU",
+     "logo": "img/logos/columbus-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Columbus_st_univ_simplelogo.png"
+    },
+    {
+     "name": "Augusta University",
+     "programs": [
+      {
+       "name": "Computer Science (BS; MS)",
+       "url": null
+      },
+      {
+       "name": "Cyber Operations (BS)",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (BS)",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity Engineering (BS)",
+       "url": null
+      },
+      {
+       "name": "Data Science (BS; MS)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (BS)",
+       "url": null
+      },
+      {
+       "name": "Cyber Defender and Advanced Cyber Defender (Certificates)",
+       "url": null
+      },
+      {
+       "name": "Information Security Management (MA)",
+       "url": null
+      },
+      {
+       "name": "Computer and Cyber Sciences (PhD)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.augusta.edu",
+     "nearestCampus": "Augusta",
+     "miles": 133,
+     "logo": "img/logos/augusta-university.png"
+    },
+    {
+     "name": "Georgia Southwestern State University",
+     "programs": [
+      {
+       "name": "Computer Science (B.S.)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (B.S.), Data Science, Health Informatics, Multimedia & Mobile App Development, and Project Management concentrations",
+       "url": null
+      },
+      {
+       "name": "Mathematics (B.S.)",
+       "url": null
+      },
+      {
+       "name": "Communication and Emerging Media (B.A.)",
+       "url": null
+      },
+      {
+       "name": "Art (B.F.A.), Digital Arts concentration",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gsw.edu",
+     "nearestCampus": "Americus",
+     "miles": 150,
+     "short": "GSW",
+     "logo": "img/logos/georgia-southwestern-state-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:GASouthwesternU_seal.png"
+    },
+    {
+     "name": "Georgia Southern University",
+     "programs": [
+      {
+       "name": "Computer Science",
+       "url": null
+      },
+      {
+       "name": "Computer Engineering",
+       "url": null
+      },
+      {
+       "name": "Information Technology",
+       "url": null
+      },
+      {
+       "name": "Information Systems",
+       "url": null
+      },
+      {
+       "name": "Applied Computing",
+       "url": null
+      },
+      {
+       "name": "Computer Programming",
+       "url": null
+      },
+      {
+       "name": "Cybercrime",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.georgiasouthern.edu",
+     "nearestCampus": "Swainsboro",
+     "miles": 152,
+     "short": "GS",
+     "logo": "img/logos/georgia-southern-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Georgia_Southern_University_logo.svg"
+    },
+    {
+     "name": "Albany State University",
+     "programs": [
+      {
+       "name": "Computer Science (Bachelors)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.asurams.edu",
+     "nearestCampus": "Albany",
+     "miles": 184,
+     "logo": "img/logos/albany-state.png"
+    },
+    {
+     "name": "Abraham Baldwin Agricultural College",
+     "programs": [
+      {
+       "name": "Fundamentals of Data Analytics (Certificate)",
+       "url": null
+      },
+      {
+       "name": "Digital Media & Professional Communication (Certificate)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.abac.edu",
+     "nearestCampus": "Tifton",
+     "miles": 193,
+     "logo": "img/logos/abac.png"
+    },
+    {
+     "name": "South Georgia State College",
+     "programs": [
+      {
+       "name": "Computer Science (A.S.)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (A.S.)",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.sgsc.edu",
+     "nearestCampus": "Douglas",
+     "miles": 202,
+     "logo": "img/logos/south-georgia-state-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:SouthGeorgiaStateCollegeLogo.png"
+    },
+    {
+     "name": "Savannah State University",
+     "programs": [
+      {
+       "name": "Computer Science Technology",
+       "url": null
+      },
+      {
+       "name": "Cyber Security",
+       "url": null
+      },
+      {
+       "name": "Data Analytics",
+       "url": null
+      },
+      {
+       "name": "Computer Information Systems, Logistics and Supply Chain",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.savannahstate.edu",
+     "nearestCampus": "Savannah",
+     "miles": 234,
+     "logo": "img/logos/savannah-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Savannah_state_univ_logo.png"
+    },
+    {
+     "name": "Valdosta State University",
+     "programs": [
+      {
+       "name": "Computer Science, B.S.",
+       "url": null
+      },
+      {
+       "name": "Computer Information Systems, B.S.",
+       "url": null
+      },
+      {
+       "name": "Data Science, B.S.",
+       "url": null
+      },
+      {
+       "name": "Engineering Technology, B.S.",
+       "url": null
+      },
+      {
+       "name": "Engineering Studies, A.S.",
+       "url": null
+      },
+      {
+       "name": "Office Administration and Technology, B.S.",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.valdosta.edu",
+     "nearestCampus": "Valdosta",
+     "miles": 238,
+     "logo": "img/logos/valdosta-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Valdosta_university_logo.png"
+    },
+    {
+     "name": "College of Coastal Georgia",
+     "programs": [
+      {
+       "name": "Data Science (BS), Computational Data Analytics, Cyber Defense, Earth Analytics, Entrepreneurship, Financial Analytics, Healthcare Analytics, and Marketing Analytics concentrations",
+       "url": null
+      },
+      {
+       "name": "Mathematics (BS), Environmental Modelling and General Mathematics concentrations",
+       "url": null
+      },
+      {
+       "name": "Cyber Defense (Certificate)",
+       "url": null
+      },
+      {
+       "name": "Criminal Justice (BS), Cyber Defense concentration",
+       "url": null
+      },
+      {
+       "name": "General Business (BBA), Cyber Defense and Financial Technologies concentrations",
+       "url": null
+      },
+      {
+       "name": "Public Administration (BS), Cyber Defense concentration",
+       "url": null
+      },
+      {
+       "name": "Environmental Science (BS), Spatial Analytics concentration",
+       "url": null
+      },
+      {
+       "name": "Interdisciplinary Studies (BS), Technology concentration",
+       "url": null
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.ccga.edu",
+     "nearestCampus": "Brunswick",
+     "miles": 260,
+     "short": "CCGA",
+     "logo": "img/logos/college-of-coastal-georgia.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:College_of_Coastal_Georgia_(seal).png"
+    },
+    {
+     "name": "Brenau University",
+     "programs": [
+      {
+       "name": "Graduate Business Analytics Certificate",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.brenau.edu/",
+     "nearestCampus": "Gainesville",
+     "miles": 18,
+     "logo": "img/logos/brenau-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Brenau_University_logo.png"
+    },
+    {
+     "name": "Reinhardt University",
+     "programs": [
+      {
+       "name": "Computer Science",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity",
+       "url": null
+      },
+      {
+       "name": "Data Science",
+       "url": null
+      },
+      {
+       "name": "Information Technology Management",
+       "url": null
+      },
+      {
+       "name": "Artificial Intelligence (AI)",
+       "url": null
+      },
+      {
+       "name": "Business Administration – Artificial Intelligence",
+       "url": null
+      },
+      {
+       "name": "Business Administration – Business Analytics",
+       "url": null
+      },
+      {
+       "name": "MBA – Artificial Intelligence",
+       "url": null
+      },
+      {
+       "name": "MBA – Business Analytics",
+       "url": null
+      },
+      {
+       "name": "MBA – Cybersecurity",
+       "url": null
+      },
+      {
+       "name": "MPA – Artificial Intelligence",
+       "url": null
+      },
+      {
+       "name": "MPA – Business Analytics",
+       "url": null
+      },
+      {
+       "name": "MPA – Cyber Security",
+       "url": null
+      },
+      {
+       "name": "Mathematics",
+       "url": null
+      },
+      {
+       "name": "Quantitative Sciences",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.reinhardt.edu/",
+     "nearestCampus": "Waleska",
+     "miles": 25
+    },
+    {
+     "name": "Oglethorpe University",
+     "programs": [
+      {
+       "name": "Computer Science",
+       "url": null
+      },
+      {
+       "name": "Mathematics",
+       "url": null
+      },
+      {
+       "name": "Actuarial Science",
+       "url": null
+      },
+      {
+       "name": "Certificate in Business Analytics",
+       "url": null
+      },
+      {
+       "name": "Certificate in Digital Media",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://oglethorpe.edu/",
+     "nearestCampus": "Brookhaven",
+     "miles": 27,
+     "logo": "img/logos/oglethorpe-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Oglethorpe_University_logo.png"
+    },
+    {
+     "name": "Life University",
+     "programs": [
+      {
+       "name": "Computer Information Systems and Technology (Undergraduate, Online)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.life.edu/",
+     "nearestCampus": "Marietta",
+     "miles": 31
+    },
+    {
+     "name": "Emory University",
+     "programs": [
+      {
+       "name": "Computer Science (Major)",
+       "url": null
+      },
+      {
+       "name": "Computer Science (Minor)",
+       "url": null
+      },
+      {
+       "name": "Computer Informatics (Minor)",
+       "url": null
+      },
+      {
+       "name": "Mathematics and Computer Science (Major)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (Major; Minor)",
+       "url": null
+      },
+      {
+       "name": "Applied Mathematics (Major; Minor)",
+       "url": null
+      },
+      {
+       "name": "Applied Mathematics and Statistics (Major)",
+       "url": null
+      },
+      {
+       "name": "Quantitative Science (Major)",
+       "url": null
+      },
+      {
+       "name": "Mathematics and Political Science (Major)",
+       "url": null
+      },
+      {
+       "name": "Information Systems and Operations Management",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.emory.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 32,
+     "logo": "img/logos/emory-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Emory_U_Logo.svg"
+    },
+    {
+     "name": "Agnes Scott College",
+     "programs": [
+      {
+       "name": "Computer Science (Dual Degree, Major)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (Major; Minor)",
+       "url": null
+      },
+      {
+       "name": "Data Analytics (Minor)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.agnesscott.edu/",
+     "nearestCampus": "Decatur",
+     "miles": 33,
+     "logo": "img/logos/agnes-scott-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Agnes_Scott_College_wordmark.svg"
+    },
+    {
+     "name": "Truett McConnell University",
+     "programs": [
+      {
+       "name": "Communication",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://truett.edu/",
+     "nearestCampus": "Cleveland",
+     "miles": 33,
+     "logo": "img/logos/truett-mcconnell-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Truett_McConnell_University_logo.svg"
+    },
+    {
+     "name": "Savannah College of Art and Design",
+     "programs": [
+      {
+       "name": "Applied AI (B.Des.)",
+       "url": null
+      },
+      {
+       "name": "Extended Reality (B.F.A.)",
+       "url": null
+      },
+      {
+       "name": "Interactive Design and Game Development (B.A.; B.F.A.; M.A.; M.F.A.)",
+       "url": null
+      },
+      {
+       "name": "User Experience Design (B.F.A.; M.F.A.)",
+       "url": null
+      },
+      {
+       "name": "User Experience Research (B.F.A.)",
+       "url": null
+      },
+      {
+       "name": "Animation (B.F.A.; M.A.; M.F.A.)",
+       "url": null
+      },
+      {
+       "name": "Visual Effects (B.F.A.; M.A.; M.F.A.)",
+       "url": null
+      },
+      {
+       "name": "Motion Media Design (B.F.A.; M.A.; M.F.A.)",
+       "url": null
+      },
+      {
+       "name": "Graphic Design (B.A.; B.F.A.; M.A.; M.F.A.)",
+       "url": null
+      },
+      {
+       "name": "Sound Design (B.F.A.; M.A.; M.F.A.)",
+       "url": null
+      },
+      {
+       "name": "Music Production (B.F.A.)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.scad.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 34,
+     "logo": "img/logos/savannah-college-of-art-and-design.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Scad_college_art_design_logo.png"
+    },
+    {
+     "name": "Morehouse College",
+     "programs": [
+      {
+       "name": "BS Computer Science",
+       "url": null
+      },
+      {
+       "name": "BS Software Engineering",
+       "url": null
+      },
+      {
+       "name": "Data Science Analytics Minor",
+       "url": null
+      },
+      {
+       "name": "BA Mathematics, BS Mathematics",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://morehouse.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 37,
+     "logo": "img/logos/morehouse-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Morehouse_college_textlogo.png"
+    },
+    {
+     "name": "Spelman College",
+     "programs": [
+      {
+       "name": "Computer and Information Sciences Major",
+       "url": null
+      },
+      {
+       "name": "Computer and Information Sciences Minor",
+       "url": null
+      },
+      {
+       "name": "Mathematics Major",
+       "url": null
+      },
+      {
+       "name": "Mathematics Minor",
+       "url": null
+      },
+      {
+       "name": "Game Design and Development Minor",
+       "url": null
+      },
+      {
+       "name": "Interactive Media Minor",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.spelman.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 37
+    },
+    {
+     "name": "Piedmont University",
+     "programs": [
+      {
+       "name": "Computer Science",
+       "url": null
+      },
+      {
+       "name": "Mathematics",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.piedmont.edu/",
+     "nearestCampus": "Demorest",
+     "miles": 40,
+     "logo": "img/logos/piedmont-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Piedmont_University_2021_Logo.png"
+    },
+    {
+     "name": "Young Harris College",
+     "programs": [
+      {
+       "name": "Business Analytics (BS)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (BS), Environmental Modelling and General Mathematics concentrations",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.yhc.edu/",
+     "nearestCampus": "Young Harris",
+     "miles": 51,
+     "logo": "img/logos/young-harris-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Young_harris_college_logo.png"
+    },
+    {
+     "name": "Emmanuel University",
+     "programs": [
+      {
+       "name": "Mathematics, BS",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://eu.edu/",
+     "nearestCampus": "Franklin Springs",
+     "miles": 56
+    },
+    {
+     "name": "Berry College",
+     "programs": [
+      {
+       "name": "Computer Science",
+       "url": null
+      },
+      {
+       "name": "Data Science",
+       "url": null
+      },
+      {
+       "name": "Data Analytics",
+       "url": null
+      },
+      {
+       "name": "Web Development",
+       "url": null
+      },
+      {
+       "name": "Creative Technologies",
+       "url": null
+      },
+      {
+       "name": "Mathematics",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.berry.edu/",
+     "nearestCampus": "Mount Berry",
+     "miles": 61,
+     "logo": "img/logos/berry-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:BerryCollegeLogo.svg"
+    },
+    {
+     "name": "Shorter University",
+     "programs": [
+      {
+       "name": "Computer Information Systems (BBA, Minor)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (BS, Minor)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.shorter.edu/",
+     "nearestCampus": "Rome",
+     "miles": 61,
+     "logo": "img/logos/shorter-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Shorter_univ_simplelogo.png"
+    },
+    {
+     "name": "Covenant College",
+     "programs": [
+      {
+       "name": "Computer Science (Major, Minor)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (Major, Minor)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.covenant.edu/",
+     "nearestCampus": "Lookout Mountain",
+     "miles": 87
+    },
+    {
+     "name": "Wesleyan College",
+     "programs": [
+      {
+       "name": "Applied Mathematical Science (BA)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (Minor)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.wesleyancollege.edu/",
+     "nearestCampus": "Macon",
+     "miles": 95
+    },
+    {
+     "name": "LaGrange College",
+     "programs": [
+      {
+       "name": "Computer Science (Major)",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (Major, New)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (Major)",
+       "url": null
+      },
+      {
+       "name": "Data Science (Minor)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.lagrange.edu/",
+     "nearestCampus": "LaGrange",
+     "miles": 97,
+     "logo": "img/logos/lagrange-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:LaGrange_College_Wordmark.png"
+    },
+    {
+     "name": "Mercer University",
+     "programs": [
+      {
+       "name": "Bachelor of Science in Engineering — Computer Engineering Specialization",
+       "url": null
+      },
+      {
+       "name": "Computer Engineering, M.S.E.",
+       "url": null
+      },
+      {
+       "name": "Software Engineering, M.S.E.",
+       "url": null
+      },
+      {
+       "name": "Software Systems, M.S.",
+       "url": null
+      },
+      {
+       "name": "Technical Management, M.S.",
+       "url": null
+      },
+      {
+       "name": "Human-Centered Information Design and Technology, B.S.",
+       "url": null
+      },
+      {
+       "name": "Computer Science, B.A. or B.S.",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity, B.A. or B.S.",
+       "url": null
+      },
+      {
+       "name": "Computational Science, B.S.",
+       "url": null
+      },
+      {
+       "name": "Information Science and Technology, B.A. or B.S.",
+       "url": null
+      },
+      {
+       "name": "Statistics",
+       "url": null
+      },
+      {
+       "name": "Data Science, M.S.",
+       "url": null
+      },
+      {
+       "name": "Database Design and Analytics Certificate",
+       "url": null
+      },
+      {
+       "name": "Information Technology and Informatics, B.S.",
+       "url": null
+      },
+      {
+       "name": "Software Application Development and Human-Computer Interaction, B.S.",
+       "url": null
+      },
+      {
+       "name": "Technology – Organizational Leadership, M.S.",
+       "url": null
+      },
+      {
+       "name": "Computer Science Education, B.S.Ed.",
+       "url": null
+      },
+      {
+       "name": "Computer Science Endorsement",
+       "url": null
+      },
+      {
+       "name": "Instructional Design and Technology, M.S.",
+       "url": null
+      },
+      {
+       "name": "Business Analytics, M.S.",
+       "url": null
+      },
+      {
+       "name": "Business and Data Analytics Graduate Certificate",
+       "url": null
+      },
+      {
+       "name": "Compliance, Regulation, and Analytics in Fintech Graduate Certificate",
+       "url": null
+      },
+      {
+       "name": "Sports Marketing and Analytics, B.B.A.",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.mercer.edu/",
+     "nearestCampus": "Macon",
+     "miles": 100,
+     "logo": "img/logos/mercer-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Mercer_University_logo.png"
+    },
+    {
+     "name": "Point University",
+     "programs": [
+      {
+       "name": "Cybersecurity (B.S. / A.S.)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (B.S. / A.S.)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://point.edu/",
+     "nearestCampus": "West Point",
+     "miles": 111
+    },
+    {
+     "name": "Paine College",
+     "programs": [
+      {
+       "name": "Mathematics (B.S.)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.paine.edu/",
+     "nearestCampus": "Augusta",
+     "miles": 133
+    },
+    {
+     "name": "Brewton-Parker College",
+     "programs": [
+      {
+       "name": "Computer Information Systems (B.B.A., Minor)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.bpc.edu/",
+     "nearestCampus": "Mount Vernon",
+     "miles": 167
+    },
+    {
+     "name": "Thomas University",
+     "programs": [
+      {
+       "name": "Computer Systems Management (Bachelor, Thomasville / Online)",
+       "url": null
+      },
+      {
+       "name": "Creative Technologies (Bachelor, Thomasville / Online)",
+       "url": null
+      }
+     ],
+     "group": "private",
+     "site": "https://www.thomasu.edu/",
+     "nearestCampus": "Thomasville",
+     "miles": 233
+    },
+    {
+     "name": "Georgia Military College",
+     "programs": [
+      {
+       "name": "Computer Science (Associate)",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity (Associate)",
+       "url": null
+      },
+      {
+       "name": "Information Technology (Associate)",
+       "url": null
+      },
+      {
+       "name": "Management Information Systems (Associate)",
+       "url": null
+      },
+      {
+       "name": "Mathematics (Associate)",
+       "url": null
+      }
+     ],
+     "group": "other",
+     "site": "https://www.gmc.edu/",
+     "nearestCampus": "Milledgeville",
+     "miles": 94,
+     "logo": "img/logos/georgia-military-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Military_College_logo.png"
+    }
+   ]
   }
  }
 };
