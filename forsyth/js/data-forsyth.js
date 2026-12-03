@@ -11877,6 +11877,1135 @@ window.FOCO = {
      ]
     }
    ]
+  },
+  "tech": {
+   "source": "TCSG technology & IT programs list",
+   "note": "Program names link to each college's page; where a program had no working college link, it goes to the college's website. Distances are straight-line miles from the center of Forsyth County to each college's closest campus.",
+   "colleges": [
+    {
+     "name": "Lanier Technical College",
+     "city": "Gainesville",
+     "site": "https://www.laniertech.edu/",
+     "nearestCampus": "Cumming",
+     "miles": 2,
+     "logo": "img/logos/lanier.png",
+     "programs": [
+      {
+       "name": "Computer Programming Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Computer Support Specialist Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Cybersecurity Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Web Site Design/Development Degree Program",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Networking Specialist Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Design and Media Production Technology Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Advertising Layout Specialist Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Design and Media Production Specialist Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Digital Illustration Specialist Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Graphic Design & Prepress Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Photographer Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Gwinnett Technical College",
+     "city": "Lawrenceville",
+     "site": "https://www.gwinnetttech.edu/",
+     "nearestCampus": "Alpharetta",
+     "miles": 14,
+     "logo": "img/logos/gwinnett.png",
+     "logoBg": "#0a2c74",
+     "programs": [
+      {
+       "name": "Cybersecurity AAS and diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Cyber Crime Specialist certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Networking Specialist AAS and diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Data Center Specialist",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Computer Programming AAS and diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Java Programmer certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "iOS App Development in Swift certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Game Development AAS and diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Game Developer certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Website Design/Development AAS and diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Chattahoochee Technical College",
+     "city": "Marietta",
+     "site": "https://www.chattahoocheetech.edu/",
+     "nearestCampus": "Canton",
+     "miles": 21,
+     "logo": "img/logos/chattahoochee.png",
+     "programs": [
+      {
+       "name": "CIS: Computer Programming",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "CIS: Networking",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "CIST: Cybersecurity",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "CIST: UX Design",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Electrical/Computer Engineering Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Design and Media Production Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Film and Video Production Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Georgia Piedmont Technical College",
+     "city": "Clarkston",
+     "site": "https://www.gptc.edu/",
+     "nearestCampus": "Clarkston",
+     "miles": 30,
+     "logo": "img/logos/georgia-piedmont.png",
+     "programs": [
+      {
+       "name": "Cybersecurity AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Cyber Forensics Technology AAS degree",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Cybersecurity Fundamentals technical certificate",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all%5C"
+      },
+      {
+       "name": "Networking Specialist AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Computer Programming AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Game Development AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Web Site Design-Development AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Web Site Designer technical certificate",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Database Specialist AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Oracle Database Administrator technical certificate",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "AWS Cloud Solutions Specialist technical certificate",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Computer Support Specialist AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Business Technology AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      }
+     ]
+    },
+    {
+     "name": "Athens Technical College",
+     "city": "Athens",
+     "site": "https://www.athenstech.edu/",
+     "nearestCampus": "Monroe",
+     "miles": 38,
+     "logo": "img/logos/athens.png",
+     "programs": [
+      {
+       "name": "CompTIA A+ Certification Preparation TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "CompTIA A+ Certified Technician Preparation TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Computer Support Specialist Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Computer Support Specialist Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Cybersecurity Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Emerging Technologies Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Help Desk Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Microsoft Excel Application Professional TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Microsoft Excel Application Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Microsoft Network Administrator TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Microsoft Office Application Professional TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Microsoft Word Application Professional TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Mobile Programming Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Mobile Security Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Networking Specialist Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Networking Specialist Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "PC Repair and Network Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Video Game Design Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      }
+     ]
+    },
+    {
+     "name": "Atlanta Technical College",
+     "city": "Atlanta",
+     "site": "https://atlantatech.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 39,
+     "logo": "img/logos/atlanta.png",
+     "programs": [
+      {
+       "name": "Microsoft Application Professional Excel TCC",
+       "url": null
+      },
+      {
+       "name": "Microsoft Office Application Professional TCC",
+       "url": null
+      },
+      {
+       "name": "Microsoft Word Application Professional TCC",
+       "url": null
+      },
+      {
+       "name": "AWS Cloud Solutions Specialist",
+       "url": null
+      },
+      {
+       "name": "Advanced CompTIA A+ Certified Technician Preparation TCC",
+       "url": null
+      },
+      {
+       "name": "C# Programmer TCC",
+       "url": null
+      },
+      {
+       "name": "C++ Programmer TCC",
+       "url": null
+      },
+      {
+       "name": "Cisco Network Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "CompTIA A+ Certified Preparation TCC",
+       "url": null
+      },
+      {
+       "name": "Computer Hardware Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Computer Hardware and Network Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Computer Programming AAS",
+       "url": null
+      },
+      {
+       "name": "Computer Programming Diploma",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity AAS",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity Diploma",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity Fundamentals TCC",
+       "url": null
+      },
+      {
+       "name": "Cybersecurity TCC",
+       "url": null
+      },
+      {
+       "name": "Database Administrator TCC",
+       "url": null
+      },
+      {
+       "name": "Database Specialist AAS",
+       "url": null
+      },
+      {
+       "name": "Database Specialist Diploma",
+       "url": null
+      },
+      {
+       "name": "Foundations of Computer Programming TCC",
+       "url": null
+      },
+      {
+       "name": "Help Desk Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Home and Small Business Networking TCC",
+       "url": null
+      },
+      {
+       "name": "Information Technology Fundamentals TCC",
+       "url": null
+      },
+      {
+       "name": "Java Programmer TCC",
+       "url": null
+      },
+      {
+       "name": "Linux/Unix System Administrator TCC",
+       "url": null
+      },
+      {
+       "name": "Microsoft Network Administrator TCC",
+       "url": null
+      },
+      {
+       "name": "Network Support Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Network Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Networking Specialist AAS",
+       "url": null
+      },
+      {
+       "name": "Networking Specialist Diploma",
+       "url": null
+      },
+      {
+       "name": "PC Repair and Network Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Advertising Layout Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Animation Technology TCC",
+       "url": null
+      },
+      {
+       "name": "Camera Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Design and Media Production Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Design and Media Production Technology AAS",
+       "url": null
+      },
+      {
+       "name": "Design and Media Production Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Digital Illustration Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Graphic Design and Prepress Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Motion Graphics Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Video and Film Editor TCC",
+       "url": null
+      },
+      {
+       "name": "Photography",
+       "url": null
+      }
+     ]
+    },
+    {
+     "name": "North Georgia Technical College",
+     "city": "Clarkesville",
+     "site": "https://www.northgatech.edu/",
+     "nearestCampus": "Clarkesville",
+     "miles": 43,
+     "logo": "img/logos/north-georgia.png",
+     "programs": [
+      {
+       "name": "Cybersecurity Certificate",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Networking Specialist",
+       "url": "https://northgatech.edu/academic-programs/"
+      }
+     ]
+    },
+    {
+     "name": "West Georgia Technical College",
+     "city": "Waco",
+     "site": "https://www.westgatech.edu/",
+     "nearestCampus": "Douglasville",
+     "miles": 49,
+     "logo": "img/logos/west-georgia.png",
+     "programs": [
+      {
+       "name": "Computer Programming AAS Degree and Diploma",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Computer Support Specialist Diploma CS14",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Cybersecurity AAS Degree and Diploma",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Cyber Crime Specialist",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Cybersecurity Certificate",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Networking Specialist AAS Degree and Diploma",
+       "url": "https://www.westgatech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Georgia Northwestern Technical College",
+     "city": "Rome",
+     "site": "https://www.gntc.edu/",
+     "nearestCampus": "Calhoun",
+     "miles": 51,
+     "logo": "img/logos/georgia-northwestern.png",
+     "programs": [
+      {
+       "name": "Technical Studies (TS23) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Architectural and Engineering Drawing Technology (DT13) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automation Engineering Technology (AET3) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automation Technology (IS13) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Electrical Maintenance Technician (EM81) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automotive Technology (AT23) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Aviation Maintenance Technology (AM43) Associate of Applied Science Degree",
+       "url": "https://www.gntc.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Southern Crescent Technical College",
+     "city": "Griffin",
+     "site": "https://www.sctech.edu/",
+     "nearestCampus": "McDonough",
+     "miles": 54,
+     "logo": "img/logos/southern-crescent.png",
+     "programs": [
+      {
+       "name": "Cybersecurity (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Networking Specialist (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Computer Hardware and Network Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Computer Programming (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Mobile App Developer (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Web Application Development (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Web Site Design/Development (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "https://www.sctech.edu/",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Social Media Developer (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Database Specialist (Diploma)",
+       "url": "https://www.sctech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Central Georgia Technical College",
+     "city": "Warner Robins / Macon",
+     "site": "https://www.centralgatech.edu/",
+     "nearestCampus": "Milledgeville",
+     "miles": 94,
+     "logo": "img/logos/central-georgia.jpg",
+     "programs": [
+      {
+       "name": "Computer Programming",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Computer Support Specialist",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Cybersecurity",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Information Technology Professional",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Networking Specialist",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Website Design/Development",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Information Technology Technical Certificates of Credit",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Design and Media Production (tech-adjacent, digital media/production tools)",
+       "url": "https://www.centralgatech.edu/academics"
+      }
+     ]
+    },
+    {
+     "name": "Augusta Technical College",
+     "city": "Augusta",
+     "site": "https://www.augustatech.edu/",
+     "nearestCampus": "Thomson",
+     "miles": 107,
+     "logo": "img/logos/augusta.jpg",
+     "logoFill": true,
+     "programs": [
+      {
+       "name": "Accounting Cybersecurity, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/accounting-cybersecurity-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Cloud Computing and Solutions, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/cloud-computing-and-solutions-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Computer Programming, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/computer-programming-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Computer Programming, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/computer-programming-diploma"
+      },
+      {
+       "name": "C++ Programmer, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/cprogrammer-technical-certificate-of-credit"
+      },
+      {
+       "name": "C# Programmer, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/c-programmer-technical-certificate-of-credit"
+      },
+      {
+       "name": "Data Analytics with AI Integration, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/data-analytics-with-al-integration-technical-certificate-of-credit"
+      },
+      {
+       "name": "iOS App Development in Swift, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/ios-app-development-in-swift-technical-certificate-of-credit"
+      },
+      {
+       "name": "Java Programmer, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/java-programmer-technical-certificate-of-credit"
+      },
+      {
+       "name": "Junior Web Developer, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/junior-web-developer-technical-certificate-of-credit"
+      },
+      {
+       "name": "PHP Programmer, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/php-programmer-technical-certificate-of-credit"
+      },
+      {
+       "name": "Computer Support Specialist, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/computer-support-specialist-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Computer Support Specialist, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/computer-support-specialist-diploma"
+      },
+      {
+       "name": "Help Desk Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/help-desk-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "PC Repair and Network Technician, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/pc-repair-and-network-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Cybersecurity, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/cybersecurity-associate-of-applied-science-degree"
+      },
+      {
+       "name": "A+ Certification and Microsoft Client, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/a-certification-and-microsoft-client-technical-certificate-of-credit"
+      },
+      {
+       "name": "Cisco Certified Cyber Ops Associate, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/cisco-certified-cyber-ops-associate"
+      },
+      {
+       "name": "Cyber Crime Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/cyber-crime-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Design and Media Production Technology, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/design-and-media-production-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Design and Media Production Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/design-and-media-production-technology-diploma"
+      },
+      {
+       "name": "Advertising Layout Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/advertising-layout-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Animated Short Film Production, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/animated-short-film-production"
+      },
+      {
+       "name": "Design and Media Production Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/design-and-media-production-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Digital Illustration Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/digital-illustration-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Graphic Design and Prepress Technician, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/graphic-design-and-prepress-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Motion Graphics Assistant, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/motion-graphics-assistant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Photographer, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/photographer-technical-certificate-of-credit"
+      },
+      {
+       "name": "Specialty Printing, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/specialty-printing-technical-certificate-of-credit"
+      },
+      {
+       "name": "Networking Specialist, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/networking-specialist-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Networking Specialist, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/networking-specialist-diploma"
+      },
+      {
+       "name": "Cisco Network Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/cisco-network-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Microsoft Office Applications Professional, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/microsoft-office-applications-professional-technical-certificate-of-credit"
+      }
+     ]
+    },
+    {
+     "name": "Oconee Fall Line Technical College",
+     "city": "Sandersville / Dublin",
+     "site": "https://www.oftc.edu/",
+     "nearestCampus": "Sandersville",
+     "miles": 114,
+     "logo": "img/logos/oconee-fall-line.png",
+     "programs": [
+      {
+       "name": "Advanced Cybersecurity Fundamentals certificate",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Networking Specialist",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Computer Support Specialist",
+       "url": "https://oftc.edu/departments/"
+      }
+     ]
+    },
+    {
+     "name": "Columbus Technical College",
+     "city": "Columbus",
+     "site": "https://www.columbustech.edu/",
+     "nearestCampus": "Columbus",
+     "miles": 129,
+     "logo": "img/logos/columbus.png",
+     "programs": [
+      {
+       "name": "Manufacturing Maintenance Technician TCC",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Auto Basic Maintenance and Detailing Technician TCC (ABM1)",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Electrical/Electronic Systems Technician TCC",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Engine Performance Technician TCC",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Business and Customer Service Technology TCC",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Business Technology Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Information Technology Professional Degree",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      }
+     ]
+    },
+    {
+     "name": "South Georgia Technical College",
+     "city": "Americus",
+     "site": "https://www.southgatech.edu/",
+     "nearestCampus": "Americus",
+     "miles": 149,
+     "logo": "img/logos/south-georgia.png",
+     "programs": [
+      {
+       "name": "Networking Specialist Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Computer Support Specialist Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Microsoft Network Administrator TCC",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Network Support Specialist TCC",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      }
+     ]
+    },
+    {
+     "name": "Southeastern Technical College",
+     "city": "Vidalia",
+     "site": "https://www.southeasterntech.edu/",
+     "nearestCampus": "Swainsboro",
+     "miles": 153,
+     "logo": "img/logos/southeastern.png",
+     "programs": [
+      {
+       "name": "Cybersecurity Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Cyber Crime Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Information Technology Professional Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Cisco Network Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Microsoft Network Administrator TCC",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "CompTIA A+ Certified Preparation",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Wiregrass Georgia Technical College",
+     "city": "Valdosta",
+     "site": "https://www.wiregrass.edu/",
+     "nearestCampus": "Fitzgerald",
+     "miles": 181,
+     "logo": "img/logos/wiregrass.png",
+     "programs": [
+      {
+       "name": "Computer Programming, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Computer Support Specialist, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Cybersecurity, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Design and Media Production Technology, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Design and Media Production Specialist, TCC",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Game Development, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Networking Specialist, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Albany Technical College",
+     "city": "Albany",
+     "site": "https://www.albanytech.edu/",
+     "nearestCampus": "Albany",
+     "miles": 183,
+     "logo": "img/logos/albany.png",
+     "programs": [
+      {
+       "name": "Computer Programming",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/information-technology/computer-programing"
+      },
+      {
+       "name": "Computer Support Specialist",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/information-technology/support-services-cis"
+      },
+      {
+       "name": "Cybersecurity",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/information-technology/cybersecurity"
+      },
+      {
+       "name": "Design & Media Production Technology",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/public-services/design-and-media-producti"
+      },
+      {
+       "name": "Networking Specialist",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/information-technology/networking"
+      },
+      {
+       "name": "Information Technology Professional",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/information-technology/computer-information-syst"
+      },
+      {
+       "name": "Video Game Design",
+       "url": "https://www.albanytech.edu/college-catalog/current/programs/video-game-design-special"
+      }
+     ]
+    },
+    {
+     "name": "Ogeechee Technical College",
+     "city": "Statesboro",
+     "site": "https://www.ogeecheetech.edu/",
+     "nearestCampus": "Statesboro",
+     "miles": 183,
+     "logo": "img/logos/ogeechee.png",
+     "programs": [
+      {
+       "name": "Information Technology Professional AAS Degree (ITP3)*",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "CompTIA A+ Certified Preparation Certificate (CA61)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Computer Security Specialist Technical Certificate (CS11)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Cyber Crime Specialist Certificate (CCR1)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Network Technician Certificate (NT41)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "iOS App Development in Swift Certificate (IAD1)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Cybersecurity Associate of Applied Science (AAS) Degree (CY13)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      }
+     ]
+    },
+    {
+     "name": "Coastal Pines Technical College",
+     "city": "Waycross",
+     "site": "https://www.coastalpines.edu/",
+     "nearestCampus": "Hazlehurst",
+     "miles": 185,
+     "logo": "img/logos/coastal-pines.png",
+     "logoBg": "#1f3e7c",
+     "programs": [
+      {
+       "name": "Business Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Cyber & Related",
+       "url": "https://catalog.coastalpines.edu/classes"
+      }
+     ]
+    },
+    {
+     "name": "Southern Regional Technical College",
+     "city": "Thomasville",
+     "site": "https://www.southernregional.edu/",
+     "nearestCampus": "Tifton",
+     "miles": 195,
+     "logo": "img/logos/southern-regional.png",
+     "programs": [
+      {
+       "name": "Cybersecurity, AAS",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Computer Support Specialist, AAS",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Networking Specialist, Diploma",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Cisco Network Specialist",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Microsoft Network Administrator TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Network Technician",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "PC Repair and Network Technician",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "iOS App Development in Swift",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Savannah Technical College",
+     "city": "Savannah",
+     "site": "https://www.savannahtech.edu/",
+     "nearestCampus": "Rincon",
+     "miles": 214,
+     "logo": "img/logos/savannah.png",
+     "programs": [
+      {
+       "name": "Computer Support Specialist Associate of Applied Science Degree CS23",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Cyber Forensics Technology Associate of Applied Science Degree CFT3",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Cybersecurity Associate of Applied Science Degree CY13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Information Technology Associate of Science Degree AF43",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Networking Specialist Associate of Applied Science Degree NS13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Computer Support Specialist Diploma CS14",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      }
+     ]
+    }
+   ]
   }
  },
  "usgPrograms": {

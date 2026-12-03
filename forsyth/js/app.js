@@ -431,6 +431,13 @@
         ["Veterinary", ["veterinar", "animal"]],
         ["Environmental", ["environment", "stormwater", "erosion", "water", "sustainab"]],
         ["Health technology", ["medical", "pharmacy", "cardio", "hemodialysis", "orthopedic", "polysomno", "radiolog", "dental", "nursing", "therap"]]
+      ], tech: [
+        ["Programming & software", ["program", "software", "developer", "development", "web", "app", "java", "python", "coding"]],
+        ["Networking & cloud", ["network", "cloud", "cisco", "server", "administrat", "linux", "microsoft"]],
+        ["Cybersecurity", ["cyber", "security", "forensic", "ethical hack"]],
+        ["IT support", ["support", "help desk", "a+", "technician", "repair", "computer information"]],
+        ["Data & AI", ["data", "database", "analytics", "artificial intelligence", "ai "]],
+        ["Digital media & design", ["media", "design", "graphic", "video", "audio", "animation", "game", "photograph", "film", "visual"]]
       ] }
     },
     usg: {
@@ -549,7 +556,7 @@
       <p class="dlg-sector">${esc(list.kicker)}</p>
       <h2 class="dlg-title" id="tcsgTitle">${esc(list.title(ind))}</h2>
       <p class="dlg-summary">${esc(list.summary(ind))}</p>
-      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : indId === "bio" ? (sys === "tcsg" ? "“bioscience” or “veterinary”" : "“biology” or “chemistry”") : indId === "tech" ? "“cybersecurity” or “data science”" : "“nursing” or “therapy”"}" autocomplete="off"></label>
+      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : indId === "bio" ? (sys === "tcsg" ? "“bioscience” or “veterinary”" : "“biology” or “chemistry”") : indId === "tech" ? (sys === "tcsg" ? "“networking” or “cybersecurity”" : "“cybersecurity” or “data science”") : "“nursing” or “therapy”"}" autocomplete="off"></label>
       <div class="filter-row tcsg-filters" role="group" aria-label="Program types">
         <button class="chip is-on" type="button" data-prog-filter="">All programs</button>
         ${(list.filters[indId] || []).map(([label]) => `<button class="chip" type="button" data-prog-filter="${esc(label)}">${esc(label)}</button>`).join("")}
