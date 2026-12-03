@@ -6620,7 +6620,8 @@ window.FOCO = {
    "pathwayPages": {
     "Clinical Lab": "https://alliance.forsyth.k12.ga.us/our-school/pathways/school-of-healthcare-and-public-safety",
     "Emergency Medical Technician": "https://alliance.forsyth.k12.ga.us/our-school/pathways/school-of-healthcare-and-public-safety",
-    "Emergency Medical Responder": "https://alliance.forsyth.k12.ga.us/our-school/pathways/school-of-healthcare-and-public-safety"
+    "Emergency Medical Responder": "https://alliance.forsyth.k12.ga.us/our-school/pathways/school-of-healthcare-and-public-safety",
+    "Mechatronics": "https://alliance.forsyth.k12.ga.us/academics/ctae"
    }
   },
   "denmark": {
@@ -6630,7 +6631,8 @@ window.FOCO = {
    "url": "https://dhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/DenmarkHSCTAEPathwayGuide",
    "pathwayPages": {
-    "Allied Health & Medicine": "https://dhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/denmark-pathway-options"
+    "Allied Health & Medicine": "https://dhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/denmark-pathway-options",
+    "Engineering & Technology": "https://dhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/denmark-pathway-options"
    }
   },
   "east": {
@@ -6640,7 +6642,10 @@ window.FOCO = {
    "url": "https://efhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/EFHSCTAEPathwayguidesheet",
    "pathwayPages": {
-    "Allied Health & Medicine": "https://efhs.forsyth.k12.ga.us/academics/career-tech-pathways"
+    "Allied Health & Medicine": "https://efhs.forsyth.k12.ga.us/academics/career-tech-pathways",
+    "Engineering & Technology": "https://efhs.forsyth.k12.ga.us/academics/career-tech-pathways",
+    "Construction & Carpentry": "https://efhs.forsyth.k12.ga.us/academics/career-tech-pathways",
+    "Heavy Equipment Operations": "https://efhs.forsyth.k12.ga.us/academics/career-tech-pathways"
    }
   },
   "central": {
@@ -6650,7 +6655,9 @@ window.FOCO = {
    "url": "https://fchs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/images/forsythk12gaus/FCHSCTAEPathwayGuide",
    "pathwayPages": {
-    "Biotechnology": "https://fchs.forsyth.k12.ga.us/academics/academies/stem-academy"
+    "Biotechnology": "https://fchs.forsyth.k12.ga.us/academics/academies/stem-academy",
+    "Engineering & Technology": "https://fchs.forsyth.k12.ga.us/academics/academic-departments/ctaecareer-pathways/engineering-technology",
+    "Automotive Technology": "https://fchs.forsyth.k12.ga.us/academics/academic-departments/ctaecareer-pathways/engineering-technology"
    }
   },
   "fva": {
@@ -6672,7 +6679,8 @@ window.FOCO = {
    "pathwayPages": {
     "Biotechnology": "https://lhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare",
     "Phlebotomy": "https://lhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare",
-    "Sports Medicine": "https://lhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare"
+    "Sports Medicine": "https://lhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare",
+    "Engineering & Technology": "https://lhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/engineering"
    }
   },
   "north": {
@@ -6683,7 +6691,8 @@ window.FOCO = {
    "guideUrl": "https://resources.finalsite.net/images/v1786123743/forsythk12gaus/NFHSCTAEPathway",
    "pathwayPages": {
     "Sports Medicine": "https://nfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/sports-medicinepublic-health",
-    "Public Health": "https://nfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/sports-medicinepublic-health"
+    "Public Health": "https://nfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/sports-medicinepublic-health",
+    "Engineering & Technology": "https://nfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/engineering-technology"
    }
   },
   "south": {
@@ -6694,7 +6703,8 @@ window.FOCO = {
    "guideUrl": "https://resources.finalsite.net/images/v1786123714/forsythk12gaus/SFHSCTAEPathwayGuideSheets",
    "pathwayPages": {
     "Biotechnology": "http://sfhs.forsyth.k12.ga.us/academics/career-tech/healthcarebiotechnology",
-    "Mental Health Professional": "http://sfhs.forsyth.k12.ga.us/academics/career-tech/essentials-of-healthcare"
+    "Mental Health Professional": "http://sfhs.forsyth.k12.ga.us/academics/career-tech/essentials-of-healthcare",
+    "Engineering & Technology": "https://sfhs.forsyth.k12.ga.us/academics/career-tech/engineering-technology"
    }
   },
   "west": {
@@ -6704,7 +6714,8 @@ window.FOCO = {
    "url": "https://wfhs.forsyth.k12.ga.us/",
    "guideUrl": "https://resources.finalsite.net/forsythk12gaus/WFHSCTAEPathwayGuideSheets",
    "pathwayPages": {
-    "Allied Health & Medicine": "https://wfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare"
+    "Allied Health & Medicine": "https://wfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/healthcare",
+    "Engineering & Technology": "https://wfhs.forsyth.k12.ga.us/academics/ctaecareer-pathways/engineering"
    }
   }
  },
