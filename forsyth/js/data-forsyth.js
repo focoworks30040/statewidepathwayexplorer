@@ -9102,6 +9102,2447 @@ window.FOCO = {
      "logo": "img/logos/savannah.png"
     }
    ]
+  },
+  "mfg": {
+   "source": "TCSG advanced manufacturing programs list",
+   "note": "Program names link to each college's page; where a program had no working college link, it goes to the college's website. Distances are straight-line miles from the center of Forsyth County to each college's closest campus.",
+   "colleges": [
+    {
+     "name": "Lanier Technical College",
+     "city": "Gainesville",
+     "site": "https://www.laniertech.edu/",
+     "nearestCampus": "Cumming",
+     "miles": 2,
+     "logo": "img/logos/lanier.png",
+     "programs": [
+      {
+       "name": "Automotive Technology Diploma",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Mechatronics Technology Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "CNC Technology Diploma",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "CNC and Machine Tool Technology Diploma",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Precision Machining & Manufacturing Diploma",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Welding and Joining Technology Diploma",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Gas Metal Arc Welder Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Architectural and Engineering Drawing Technology Diploma",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Architectural Systems Drafter Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Electrical Systems Technology Diploma",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Commercial Wiring Technician Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Engineering Technology Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Gwinnett Technical College",
+     "city": "Lawrenceville",
+     "site": "https://www.gwinnetttech.edu/",
+     "nearestCampus": "Alpharetta",
+     "miles": 14,
+     "logo": "img/logos/gwinnett.png",
+     "logoBg": "#0a2c74",
+     "programs": [
+      {
+       "name": "Mechatronics Technology AAS degree, diploma, and certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Rapid Transit Technology diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Engineering Technology AAS degree",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Engineering Technology Basics certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Welding and Joining Technology diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Drafting Technology AAS degree and diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Advanced CAD Technician",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Electrical Systems Technology AAS degree",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Electric Vehicle Charging Station Technician certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Basic Electrician Assistant certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Driverless and Driver Assist Systems certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Hybrid/Electric Vehicle Service Technician certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Chattahoochee Technical College",
+     "city": "Marietta",
+     "site": "https://www.chattahoocheetech.edu/",
+     "nearestCampus": "Canton",
+     "miles": 21,
+     "logo": "img/logos/chattahoochee.png",
+     "programs": [
+      {
+       "name": "Air Conditioning Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Automotive Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Aviation Programs",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Carpentry Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Commercial Truck Driving",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Diesel Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Drafting Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Industrial Maintenance and Electrical Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Precision Machining and Manufacturing",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Welding and Joining Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Georgia Piedmont Technical College",
+     "city": "Clarkston",
+     "site": "https://www.gptc.edu/",
+     "nearestCampus": "Clarkston",
+     "miles": 30,
+     "logo": "img/logos/georgia-piedmont.png",
+     "programs": [
+      {
+       "name": "Mechatronics Technology AAS degree",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Mechatronics Technology diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Mechatronics Technician technical certificate",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Precision Machining and Manufacturing AAS degree",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Precision Machining and Manufacturing diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Precision Manufacturing and Maintenance AAS degree",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Precision Manufacturing and Maintenance for GACATT diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Industrial Systems Technology AAS degree",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Industrial Systems Technology diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Industrial Mechanical Systems diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Electrical Control Systems diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Electronics Technology AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Electronics Fundamentals diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Electrical and Computer Engineering Technology AAS degree",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Computer Engineering Technology technical certificate",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Basic Electronic Assembler technical certificate",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Welding and Joining Technology diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "3D Printing and Rapid Prototyping technical certificate",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "CAD Operator Mechanical technical certificate",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      },
+      {
+       "name": "Drafting Technology AAS degree and diploma",
+       "url": "https://www.gptc.edu/college-catalog/current/programs/type/all"
+      }
+     ]
+    },
+    {
+     "name": "Athens Technical College",
+     "city": "Athens",
+     "site": "https://www.athenstech.edu/",
+     "nearestCampus": "Monroe",
+     "miles": 38,
+     "logo": "img/logos/athens.png",
+     "programs": [
+      {
+       "name": "Advanced CAD Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Air Conditioning Electrical Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Air Conditioning System Maintenance Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Air Conditioning Technology Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Applied Technical Management Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "AutoCAD User TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Chassis Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Climate Control Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Collision Mechanical Electrical Helper TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Collision Repair Assistant I TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Collision Repair Assistant II TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Collision Repair Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Collision Repair Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Collision Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Electrical/Electronic Systems Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Engine Performance Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Engine Repair Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Fundamentals Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Refinishing Assistant I TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Refinishing Assistant II TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Refinishing Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Technology Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Technology Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Automotive Transmission/Transaxle Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Basic Electrician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Basic Grinding Operations TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Basic Machining Operator TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Basic Machinist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "CAD Operator Mechanical TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "CAD Operator TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "CNC Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Commercial Electrical Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Commercial Truck Driving TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Diesel Electrical/Electronic Systems Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Diesel Engine Service Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Diesel Equipment Technology Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Diesel Truck Maintenance Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Drafter's Assistant TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Drafting Aide TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Drafting Technology Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Drafting Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Electrical Construction Systems Technology Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Electrical Construction Systems Technology Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Engineering Technology Basics TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Engineering Technology and Applied Science",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Gas Metal Arc Welding TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Gas Tungsten Arc Welding TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Heavy Diesel Service Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Industrial Controls Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Industrial Electrician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Industrial Fluid Power Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Industrial Motor Control Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Industrial Systems Technology Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Industrial Systems Technology Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Lathe Operator TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Manufacturing Operations Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Mechatronics Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Mill Operator TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Personal Robotics TCC",
+       "url": null
+      },
+      {
+       "name": "Photovoltaic Systems Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Precision Machining and Manufacturing Technology Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Precision Machining and Manufacturing Technology Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Programmable Control Technician I TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Residential Electrical Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Shielded Metal Arc Welding TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Welding Technology Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      }
+     ]
+    },
+    {
+     "name": "Atlanta Technical College",
+     "city": "Atlanta",
+     "site": "https://atlantatech.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 39,
+     "logo": "img/logos/atlanta.png",
+     "programs": [
+      {
+       "name": "Air Conditioning Electrical Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Air Conditioning System Maintenance Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Air Conditioning Technician Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Air Conditioning Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Apartment Maintenance Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Heating and Air Conditioning Installation Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Natural Gas Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Auto Collision Repair Diploma",
+       "url": null
+      },
+      {
+       "name": "Automotive Collision Repair Assistant I TCC",
+       "url": null
+      },
+      {
+       "name": "Automotive Collision Repair Assistant II TCC",
+       "url": null
+      },
+      {
+       "name": "Automation Technology AAS",
+       "url": null
+      },
+      {
+       "name": "Automation Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Automation Technology Mechatronics TCC",
+       "url": null
+      },
+      {
+       "name": "Auto Electrical/Electronic System Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Automotive Chassis Technician Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Automotive Climate Control Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Automotive Engine Performance Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Automotive Engine Repair Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Automotive Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Automotive Transmission/Transaxle Tech Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Aviation Maintenance Technician-Airframe TCC",
+       "url": null
+      },
+      {
+       "name": "Aviation Maintenance Technician-Power Plant TCC",
+       "url": null
+      },
+      {
+       "name": "Avionics Bench Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Avionics Installer Certificate TCC",
+       "url": null
+      },
+      {
+       "name": "Avionics Technician Certificate TCC",
+       "url": null
+      },
+      {
+       "name": "Carpentry Diploma",
+       "url": null
+      },
+      {
+       "name": "Certified Construction Worker TCC",
+       "url": null
+      },
+      {
+       "name": "Commercial Carpenter TCC",
+       "url": null
+      },
+      {
+       "name": "Flooring Installation Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Framing Carpenter TCC",
+       "url": null
+      },
+      {
+       "name": "NCCER Advanced Carpentry TCC",
+       "url": null
+      },
+      {
+       "name": "NCCER Carpentry Fundamentals TCC",
+       "url": null
+      },
+      {
+       "name": "Civil Engineering Technology AAS",
+       "url": null
+      },
+      {
+       "name": "Engineering Technology Fundamentals TCC",
+       "url": null
+      },
+      {
+       "name": "Commercial Truck Driving TCC",
+       "url": null
+      },
+      {
+       "name": "Construction Management AAS",
+       "url": null
+      },
+      {
+       "name": "Construction Management Diploma",
+       "url": null
+      },
+      {
+       "name": "Construction Manager TCC",
+       "url": null
+      },
+      {
+       "name": "Diesel Electrical and Electronic Systems Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Diesel Engine Service Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Diesel Equipment Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Diesel Truck Maintenance Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Logistics Management Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Logistics Management Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Logistics and Supply Chain Management AAS",
+       "url": null
+      },
+      {
+       "name": "Logistics and Supply Chain Management Diploma",
+       "url": null
+      },
+      {
+       "name": "Logistics and Supply Chain Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Procurement AAS",
+       "url": null
+      },
+      {
+       "name": "Supply Chain Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Commercial Wiring TCC",
+       "url": null
+      },
+      {
+       "name": "Electrical Lineworker TCC",
+       "url": null
+      },
+      {
+       "name": "Electrical Systems Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Electrical Utility Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Industrial Electrical Controls TCC",
+       "url": null
+      },
+      {
+       "name": "Residential Wiring TCC",
+       "url": null
+      },
+      {
+       "name": "Basic Electricity Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Basic Electronic Assembler TCC",
+       "url": null
+      },
+      {
+       "name": "Basic Electronics Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Advanced CAD Technician TCC",
+       "url": null
+      },
+      {
+       "name": "CAD Operator TCC",
+       "url": null
+      },
+      {
+       "name": "Drafters Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Drafting Aide TCC",
+       "url": null
+      },
+      {
+       "name": "Drafting Technology AAS",
+       "url": null
+      },
+      {
+       "name": "Drafting Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Industrial Engineering Technology AAS",
+       "url": null
+      },
+      {
+       "name": "Plumbing",
+       "url": null
+      },
+      {
+       "name": "Advanced Shielded Metal Arc Welder TCC",
+       "url": null
+      },
+      {
+       "name": "Basic Shielded Metal Arc Welder TCC",
+       "url": null
+      },
+      {
+       "name": "Flux Cored Arc Welder TCC",
+       "url": null
+      },
+      {
+       "name": "Gas Metal Arc Welder TCC",
+       "url": null
+      },
+      {
+       "name": "Welding Blueprint Reading TCC",
+       "url": null
+      },
+      {
+       "name": "Welding and Joining Technology Diploma",
+       "url": null
+      }
+     ]
+    },
+    {
+     "name": "North Georgia Technical College",
+     "city": "Clarkesville",
+     "site": "https://www.northgatech.edu/",
+     "nearestCampus": "Clarkesville",
+     "miles": 43,
+     "logo": "img/logos/north-georgia.png",
+     "programs": [
+      {
+       "name": "Advanced Manufacturing Degree",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Precision Machining (CNC) Degree",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Welding Diploma",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Electrical Systems Diploma",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Air Conditioning Degree",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Applied Technical Managemen Diploma",
+       "url": "https://northgatech.edu/academic-programs/"
+      }
+     ]
+    },
+    {
+     "name": "West Georgia Technical College",
+     "city": "Waco",
+     "site": "https://www.westgatech.edu/",
+     "nearestCampus": "Douglasville",
+     "miles": 49,
+     "logo": "img/logos/west-georgia.png",
+     "programs": [
+      {
+       "name": "Precision Machining & Manufacturing Diploma",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "CNC Technology Diploma",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Basic Machine Operator",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Basic Materials Processing (TCC)",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Automation and Robotics Technology Degreeopens",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Precision Manufacturing & Maintenance Degree",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Precision Manufacturing and Maintenance Diploma",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Industrial Instrumentation Technician",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Industrial Electrician",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Programmable Control Technician",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Electrical Maintenance Technician (EM81) Certificate",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Welding & Joining Technology Diploma",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Gas Metal Arc Welder",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Electrical Systems Technology Diploma",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Commercial Wiring",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Residential Wiring Technician",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Plumbing/Pipefitting Technology Diploma",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Residential/Commercial Plumbing Technician",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Engineering Technology AAS Degree",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Engineering Technician",
+       "url": "https://www.westgatech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Georgia Northwestern Technical College",
+     "city": "Rome",
+     "site": "https://www.gntc.edu/",
+     "nearestCampus": "Calhoun",
+     "miles": 51,
+     "logo": "img/logos/georgia-northwestern.png",
+     "programs": [
+      {
+       "name": "Applied Technical Management (AS33)",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Architectural and Engineering Drawing Technology (DT13) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "CAD Operator Mechanical (CP61) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Design Tech Assistant (DA31) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Auto Collision Repair (ACR2) Diploma",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automotive Collision Repair Assistant I (AB51) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automation Engineering Technology (AET3) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Engineering Technology Basics (EBT1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automation Technology (IS13) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Electrical Control Systems (EC22) Diploma",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automation Technology (IST4) Diploma",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Electrical Maintenance Technician (EM81) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Industrial Electrician (IE41)",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Industrial Fluid Power Technician (IF11) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Industrial Motor Controls Technician (IM41) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Mechatronics Specialist (AM11) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Robotic Technician (RT41) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automotive Technology (AT23) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automotive Chassis Technician Specialist (ASG1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Automotive Engine Performance Technician (AE51) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Aviation Maintenance Technology (AM43) Associate of Applied Science Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Technical Studies (TS23) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Southern Crescent Technical College",
+     "city": "Griffin",
+     "site": "https://www.sctech.edu/",
+     "nearestCampus": "McDonough",
+     "miles": 54,
+     "logo": "img/logos/southern-crescent.png",
+     "programs": [
+      {
+       "name": "Precision Manufacturing and Maintenance (AAS)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Precision Manufacturing and Maintenance GACATT (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Manufacturing Maintenance Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Manufacturing Maintenance Fundamentals (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Manufacturing Production Assistant (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Industrial Maintenance Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Basic Materials Processing (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Automation Technology (AAS)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Automation Technology (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Mechatronics Technology (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Automation and Robotics Technology (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Robotic Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Programmable Control Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Plastics and Polymer Technology (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Industrial Mechanical Systems (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Industrial Electrician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Industrial Electrical Controls (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Industrial Fluid Power Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Industrial Maintenance Assistant (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "CNC Technology (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Precision Machining and Manufacturing (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "CNC Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "NCCER Welding and Joining Technician (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Electrical Systems Technology (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Civil Engineering Technology (AAS)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Applied Technical Management (AAS)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Technical Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Central Georgia Technical College",
+     "city": "Warner Robins / Macon",
+     "site": "https://www.centralgatech.edu/",
+     "nearestCampus": "Milledgeville",
+     "miles": 94,
+     "logo": "img/logos/central-georgia.jpg",
+     "programs": [
+      {
+       "name": "Automation Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Electrical Systems Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Electronics Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Engineering Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Mechatronics Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Metrology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Precision Machining and Manufacturing",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Welding and Joining Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "AI Enhanced Robotic Manufacturing Specialist",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Air Conditioning Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Aircraft Structural Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Automotive Collision Repair",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Automotive Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Aviation Maintenance Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Construction Management",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Diesel Equipment Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Metrology (Measurement Science)",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Plumbing",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Precision Machining & Manufacturing Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      }
+     ]
+    },
+    {
+     "name": "Augusta Technical College",
+     "city": "Augusta",
+     "site": "https://www.augustatech.edu/",
+     "nearestCampus": "Thomson",
+     "miles": 107,
+     "logo": "img/logos/augusta.jpg",
+     "logoFill": true,
+     "programs": [
+      {
+       "name": "Air Conditioning Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/air-conditioning-technology-diploma"
+      },
+      {
+       "name": "Air Conditioning Electrical Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/air-conditioning-electrical-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Air Conditioning Technician Assistant, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/air-conditioning-technician-assistant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Architectural and Engineering Drafting Technology, Associate of Applied Science Degree",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/architectural-and-engineering-drafting-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Architectural and Engineering Drafting Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/architectural-and-engineering-drafting-technology-diploma"
+      },
+      {
+       "name": "Automation Technology, Associate of Applied Science Degree",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/automation-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Automotive Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/automotive-technology-diploma"
+      },
+      {
+       "name": "Automotive Chassis Technician Specialist, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/automotive-chassis-technician-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Automotive Climate Control Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/automotive-climate-control-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Automotive Electrical/Electronic Systems Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/automotive-electrical-electronic-systems-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Automotive Engine Performance Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/automotive-engine-performance-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Automotive Engine Repair Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/automotive-engine-repair-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Automotive Light Duty Diesel Engine, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/automotive-light-duty-engine-tech-technical-certificate-of-credit"
+      },
+      {
+       "name": "Automotive Transmission/Transaxle Technician Specialist, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/automotive-transmission-transaxle-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Aviation Maintenance Technology, Associate of Applied Science Degree",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/aviation-maintenance-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Aviation Maintenance Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/aviation-maintenance-technology-diploma"
+      },
+      {
+       "name": "Aviation Maintenance Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/aviation-maintenance-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Aviation Maintenance Technician-Airframe, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/aviation-maintenance-technician-airframe-technical-certificate-of-credit"
+      },
+      {
+       "name": "Aviation Maintenance Technician-Powerplant, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/aviation-maintenance-technician-powerplant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Chemical Technology, Associate of Applied Science Degree",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/chemical-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Chemical Analysis Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/chemical-analysis-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Chemical Engineering Technology, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/chemical-engineering-technology-technical-certificate-of-credit"
+      },
+      {
+       "name": "Nuclear Science Technology, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/nuclear-science-technology-technical-certificate-of-credit"
+      },
+      {
+       "name": "Science Technology, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/science-technology-technical-certificate-of-credit"
+      },
+      {
+       "name": "Wastewater Quality Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/wastewater-quality-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Water Quality Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/water-quality-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Certified Construction Worker, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/certified-construction-worker-technical-certificate-of-credit"
+      },
+      {
+       "name": "Dual Enrollment Manufacturing Production Assistant, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/dual-enrollment-manufacturing-production-assistant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Electrical and Computer Engineering Technology, Associate of Applied Science Degree",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/electrical-and-computer-engineering-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Computer Engineering Technology, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/computer-engineering-technology-technical-certificate-of-credit"
+      },
+      {
+       "name": "Electrical Engineering Technology Fundamentals, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/electrical-engineering-technology-fundamentals-technical-certificate-of-credit"
+      },
+      {
+       "name": "Electronics Engineering Technology, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/electronics-engineering-technology-technical-certificate-of-credit"
+      },
+      {
+       "name": "Engineering Technology Basics, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/engineering-technology-basics-technical-certificate-of-credit"
+      },
+      {
+       "name": "Instrumentation and Control Engineering Technology, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/instrumentation-and-control-engineering-technology-technical-certificate-of-credit"
+      },
+      {
+       "name": "Electrical Systems Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/electrical-systems-technology-diploma"
+      },
+      {
+       "name": "Industrial Mechanical Systems, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/industrial-mechanical-systems-diploma"
+      },
+      {
+       "name": "Industrial Construction I, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/industrial-construction-i-technical-certificate-of-credit"
+      },
+      {
+       "name": "Instrumentation and Controls Technician I, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/instrumentation-and-controls-technician-i-technical-certificate-of-credit"
+      },
+      {
+       "name": "Mechanical Engineering Technology, Associate of Applied Science Degree",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/mechanical-engineering-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Mechatronics Technology, Associate of Applied Science Degree",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/mechatronics-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Mechatronics Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/mechatronics-technology-diploma"
+      },
+      {
+       "name": "Electrical Control Systems, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/electrical-control-systems-diploma"
+      },
+      {
+       "name": "NCCER Electrical Systems Construction and Maintenance, Associate of Applied Science Degree",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/nccer-electrical-systems-construction-and-maintenance-associate-of-applied-science-degree"
+      },
+      {
+       "name": "NCCER Electrical Systems Construction and Maintenance, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/nccer-electrical-systems-construction-and-maintenance-diploma"
+      },
+      {
+       "name": "NCCER Basic Electrical Systems Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/nccer-basic-electrical-systems-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "NCCER Electrical Systems Construction and Maintenance, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/nccer-electrical-systems-construction-and-maintenance-technical-certificate-of-credit"
+      },
+      {
+       "name": "NCCER Intermediate Electrical Systems Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/nccer-intermediate-electrical-systems-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "NCCER Specialty Electrical Services, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/nccer-specialty-electrical-services-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Commercial Wiring, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/commercial-wiring-technical-certificate-of-credit"
+      },
+      {
+       "name": "Electrical Contracting Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/electrical-contracting-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Photovoltaic Systems Installation and Repair Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/photovoltaic-systems-installation-and-repair-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Residential Wiring Technician, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/residential-wiring-technician-technical-certificate-of-credit"
+      },
+      {
+       "name": "Nuclear Engineering Technology, Associate of Applied Science Degree",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/nuclear-engineering-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Welding and Joining Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/welding-and-joining-technology-diploma"
+      },
+      {
+       "name": "Advanced Pipe Welding, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/advanced-pipe-welding-technical-certificate-of-credit"
+      },
+      {
+       "name": "Advanced Shielded Metal Arc Welder, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/advanced-shielded-metal-arc-welder-technical-certificate-of-credit"
+      },
+      {
+       "name": "Basic Shielded Metal Arc Welder, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/basic-shielded-metal-arc-welder-technical-certificate-of-credit"
+      },
+      {
+       "name": "Gas Metal Arc Welder, Technical Certificate of Credit",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/tr-reddy-school-of-advanced-manufacturing-and-engineering-technology/gas-metal-arc-welder-technical-certificate-of-credit"
+      }
+     ]
+    },
+    {
+     "name": "Oconee Fall Line Technical College",
+     "city": "Sandersville / Dublin",
+     "site": "https://www.oftc.edu/",
+     "nearestCampus": "Sandersville",
+     "miles": 114,
+     "logo": "img/logos/oconee-fall-line.png",
+     "programs": [
+      {
+       "name": "Automated Manufacturing Basics Certificate",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Mechatronics Technology Degree",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Advanced General Machinist Certificate",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Welding and Joining Technology Diploma",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Electrical Control Systems Diploma",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Industrial Electrician certificate",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Industrial Motor Control Technician Certificate",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Electronics Technology",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Air Conditioning Technology Diploma",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Repair Specialist",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Technician Assistant Certificate",
+       "url": "https://oftc.edu/departments/"
+      }
+     ]
+    },
+    {
+     "name": "Columbus Technical College",
+     "city": "Columbus",
+     "site": "https://www.columbustech.edu/",
+     "nearestCampus": "Columbus",
+     "miles": 129,
+     "logo": "img/logos/columbus.png",
+     "programs": [
+      {
+       "name": "Air Conditioning Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Air Conditioning Electrical Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Air Conditioning Repair Specialist",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Air Conditioning Technician Assistant, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Collision Repair, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Collision Repair Assistant I, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Collision Repair Assistant II, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Refinishing Assistant I, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Refinishing Assistant II, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Technology, AAS",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Fundamentals, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Auto Basic Maintenance and Detailing Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Automatic Transmission Technician Specialist, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Brake Technician Specialist, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Chassis Technician Specialist, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Climate Control Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Electrical/Electronic Systems Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Engine Performance Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Engine Repair Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Light Duty Diesel Engine Tech",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Manual Transmission and Drivetrain Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Steering and Suspension Technician Specialist, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Transmission/Transaxle Tech Specialist, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Electric Vehicle Professional, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Hybrid Electric Vehicle Repair Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Electrical Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Cabinetmaking, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Cabinetmaking Assembly Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Cabinetmaking Installation Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Carpentry, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Residential Carpentry, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Certified Construction Worker, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Construction Career Launch Blueprint Reading, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Construction Career Launch Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Construction Career Launch Safety Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Framing Carpenter, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Industrial Construction I, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Advanced Carpentry Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "NCCER Carpentry Fundamentals",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Site Layouts/Footings/Foundations, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Civil Engineering Technology Degree",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Commercial Truck Driving",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Diesel Equipment Technology",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Diesel Electrical Electronic Systems Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Diesel Engine Service Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Diesel Truck Maintenance Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Heavy Diesel Service Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Drafting Technology, AAS",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Drafting Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "3D Printing and Rapid Prototyping, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Advanced CAD Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "CAD Operator",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Drafter's Assistant, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Engineering Technology, AAS",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Engineering Technology Fundamentals",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automation Technology, AAS",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automation Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Manufacturing AC Circuits Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Manufacturing DC Circuits",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Manufacturing Electrical Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Manufacturing Fluid Power Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Manufacturing Industrial PLCs",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Manufacturing Pumps and Piping",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Certified Manufacturing, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Certified Production Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Industrial Electrician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Industrial Fluid Power Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Industrial Motor Control Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Programmable Control Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Robotic Technician Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "CNC Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic CNC Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Manufacturing Maintenance Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Manufacturing Production Assistant",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Mechatronics Technology, AAS",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Mechatronics Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Mechatronics Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Mechatronics Specialist",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "NCCER Basic Masonry",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Precision Machining and Manufacturing",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Machinist, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Machining Operator",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Lathe Operator",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Mill Operator",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Welding and Joining Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Advanced Shielded Metal Arc Welder, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Shielded Metal Arc Welder, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Dual Enrollment Basic Shielded Arc Welder, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Dual Enrollment Gas Metal Arc Welder, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Gas Metal Arc Welder, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Gas Tungsten Arc Welder, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Welding Career Launch Blueprint Reading, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      }
+     ]
+    },
+    {
+     "name": "South Georgia Technical College",
+     "city": "Americus",
+     "site": "https://www.southgatech.edu/",
+     "nearestCampus": "Americus",
+     "miles": 149,
+     "logo": "img/logos/south-georgia.png",
+     "programs": [
+      {
+       "name": "Precision Machining and Manufacturing Diploma",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Welding and Joining Technology Diploma",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Drafting Technology Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "CNC Operator",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "CNC Specialist",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Lathe Operator",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Mill Operator",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Industrial Systems Technology",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Industrial Electrical Controls",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Industrial Electrician",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Industrial Fluid Power Technician",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Manufacturing Maintenance Fundamentals",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Electronics Technology",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Electrical Systems Technology Diploma",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      }
+     ]
+    },
+    {
+     "name": "Southeastern Technical College",
+     "city": "Vidalia",
+     "site": "https://www.southeasterntech.edu/",
+     "nearestCampus": "Swainsboro",
+     "miles": 153,
+     "logo": "img/logos/southeastern.png",
+     "programs": [
+      {
+       "name": "Basic CNC Technician",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "CNC Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Basic Machinist, Certificate",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Welding & Joining Technology Diploma",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Advanced Shielded Metal Arc Welder, Certificate",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Gas Metal Arc Welder Certificate",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Industrial Electrical Technology Diploma (IET2)",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Electrical Construction Technology Diploma",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Electrical Contracting Technician Certificate",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Electrical Systems Assistant Certificate",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Commercial Wiring Certificate (CW31)",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Electronics Technology Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Electronics Technology Diploma",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Electronics Fundamentals Diploma",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "General Industry Materials Handling Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Wiregrass Georgia Technical College",
+     "city": "Valdosta",
+     "site": "https://www.wiregrass.edu/",
+     "nearestCampus": "Fitzgerald",
+     "miles": 181,
+     "logo": "img/logos/wiregrass.png",
+     "programs": [
+      {
+       "name": "Industry 4.0 Technology, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Mechatronics Technology, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Automation Technology, Diploma Diploma",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Automotive Fundamentals, Diploma Diploma",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Automotive Technology, Diploma Diploma",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Electrical and Computer Engineering Technology, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Engineering Technology, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Telecommunications and Security Technology, Diploma Diploma",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Precision Machining and Manufacturing, Diploma Diploma",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Welding and Joining Technology, Diploma Diploma",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Albany Technical College",
+     "city": "Albany",
+     "site": "https://www.albanytech.edu/",
+     "nearestCampus": "Albany",
+     "miles": 183,
+     "logo": "img/logos/albany.png",
+     "programs": [
+      {
+       "name": "Civil Engineering Technology",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/engineering-electronics/civil-engineering"
+      },
+      {
+       "name": "Electrical and Computer Engineering Technology",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/engineering-electronics/engineering-trades-core"
+      },
+      {
+       "name": "Electronics Technology",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/engineering-electronics/electronics-technology"
+      },
+      {
+       "name": "Engineering Graphics",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/engineering-electronics/engineering-graphics-draf"
+      },
+      {
+       "name": "Automation and Robotics Technology",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/engineering-electronics/mechatronics"
+      }
+     ]
+    },
+    {
+     "name": "Ogeechee Technical College",
+     "city": "Statesboro",
+     "site": "https://www.ogeecheetech.edu/",
+     "nearestCampus": "Statesboro",
+     "miles": 183,
+     "logo": "img/logos/ogeechee.png",
+     "programs": [
+      {
+       "name": "Industrial Operations Technology Diploma (IS32)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Industrial Operations Technology - Electrical/Mechanical Certificate (IA91)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Industrial Operations Technology - PLC Certificate (IC91)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Industrial Operations Technology - Robotics Certificate (IE91)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Electrical Systems Technology Diploma (ES12)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Industrial Electrical Technology Diploma (IET2)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Basic Electrical Technician Certificate (BE11)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Commercial Electrical Construction Technology Diploma (CEC2)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Commercial Wiring Certificate (CW31)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Photovoltaic Systems Installation and Repair Technician Certificate (PS11)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Programmable Control Technician I Certificate (PC81)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Basic Shielded Metal Arc Welder Certificate (FS31)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Gas Metal Arc Welder Certificate (GM31)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Gas Tungsten Arc Welder Certificate (GTA1)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      }
+     ]
+    },
+    {
+     "name": "Coastal Pines Technical College",
+     "city": "Waycross",
+     "site": "https://www.coastalpines.edu/",
+     "nearestCampus": "Hazlehurst",
+     "miles": 185,
+     "logo": "img/logos/coastal-pines.png",
+     "logoBg": "#1f3e7c",
+     "programs": [
+      {
+       "name": "Air Conditioning Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Automotive Collision",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Automotive Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Avionics Maintenance Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Commercial Truck Driving",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Construction",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Diesel Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Drafting",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Electrical Construction and Maintenance",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Electronics Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Electronics-Computer Engineering Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Engineering Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Industrial Systems",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Machine Tool",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Marine Engine Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Railroad Industry",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Welding and Joining Technology",
+       "url": "https://catalog.coastalpines.edu/classes"
+      }
+     ]
+    },
+    {
+     "name": "Southern Regional Technical College",
+     "city": "Thomasville",
+     "site": "https://www.southernregional.edu/",
+     "nearestCampus": "Tifton",
+     "miles": 195,
+     "logo": "img/logos/southern-regional.png",
+     "programs": [
+      {
+       "name": "Manufacturing Engineering Technology, AAS",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Manufacturing Engineering Technology, Diploma",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Manufacturing Engineering Technology Assistant I",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Precision Machining and Manufacturing, AAS",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Precision Machining and Manufacturing, Diploma",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "CNC Specialist, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Basic Machinist, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Basic Machining Operator, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Lathe Operator, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Mill Operator, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Automation Technology, AAS",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Automation Technology, Diploma",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Industrial Electrician, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Industrial Fluid Power Technician, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Industrial Motor Control Technician, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Programmable Control Technician, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Savannah Technical College",
+     "city": "Savannah",
+     "site": "https://www.savannahtech.edu/",
+     "nearestCampus": "Rincon",
+     "miles": 214,
+     "logo": "img/logos/savannah.png",
+     "programs": [
+      {
+       "name": "Industrial Automation Technology of Applied Science Degree IAT3",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Applied Robotics and Manufacturing Degree AR13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Industrial Electrical Assistant Technical Certificate of Credit IE21",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Basic CNC Technician Technical Certificate of Credit BC21",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "CNC Technology Diploma CT12",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Precision Machining and Manufacturing Diploma MTT2",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Precision Manufacturing Associate of Applied Science Degree MS13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Welding and Joining Diploma WAJ2",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Gas Tungsten Arc Welder Technical Certificate of Credit GTA1",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Electrical/Computer Engineering Technology Associate of Applied Science Degree EE13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Electrical Technology Diploma ET12",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Electric Vehicle Charging Station Technician Certificate of Credit EVC1",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Surveying Field Technician Technical Certificate of Credit SFT1 Coming in 2027",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Technical Specialist Technical Certificate of Credit TC31",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      }
+     ]
+    }
+   ]
   }
  },
  "usgPrograms": {

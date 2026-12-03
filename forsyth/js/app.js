@@ -404,6 +404,19 @@
         ["Therapy", ["therap", "respiratory", "occupational"]],
         ["Medical office & records", ["health information", "coding", "medical office", "medical information", "patient account", "practice management", "health care management", "healthcare management", "data analytics"]],
         ["Medical assisting & aides", ["medical assist", "nurse aide", "health care assistant", "healthcare assistant", "geriatric", "cna"]]
+      ], mfg: [
+        ["Welding", ["weld", "joining", "arc", "fabricat"]],
+        ["Machining & CNC", ["machin", "cnc", "grinding", "precision", "tool"]],
+        ["Automation & robotics", ["automation", "robot", "mechatronic", "industry 4.0", "plc", "programmable", "controls"]],
+        ["Electrical & electronics", ["electric", "electronic", "motor control", "instrumentation"]],
+        ["Industrial maintenance", ["maintenance", "industrial systems", "millwright", "fluid power", "hydraulic", "pumps"]],
+        ["Drafting & CAD", ["cad", "drafting", "design", "graphics", "solidworks"]],
+        ["Engineering technology", ["engineering"]],
+        ["Automotive & diesel", ["automotive", "diesel", "collision", "vehicle", "truck", "auto ", "transmission"]],
+        ["HVAC", ["air conditioning", "hvac", "refrigeration"]],
+        ["Construction", ["construction", "carpentry", "flooring", "plumb", "masonry", "building"]],
+        ["Quality & production", ["quality", "manufacturing", "production", "lean", "six sigma", "plastics", "polymer"]],
+        ["Supply chain & logistics", ["logistic", "supply chain", "warehous", "distribution", "forklift"]]
       ] }
     },
     usg: {
@@ -502,7 +515,7 @@
       <p class="dlg-sector">${esc(list.kicker)}</p>
       <h2 class="dlg-title" id="tcsgTitle">${esc(list.title(ind))}</h2>
       <p class="dlg-summary">${esc(list.summary(ind))}</p>
-      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? "“mechanical” or “supply chain”" : "“nursing” or “therapy”"}" autocomplete="off"></label>
+      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : "“nursing” or “therapy”"}" autocomplete="off"></label>
       <div class="filter-row tcsg-filters" role="group" aria-label="Program types">
         <button class="chip is-on" type="button" data-prog-filter="">All programs</button>
         ${(list.filters[indId] || []).map(([label]) => `<button class="chip" type="button" data-prog-filter="${esc(label)}">${esc(label)}</button>`).join("")}
