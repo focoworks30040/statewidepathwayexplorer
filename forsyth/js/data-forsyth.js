@@ -1108,7 +1108,8 @@ window.FOCO = {
    "fcsPathways": [
     "Marketing",
     "Digital Media & Communications"
-   ]
+   ],
+   "soc": "13-1161"
   },
   "businessanalyst": {
    "title": "Business Analyst",
@@ -1150,7 +1151,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "soc": "13-1111"
   },
   "financialadvisor": {
    "title": "Financial Advisor",
@@ -1263,7 +1265,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "soc": "13-1082"
   },
   "hrspecialist": {
    "title": "HR Generalist",
@@ -1302,7 +1305,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "soc": "13-1071"
   },
   "opsmgr": {
    "title": "Operations Manager",
@@ -1366,7 +1370,8 @@ window.FOCO = {
     "Heavy Equipment Operations",
     "Construction & Carpentry",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "soc": "11-1021"
   },
   "accountexec": {
    "title": "Account Executive",
@@ -1402,7 +1407,8 @@ window.FOCO = {
   "softwaredev": {
    "title": "Software Developer",
    "inds": [
-    "tech"
+    "tech",
+    "pro"
    ],
    "local": true,
    "edu": "bach",
@@ -1450,7 +1456,8 @@ window.FOCO = {
    "fcsPathways": [
     "Computer Science & IT",
     "Engineering & Technology"
-   ]
+   ],
+   "soc": "15-1252"
   },
   "networkadmin": {
    "title": "Network & Systems Administrator",
@@ -1505,7 +1512,8 @@ window.FOCO = {
   "cyberanalyst": {
    "title": "Cybersecurity Analyst",
    "inds": [
-    "tech"
+    "tech",
+    "pro"
    ],
    "local": true,
    "edu": "bach",
@@ -1545,7 +1553,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Cybersecurity"
-   ]
+   ],
+   "soc": "15-1212"
   },
   "itsupport": {
    "title": "IT Support Specialist",
@@ -1757,7 +1766,8 @@ window.FOCO = {
    "fcsPathways": [
     "Digital Media & Communications",
     "Graphic Design"
-   ]
+   ],
+   "soc": "15-1255"
   },
   "dronepilot": {
    "title": "Drone Systems Operator",
@@ -1898,7 +1908,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Graphic Design"
-   ]
+   ],
+   "soc": "27-1024"
   },
   "physician": {
    "title": "Family Physician",
@@ -2832,7 +2843,8 @@ window.FOCO = {
   "datascientist": {
    "title": "Data Scientist",
    "inds": [
-    "tech"
+    "tech",
+    "pro"
    ],
    "local": false,
    "edu": "bach",
@@ -2857,7 +2869,8 @@ window.FOCO = {
    "fcsPathways": [
     "Computer Science & IT",
     "Artificial Intelligence"
-   ]
+   ],
+   "soc": "15-2051"
   },
   "datacentertech": {
    "title": "Data Center Technician",
@@ -2913,7 +2926,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Finance & Accounting"
-   ]
+   ],
+   "soc": "13-2011"
   },
   "finanalyst": {
    "title": "Financial Analyst",
@@ -2941,7 +2955,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Finance & Accounting"
-   ]
+   ],
+   "soc": "13-2051"
   },
   "actuary": {
    "title": "Actuary",
@@ -3026,7 +3041,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Finance & Accounting"
-   ]
+   ],
+   "soc": "43-3031"
   },
   "supplychain": {
    "title": "Supply Chain Analyst",
@@ -3053,7 +3069,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "soc": "13-1081"
   },
   "hes": {
    "title": "Health Education Specialist",
@@ -4085,6 +4102,1120 @@ window.FOCO = {
    "fcsPathways": [
     "Engineering & Technology",
     "Business & Entrepreneurship"
+   ]
+  },
+  "ceo": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Chief Executive",
+   "soc": "11-1011",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Leads a whole company: sets strategy, hires the leadership team, and answers to the board — the top job at Forsyth's corporate HQs.",
+   "wage": 190000,
+   "day": [
+    "Set company strategy",
+    "Meet with leaders and the board",
+    "Make big hiring and budget calls"
+   ],
+   "usg": "Business administration, then an MBA",
+   "also": [
+    "opsmgr",
+    "finmanager",
+    "adminservicesmgr"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "adminservicesmgr": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Administrative Services Manager",
+   "soc": "11-3012",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Runs the behind-the-scenes services that keep an office working — records, mail, facilities, and support staff.",
+   "wage": 100000,
+   "day": [
+    "Plan office services and budgets",
+    "Lead support teams",
+    "Improve office processes"
+   ],
+   "usg": "Business administration or management",
+   "also": [
+    "facilitiesmgr",
+    "opsmgr"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "bizopsspec": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Business Operations Specialist",
+   "soc": "13-1199",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Keeps company projects and processes running smoothly — a flexible role found in almost every headquarters.",
+   "wage": 75000,
+   "day": [
+    "Track projects and deadlines",
+    "Coordinate between teams",
+    "Improve how work gets done"
+   ],
+   "usg": "Business administration or management",
+   "also": [
+    "businessanalyst",
+    "projectmgr"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "opsresearch": {
+   "inds": [
+    "pro",
+    "tech"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Operations Research Analyst",
+   "soc": "15-2031",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Uses math and data models to help companies make better decisions about pricing, routes, staffing, and more.",
+   "wage": 85000,
+   "day": [
+    "Build data models",
+    "Test 'what if' scenarios",
+    "Present recommendations to leaders"
+   ],
+   "usg": "Industrial engineering, math, or analytics",
+   "also": [
+    "dataanalyst",
+    "datascientist",
+    "businessanalyst"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting",
+    "Computer Science & IT"
+   ]
+  },
+  "budgetanalyst": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Budget Analyst",
+   "soc": "13-2031",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Helps companies and governments plan how to spend money and checks that spending stays on track.",
+   "wage": 80000,
+   "day": [
+    "Review department budgets",
+    "Forecast spending",
+    "Explain numbers to managers"
+   ],
+   "usg": "Accounting, finance, or economics",
+   "also": [
+    "finanalyst",
+    "accountant"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting",
+    "Business & Entrepreneurship"
+   ]
+  },
+  "creditanalyst": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Credit Analyst",
+   "soc": "13-2041",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Decides whether people and businesses are good candidates for loans by studying their finances.",
+   "wage": 75000,
+   "day": [
+    "Review financial statements",
+    "Score loan risk",
+    "Recommend approvals"
+   ],
+   "usg": "Finance or accounting",
+   "also": [
+    "finanalyst",
+    "riskspecialist"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting",
+    "Business & Entrepreneurship"
+   ]
+  },
+  "finmanager": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Financial Manager",
+   "soc": "11-3031",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Leads a company's money decisions — reporting, investing, and planning for growth.",
+   "wage": 140000,
+   "day": [
+    "Oversee financial reports",
+    "Plan investments and budgets",
+    "Advise executives"
+   ],
+   "usg": "Finance or accounting, often an MBA",
+   "also": [
+    "finanalyst",
+    "accountant",
+    "ceo"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting",
+    "Business & Entrepreneurship"
+   ]
+  },
+  "riskspecialist": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Financial Risk Specialist",
+   "soc": "13-2054",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Spots and measures the risks that could cost a company money — from market swings to bad loans.",
+   "wage": 95000,
+   "day": [
+    "Model financial risks",
+    "Monitor markets and credit",
+    "Recommend safeguards"
+   ],
+   "usg": "Finance, economics, or math",
+   "also": [
+    "creditanalyst",
+    "actuary",
+    "finanalyst"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting",
+    "Business & Entrepreneurship"
+   ]
+  },
+  "underwriter": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Insurance Underwriter",
+   "soc": "13-2053",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Decides whether to insure a person or business and what it should cost.",
+   "wage": 72000,
+   "day": [
+    "Review applications",
+    "Weigh risk factors",
+    "Set coverage and prices"
+   ],
+   "usg": "Finance, business, or risk management",
+   "also": [
+    "actuary",
+    "riskspecialist"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting",
+    "Business & Entrepreneurship"
+   ]
+  },
+  "taxpreparer": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Tax Preparer",
+   "soc": "13-2082",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "summary": "Prepares tax returns for people and small businesses — a busy, in-demand role every spring.",
+   "wage": 45000,
+   "day": [
+    "Gather income records",
+    "Prepare returns",
+    "Answer client questions"
+   ],
+   "tcsg": "Accounting certificates",
+   "also": [
+    "accountant",
+    "payrollspec"
+   ],
+   "fcsPathways": [
+    "Finance & Accounting",
+    "Business & Entrepreneurship"
+   ]
+  },
+  "hrmanager": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Human Resources Manager",
+   "soc": "11-3121",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Leads hiring, pay, benefits, and workplace culture for a company's employees.",
+   "wage": 125000,
+   "day": [
+    "Plan hiring and staffing",
+    "Oversee pay and benefits",
+    "Handle employee issues"
+   ],
+   "usg": "Human resources or business management",
+   "also": [
+    "hrspecialist",
+    "compbenefits",
+    "trainingmgr"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "hrassistant": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Human Resources Assistant",
+   "soc": "43-4161",
+   "edu": "assoc",
+   "years": "1–2 yrs",
+   "summary": "Supports the HR team with employee records, new-hire paperwork, and benefits questions — a common first step into HR.",
+   "wage": 42000,
+   "day": [
+    "Update employee records",
+    "Process new hires",
+    "Answer benefits questions"
+   ],
+   "tcsg": "Business administrative technology / HR certificates",
+   "also": [
+    "hrspecialist",
+    "hrmanager"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "compbenefits": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Compensation & Benefits Specialist",
+   "soc": "13-1141",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Designs fair pay plans and benefits like health insurance and retirement for a company's employees.",
+   "wage": 70000,
+   "day": [
+    "Compare pay to the market",
+    "Manage benefit plans",
+    "Analyze job roles"
+   ],
+   "usg": "Human resources, business, or finance",
+   "also": [
+    "hrspecialist",
+    "hrmanager"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "trainingmgr": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Training & Development Manager",
+   "soc": "11-3131",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Leads the programs that help employees learn new skills and grow into leaders.",
+   "wage": 115000,
+   "day": [
+    "Plan training programs",
+    "Lead trainers",
+    "Measure what's working"
+   ],
+   "usg": "Human resources, education, or business",
+   "also": [
+    "trainingspec",
+    "hrmanager"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "trainingspec": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Training & Development Specialist",
+   "soc": "13-1151",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Builds and teaches workplace training — from onboarding new hires to teaching new software.",
+   "wage": 62000,
+   "day": [
+    "Create training materials",
+    "Lead workshops",
+    "Track employee progress"
+   ],
+   "usg": "Human resources, education, or communication",
+   "also": [
+    "trainingmgr",
+    "hrspecialist"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "marketingmgr": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Marketing Manager",
+   "soc": "11-2021",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Leads the strategy behind a company's brand, ads, and campaigns.",
+   "wage": 140000,
+   "day": [
+    "Plan marketing campaigns",
+    "Lead creative and digital teams",
+    "Track results and budgets"
+   ],
+   "usg": "Marketing or business",
+   "also": [
+    "marketing",
+    "prmanager",
+    "salesmgr"
+   ],
+   "fcsPathways": [
+    "Marketing",
+    "Business & Entrepreneurship"
+   ]
+  },
+  "prmanager": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Public Relations Manager",
+   "soc": "11-2032",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Shapes how the public and media see a company and leads its communications team.",
+   "wage": 120000,
+   "day": [
+    "Plan communication strategy",
+    "Work with reporters",
+    "Guide leaders on messaging"
+   ],
+   "usg": "Public relations, communication, or journalism",
+   "also": [
+    "prspecialist",
+    "marketingmgr"
+   ],
+   "fcsPathways": [
+    "Digital Media & Communications",
+    "Marketing"
+   ]
+  },
+  "prspecialist": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Public Relations Specialist",
+   "soc": "27-3031",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Writes news releases, social posts, and speeches that tell a company's story.",
+   "wage": 62000,
+   "day": [
+    "Write releases and posts",
+    "Pitch stories to media",
+    "Plan events"
+   ],
+   "usg": "Public relations or communication",
+   "also": [
+    "prmanager",
+    "marketing"
+   ],
+   "fcsPathways": [
+    "Digital Media & Communications",
+    "Marketing"
+   ]
+  },
+  "salesmgr": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Sales Manager",
+   "soc": "11-2022",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Leads a sales team, sets goals, and builds relationships with big customers.",
+   "wage": 125000,
+   "day": [
+    "Set sales goals",
+    "Coach the sales team",
+    "Meet with key customers"
+   ],
+   "usg": "Business, marketing, or sales",
+   "also": [
+    "sales",
+    "accountexec",
+    "marketingmgr"
+   ],
+   "fcsPathways": [
+    "Marketing",
+    "Business & Entrepreneurship"
+   ]
+  },
+  "eventplanner": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Meeting & Event Planner",
+   "soc": "13-1121",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Plans conferences, company meetings, and events — from the venue to the last detail.",
+   "wage": 52000,
+   "day": [
+    "Book venues and vendors",
+    "Manage event budgets",
+    "Run events on the day"
+   ],
+   "usg": "Hospitality, marketing, or communication",
+   "also": [
+    "marketing",
+    "prspecialist"
+   ],
+   "fcsPathways": [
+    "Marketing",
+    "Business & Entrepreneurship"
+   ]
+  },
+  "lawyer": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Lawyer",
+   "soc": "23-1011",
+   "edu": "adv",
+   "years": "7 yrs",
+   "summary": "Advises companies and people on the law, writes contracts, and represents clients in disputes.",
+   "wage": 140000,
+   "day": [
+    "Research the law",
+    "Draft contracts",
+    "Advise clients"
+   ],
+   "usg": "Any bachelor's degree, then law school (J.D.)",
+   "also": [
+    "paralegal",
+    "complianceofficer"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "paralegal": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Paralegal",
+   "soc": "23-2011",
+   "edu": "assoc",
+   "years": "2 yrs",
+   "summary": "Helps lawyers research cases, organize documents, and prepare for trials and deals.",
+   "wage": 55000,
+   "day": [
+    "Research cases",
+    "Draft legal documents",
+    "Organize case files"
+   ],
+   "tcsg": "Paralegal Studies",
+   "also": [
+    "lawyer",
+    "legalassistant"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "legalassistant": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Legal Assistant",
+   "soc": "43-6012",
+   "edu": "assoc",
+   "years": "1–2 yrs",
+   "summary": "Keeps a law office running — scheduling, preparing documents, and supporting attorneys.",
+   "wage": 45000,
+   "day": [
+    "Prepare legal paperwork",
+    "Manage schedules and filings",
+    "Support attorneys"
+   ],
+   "tcsg": "Business administrative technology / legal office certificates",
+   "also": [
+    "paralegal",
+    "lawyer"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "complianceofficer": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Compliance Officer",
+   "soc": "13-1041",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Makes sure a company follows the laws and rules for its industry.",
+   "wage": 72000,
+   "day": [
+    "Review policies and records",
+    "Train staff on rules",
+    "Investigate issues"
+   ],
+   "usg": "Business, finance, or legal studies",
+   "also": [
+    "lawyer",
+    "riskspecialist"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "itmanager": {
+   "inds": [
+    "pro",
+    "tech"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "IT Manager",
+   "soc": "11-3021",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Leads a company's technology team and plans the systems everyone depends on.",
+   "wage": 165000,
+   "day": [
+    "Plan tech projects and budgets",
+    "Lead IT staff",
+    "Keep systems secure and running"
+   ],
+   "usg": "Information technology or computer science",
+   "also": [
+    "networkadmin",
+    "cyberanalyst",
+    "systemsanalyst"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT"
+   ]
+  },
+  "systemsanalyst": {
+   "inds": [
+    "pro",
+    "tech"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Computer Systems Analyst",
+   "soc": "15-1211",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Connects business needs and technology — figuring out which systems a company needs and how to make them work.",
+   "wage": 100000,
+   "day": [
+    "Study how teams work",
+    "Design system changes",
+    "Test new software"
+   ],
+   "usg": "Information systems or computer science",
+   "also": [
+    "businessanalyst",
+    "softwaredev",
+    "itmanager"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT"
+   ]
+  },
+  "qatester": {
+   "inds": [
+    "pro",
+    "tech"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Software QA Analyst & Tester",
+   "soc": "15-1253",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Finds bugs before customers do by testing apps and software.",
+   "wage": 95000,
+   "day": [
+    "Write test plans",
+    "Run and automate tests",
+    "Report bugs to developers"
+   ],
+   "usg": "Computer science or information technology",
+   "also": [
+    "softwaredev",
+    "webdev"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT"
+   ]
+  },
+  "dba": {
+   "inds": [
+    "pro",
+    "tech"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Database Administrator",
+   "soc": "15-1242",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Keeps a company's data organized, backed up, fast, and secure.",
+   "wage": 95000,
+   "day": [
+    "Monitor databases",
+    "Run backups",
+    "Tune performance and security"
+   ],
+   "usg": "Computer science or information technology",
+   "also": [
+    "dbarchitect",
+    "dataanalyst"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT"
+   ]
+  },
+  "dbarchitect": {
+   "inds": [
+    "pro",
+    "tech"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Database Architect",
+   "soc": "15-1243",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Designs how a company stores and connects its data so it can grow.",
+   "wage": 130000,
+   "day": [
+    "Design data systems",
+    "Plan data security",
+    "Guide developers"
+   ],
+   "usg": "Computer science or information systems",
+   "also": [
+    "dba",
+    "datascientist"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT"
+   ]
+  },
+  "webdev": {
+   "inds": [
+    "pro",
+    "tech"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Web Developer",
+   "soc": "15-1254",
+   "edu": "assoc",
+   "years": "2 yrs",
+   "summary": "Builds and maintains websites and web apps that companies use every day.",
+   "wage": 78000,
+   "day": [
+    "Code web pages",
+    "Fix bugs",
+    "Work with designers"
+   ],
+   "tcsg": "Web Site Design/Development",
+   "usg": "Computer science or web development",
+   "also": [
+    "softwaredev",
+    "uxdesigner",
+    "qatester"
+   ],
+   "fcsPathways": [
+    "Computer Science & IT"
+   ]
+  },
+  "purchasingmgr": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Purchasing Manager",
+   "soc": "11-3061",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Leads the team that buys the materials, equipment, and services a company needs.",
+   "wage": 130000,
+   "day": [
+    "Negotiate big contracts",
+    "Lead buyers",
+    "Manage supplier relationships"
+   ],
+   "usg": "Supply chain management or business",
+   "also": [
+    "buyer",
+    "supplychain"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "buyer": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Buyer & Purchasing Agent",
+   "soc": "13-1028",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Finds suppliers, compares prices, and buys what a company needs at the best value.",
+   "wage": 65000,
+   "day": [
+    "Compare suppliers",
+    "Place orders",
+    "Negotiate prices"
+   ],
+   "usg": "Supply chain management or business",
+   "also": [
+    "purchasingmgr",
+    "procurementclerk",
+    "supplychain"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "procurementclerk": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Procurement Clerk",
+   "soc": "43-3061",
+   "edu": "cert",
+   "years": "Under 1 yr",
+   "summary": "Handles purchase orders and tracks deliveries — an entry point into purchasing.",
+   "wage": 45000,
+   "day": [
+    "Process purchase orders",
+    "Track deliveries",
+    "Keep supplier records"
+   ],
+   "tcsg": "Business administrative / supply chain certificates",
+   "also": [
+    "buyer",
+    "purchasingmgr"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "facilitiesmgr": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Facilities Manager",
+   "soc": "11-3013",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Keeps offices and campuses safe, comfortable, and running — from HVAC to moves.",
+   "wage": 100000,
+   "day": [
+    "Plan building maintenance",
+    "Manage vendors",
+    "Oversee moves and renovations"
+   ],
+   "usg": "Facilities or business management",
+   "also": [
+    "adminservicesmgr",
+    "opsmgr"
+   ],
+   "fcsPathways": [
+    "Business & Entrepreneurship"
+   ]
+  },
+  "architect": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Architect",
+   "soc": "17-1011",
+   "edu": "bach",
+   "years": "5 yrs",
+   "summary": "Designs buildings — from offices to schools — balancing looks, safety, and budget.",
+   "wage": 85000,
+   "day": [
+    "Sketch and model designs",
+    "Meet with clients",
+    "Work with engineers and builders"
+   ],
+   "usg": "Architecture (B.Arch or M.Arch)",
+   "also": [
+    "archdrafter",
+    "civileng",
+    "aemanager"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "aemanager": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Architecture & Engineering Manager",
+   "soc": "11-9041",
+   "edu": "bach",
+   "years": "4 yrs + experience",
+   "summary": "Leads teams of engineers or architects and keeps big projects on time and budget.",
+   "wage": 155000,
+   "day": [
+    "Plan projects and budgets",
+    "Lead technical teams",
+    "Review designs"
+   ],
+   "usg": "Engineering or architecture",
+   "also": [
+    "civileng",
+    "architect"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "archdrafter": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Architectural & Civil Drafter",
+   "soc": "17-3011",
+   "edu": "assoc",
+   "years": "2 yrs",
+   "summary": "Turns architects' and engineers' ideas into detailed CAD drawings for buildings and roads.",
+   "wage": 60000,
+   "day": [
+    "Create CAD drawings",
+    "Update plans",
+    "Check measurements"
+   ],
+   "tcsg": "Architectural and Engineering Drawing Technology",
+   "also": [
+    "architect",
+    "civileng",
+    "drafter"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "civileng": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Civil Engineer",
+   "soc": "17-2051",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Designs roads, bridges, water systems, and site plans for a growing county like Forsyth.",
+   "wage": 90000,
+   "day": [
+    "Design site and road plans",
+    "Visit job sites",
+    "Check plans meet codes"
+   ],
+   "usg": "Civil engineering",
+   "also": [
+    "surveyor",
+    "archdrafter",
+    "aemanager"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
+   ]
+  },
+  "envscientist": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Environmental Scientist",
+   "soc": "19-2041",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Studies air, water, and soil to protect people and nature — often as a consultant to companies.",
+   "wage": 70000,
+   "day": [
+    "Collect field samples",
+    "Analyze lab results",
+    "Write environmental reports"
+   ],
+   "usg": "Environmental science or biology",
+   "also": [
+    "civileng"
+   ],
+   "fcsPathways": [
+    "Biotechnology",
+    "Public Health"
+   ]
+  },
+  "surveyor": {
+   "inds": [
+    "pro"
+   ],
+   "local": false,
+   "demand": "High",
+   "gem": false,
+   "title": "Surveyor",
+   "soc": "17-1022",
+   "edu": "bach",
+   "years": "4 yrs",
+   "summary": "Measures land and sets property lines for new homes, roads, and developments.",
+   "wage": 65000,
+   "day": [
+    "Measure land with GPS and drones",
+    "Map property lines",
+    "Prepare survey plats"
+   ],
+   "usg": "Surveying or civil engineering technology",
+   "also": [
+    "civileng",
+    "archdrafter"
+   ],
+   "fcsPathways": [
+    "Engineering & Technology"
    ]
   }
  },
@@ -5454,7 +6585,50 @@ window.FOCO = {
     "actuary",
     "fintechdev",
     "payrollspec",
-    "supplychain"
+    "supplychain",
+    "ceo",
+    "adminservicesmgr",
+    "bizopsspec",
+    "opsresearch",
+    "budgetanalyst",
+    "creditanalyst",
+    "finmanager",
+    "riskspecialist",
+    "underwriter",
+    "taxpreparer",
+    "hrmanager",
+    "hrassistant",
+    "compbenefits",
+    "trainingmgr",
+    "trainingspec",
+    "marketingmgr",
+    "prmanager",
+    "prspecialist",
+    "salesmgr",
+    "eventplanner",
+    "lawyer",
+    "paralegal",
+    "legalassistant",
+    "complianceofficer",
+    "itmanager",
+    "systemsanalyst",
+    "qatester",
+    "dba",
+    "dbarchitect",
+    "webdev",
+    "purchasingmgr",
+    "buyer",
+    "procurementclerk",
+    "facilitiesmgr",
+    "architect",
+    "aemanager",
+    "archdrafter",
+    "civileng",
+    "envscientist",
+    "surveyor",
+    "softwaredev",
+    "cyberanalyst",
+    "datascientist"
    ],
    "programs": {
     "fcs": [
@@ -6037,7 +7211,14 @@ window.FOCO = {
     "pentester",
     "datascientist",
     "datacentertech",
-    "fintechdev"
+    "fintechdev",
+    "opsresearch",
+    "itmanager",
+    "systemsanalyst",
+    "qatester",
+    "dba",
+    "dbarchitect",
+    "webdev"
    ],
    "programs": {
     "fcs": [
@@ -6745,7 +7926,7 @@ window.FOCO = {
  },
  "highDemand": {
   "name": "Georgia High-Demand Career List",
-  "note": "Rows provided so far: Health Science, part of Human Services, and Manufacturing. Add more rows to mark more careers.",
+  "note": "Rows provided so far: Health Science, part of Human Services, Manufacturing, and Professional Services & Corporate HQ. Add more rows to mark more careers.",
   "occupations": [
    {
     "cluster": "Health Science",
@@ -7126,6 +8307,276 @@ window.FOCO = {
     "cluster": "Manufacturing",
     "title": "Production, Planning, and Expediting Clerks",
     "soc": "43-5061"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Chief Executives",
+    "soc": "11-1011"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "General and Operations Managers",
+    "soc": "11-1021"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Administrative Services Managers",
+    "soc": "11-3012"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Business Operations Specialists, All Other",
+    "soc": "13-1199"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Management Analysts",
+    "soc": "13-1111"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Operations Research Analysts",
+    "soc": "15-2031"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Project Management Specialists",
+    "soc": "13-1082"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Accountants and Auditors",
+    "soc": "13-2011"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Bookkeeping, Accounting, and Auditing Clerks",
+    "soc": "43-3031"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Budget Analysts",
+    "soc": "13-2031"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Credit Analysts",
+    "soc": "13-2041"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Financial and Investment Analysts",
+    "soc": "13-2051"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Financial Managers",
+    "soc": "11-3031"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Financial Risk Specialists",
+    "soc": "13-2054"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Insurance Underwriters",
+    "soc": "13-2053"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Tax Preparers",
+    "soc": "13-2082"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Human Resources Managers",
+    "soc": "11-3121"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Human Resources Specialists",
+    "soc": "13-1071"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Human Resources Assistants, Except Payroll and Timekeeping",
+    "soc": "43-4161"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Compensation, Benefits, and Job Analysis Specialists",
+    "soc": "13-1141"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Training and Development Managers",
+    "soc": "11-3131"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Training and Development Specialists",
+    "soc": "13-1151"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Marketing Managers",
+    "soc": "11-2021"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Market Research Analysts and Marketing Specialists",
+    "soc": "13-1161"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Public Relations Managers",
+    "soc": "11-2032"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Public Relations Specialists",
+    "soc": "27-3031"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Graphic Designers",
+    "soc": "27-1024"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Sales Managers",
+    "soc": "11-2022"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Meeting, Convention, and Event Planners",
+    "soc": "13-1121"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Lawyers",
+    "soc": "23-1011"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Paralegals and Legal Assistants",
+    "soc": "23-2011"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Legal Secretaries and Administrative Assistants",
+    "soc": "43-6012"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Compliance Officers",
+    "soc": "13-1041"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Computer and Information Systems Managers",
+    "soc": "11-3021"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Computer Systems Analysts",
+    "soc": "15-1211"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Information Security Analysts",
+    "soc": "15-1212"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Software Developers",
+    "soc": "15-1252"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Software Quality Assurance Analysts and Testers",
+    "soc": "15-1253"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Data Scientists",
+    "soc": "15-2051"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Database Administrators",
+    "soc": "15-1242"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Database Architects",
+    "soc": "15-1243"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Web Developers",
+    "soc": "15-1254"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Web and Digital Interface Designers",
+    "soc": "15-1255"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Purchasing Managers",
+    "soc": "11-3061"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Buyers and Purchasing Agents",
+    "soc": "13-1028"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Procurement Clerks",
+    "soc": "43-3061"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Logisticians",
+    "soc": "13-1081"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Facilities Managers",
+    "soc": "11-3013"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Architects, Except Landscape and Naval",
+    "soc": "17-1011"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Architectural and Engineering Managers",
+    "soc": "11-9041"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Architectural and Civil Drafters",
+    "soc": "17-3011"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Civil Engineers",
+    "soc": "17-2051"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Environmental Scientists and Specialists, Including Health",
+    "soc": "19-2041"
+   },
+   {
+    "cluster": "Professional Services & Corporate HQ",
+    "title": "Surveyors",
+    "soc": "17-1022"
    }
   ]
  },
