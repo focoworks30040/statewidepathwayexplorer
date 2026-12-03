@@ -5701,7 +5701,10 @@ window.FOCO = {
      "Sawnee EMC",
      "Scientific Games (Lottery Division)"
     ]
-   }
+   },
+   "hero": "img/industries/mfg.jpg",
+   "heroAlt": "An engineer working on a laptop beside automotive wiring test rigs",
+   "heroPos": "center 50%"
   },
   {
    "id": "health",
