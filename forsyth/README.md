@@ -45,3 +45,12 @@ Campus map locations are approximate.
 ### High school logos
 Each high school in `highSchools` (js/data-forsyth.js) can take a `"logo": "img/logos/hs-<key>.png"` field.
 Until one is added, the site shows the school's initials (`"short"`) in a blue tile.
+
+## Industry banner photos
+
+Each industry page opens with a rounded banner. To add a photo, save it as
+`img/industries/<id>.jpg` (ids: `mfg`, `health`, `bio`, `pro`, `tech`), then set
+`"hero": "img/industries/<id>.jpg"` and a short `"heroAlt"` description on that
+industry in `js/data-forsyth.js`. Wide photos work best (about 1800 × 600 px);
+the banner crops to 3:1 on desktop and 16:9 on phones. Without a photo the
+banner shows a soft gradient in the industry's color.

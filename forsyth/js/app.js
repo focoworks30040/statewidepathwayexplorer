@@ -315,6 +315,7 @@
     const total = ind.employers.length + communityCount(ind);
     $("#industryDialogBody").innerHTML = `
       <button class="sheet__close" type="button" data-close aria-label="Close">✕</button>
+      <figure class="ind-hero${ind.hero ? "" : " ind-hero--empty"}" style="--ind:${esc(ind.color)}">${ind.hero ? `<img src="${esc(ind.hero)}" alt="${esc(ind.heroAlt || "")}" loading="lazy">` : ""}</figure>
       <p class="dlg-sector" style="color:${esc(ind.color)}">${esc(ind.tag)}</p>
       <h2 class="dlg-title" id="indTitle">${esc(ind.name)}</h2>
       <p class="dlg-summary">${esc(ind.blurb)}</p>
