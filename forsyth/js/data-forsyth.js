@@ -4116,7 +4116,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Leads a whole company: sets strategy, hires the leadership team, and answers to the board — the top job at Forsyth's corporate HQs.",
-   "wage": 190000,
+   "wage": 302600,
    "day": [
     "Set company strategy",
     "Meet with leaders and the board",
@@ -4130,7 +4130,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "adminservicesmgr": {
    "inds": [
@@ -4144,7 +4145,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Runs the behind-the-scenes services that keep an office working — records, mail, facilities, and support staff.",
-   "wage": 100000,
+   "wage": 130600,
    "day": [
     "Plan office services and budgets",
     "Lead support teams",
@@ -4157,7 +4158,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "bizopsspec": {
    "inds": [
@@ -4171,7 +4173,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Keeps company projects and processes running smoothly — a flexible role found in almost every headquarters.",
-   "wage": 75000,
+   "wage": 93300,
    "day": [
     "Track projects and deadlines",
     "Coordinate between teams",
@@ -4184,7 +4186,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "opsresearch": {
    "inds": [
@@ -4199,7 +4202,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Uses math and data models to help companies make better decisions about pricing, routes, staffing, and more.",
-   "wage": 85000,
+   "wage": 87700,
    "day": [
     "Build data models",
     "Test 'what if' scenarios",
@@ -4214,7 +4217,8 @@ window.FOCO = {
    "fcsPathways": [
     "Finance & Accounting",
     "Computer Science & IT"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "budgetanalyst": {
    "inds": [
@@ -4228,7 +4232,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Helps companies and governments plan how to spend money and checks that spending stays on track.",
-   "wage": 80000,
+   "wage": 95600,
    "day": [
     "Review department budgets",
     "Forecast spending",
@@ -4242,7 +4246,8 @@ window.FOCO = {
    "fcsPathways": [
     "Finance & Accounting",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "creditanalyst": {
    "inds": [
@@ -4256,7 +4261,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Decides whether people and businesses are good candidates for loans by studying their finances.",
-   "wage": 75000,
+   "wage": 91100,
    "day": [
     "Review financial statements",
     "Score loan risk",
@@ -4270,7 +4275,8 @@ window.FOCO = {
    "fcsPathways": [
     "Finance & Accounting",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "finmanager": {
    "inds": [
@@ -4284,7 +4290,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Leads a company's money decisions — reporting, investing, and planning for growth.",
-   "wage": 140000,
+   "wage": 185500,
    "day": [
     "Oversee financial reports",
     "Plan investments and budgets",
@@ -4299,7 +4305,8 @@ window.FOCO = {
    "fcsPathways": [
     "Finance & Accounting",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "riskspecialist": {
    "inds": [
@@ -4313,7 +4320,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Spots and measures the risks that could cost a company money — from market swings to bad loans.",
-   "wage": 95000,
+   "wage": 117400,
    "day": [
     "Model financial risks",
     "Monitor markets and credit",
@@ -4328,7 +4335,8 @@ window.FOCO = {
    "fcsPathways": [
     "Finance & Accounting",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "underwriter": {
    "inds": [
@@ -4342,7 +4350,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Decides whether to insure a person or business and what it should cost.",
-   "wage": 72000,
+   "wage": 103600,
    "day": [
     "Review applications",
     "Weigh risk factors",
@@ -4356,7 +4364,8 @@ window.FOCO = {
    "fcsPathways": [
     "Finance & Accounting",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "taxpreparer": {
    "inds": [
@@ -4370,7 +4379,7 @@ window.FOCO = {
    "edu": "cert",
    "years": "Under 1 yr",
    "summary": "Prepares tax returns for people and small businesses — a busy, in-demand role every spring.",
-   "wage": 45000,
+   "wage": 57100,
    "day": [
     "Gather income records",
     "Prepare returns",
@@ -4384,7 +4393,8 @@ window.FOCO = {
    "fcsPathways": [
     "Finance & Accounting",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "hrmanager": {
    "inds": [
@@ -4398,7 +4408,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Leads hiring, pay, benefits, and workplace culture for a company's employees.",
-   "wage": 125000,
+   "wage": 167400,
    "day": [
     "Plan hiring and staffing",
     "Oversee pay and benefits",
@@ -4412,7 +4422,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "hrassistant": {
    "inds": [
@@ -4426,7 +4437,7 @@ window.FOCO = {
    "edu": "assoc",
    "years": "1–2 yrs",
    "summary": "Supports the HR team with employee records, new-hire paperwork, and benefits questions — a common first step into HR.",
-   "wage": 42000,
+   "wage": 49800,
    "day": [
     "Update employee records",
     "Process new hires",
@@ -4439,7 +4450,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "compbenefits": {
    "inds": [
@@ -4453,7 +4465,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Designs fair pay plans and benefits like health insurance and retirement for a company's employees.",
-   "wage": 70000,
+   "wage": 79500,
    "day": [
     "Compare pay to the market",
     "Manage benefit plans",
@@ -4466,7 +4478,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "trainingmgr": {
    "inds": [
@@ -4480,7 +4493,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Leads the programs that help employees learn new skills and grow into leaders.",
-   "wage": 115000,
+   "wage": 146000,
    "day": [
     "Plan training programs",
     "Lead trainers",
@@ -4493,7 +4506,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "trainingspec": {
    "inds": [
@@ -4507,7 +4521,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Builds and teaches workplace training — from onboarding new hires to teaching new software.",
-   "wage": 62000,
+   "wage": 75600,
    "day": [
     "Create training materials",
     "Lead workshops",
@@ -4520,7 +4534,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "marketingmgr": {
    "inds": [
@@ -4534,7 +4549,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Leads the strategy behind a company's brand, ads, and campaigns.",
-   "wage": 140000,
+   "wage": 171200,
    "day": [
     "Plan marketing campaigns",
     "Lead creative and digital teams",
@@ -4549,7 +4564,8 @@ window.FOCO = {
    "fcsPathways": [
     "Marketing",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "prmanager": {
    "inds": [
@@ -4563,7 +4579,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Shapes how the public and media see a company and leads its communications team.",
-   "wage": 120000,
+   "wage": 152000,
    "day": [
     "Plan communication strategy",
     "Work with reporters",
@@ -4577,7 +4593,8 @@ window.FOCO = {
    "fcsPathways": [
     "Digital Media & Communications",
     "Marketing"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "prspecialist": {
    "inds": [
@@ -4591,7 +4608,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Writes news releases, social posts, and speeches that tell a company's story.",
-   "wage": 62000,
+   "wage": 87700,
    "day": [
     "Write releases and posts",
     "Pitch stories to media",
@@ -4605,7 +4622,8 @@ window.FOCO = {
    "fcsPathways": [
     "Digital Media & Communications",
     "Marketing"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "salesmgr": {
    "inds": [
@@ -4619,7 +4637,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Leads a sales team, sets goals, and builds relationships with big customers.",
-   "wage": 125000,
+   "wage": 174800,
    "day": [
     "Set sales goals",
     "Coach the sales team",
@@ -4634,7 +4652,8 @@ window.FOCO = {
    "fcsPathways": [
     "Marketing",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "eventplanner": {
    "inds": [
@@ -4648,7 +4667,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Plans conferences, company meetings, and events — from the venue to the last detail.",
-   "wage": 52000,
+   "wage": 51100,
    "day": [
     "Book venues and vendors",
     "Manage event budgets",
@@ -4662,7 +4681,8 @@ window.FOCO = {
    "fcsPathways": [
     "Marketing",
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "lawyer": {
    "inds": [
@@ -4676,7 +4696,7 @@ window.FOCO = {
    "edu": "adv",
    "years": "7 yrs",
    "summary": "Advises companies and people on the law, writes contracts, and represents clients in disputes.",
-   "wage": 140000,
+   "wage": 195200,
    "day": [
     "Research the law",
     "Draft contracts",
@@ -4689,7 +4709,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "paralegal": {
    "inds": [
@@ -4703,7 +4724,7 @@ window.FOCO = {
    "edu": "assoc",
    "years": "2 yrs",
    "summary": "Helps lawyers research cases, organize documents, and prepare for trials and deals.",
-   "wage": 55000,
+   "wage": 74300,
    "day": [
     "Research cases",
     "Draft legal documents",
@@ -4716,7 +4737,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "legalassistant": {
    "inds": [
@@ -4730,7 +4752,7 @@ window.FOCO = {
    "edu": "assoc",
    "years": "1–2 yrs",
    "summary": "Keeps a law office running — scheduling, preparing documents, and supporting attorneys.",
-   "wage": 45000,
+   "wage": 58100,
    "day": [
     "Prepare legal paperwork",
     "Manage schedules and filings",
@@ -4743,7 +4765,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "complianceofficer": {
    "inds": [
@@ -4757,7 +4780,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Makes sure a company follows the laws and rules for its industry.",
-   "wage": 72000,
+   "wage": 80400,
    "day": [
     "Review policies and records",
     "Train staff on rules",
@@ -4770,7 +4793,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "itmanager": {
    "inds": [
@@ -4785,7 +4809,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Leads a company's technology team and plans the systems everyone depends on.",
-   "wage": 165000,
+   "wage": 190200,
    "day": [
     "Plan tech projects and budgets",
     "Lead IT staff",
@@ -4799,7 +4823,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Computer Science & IT"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "systemsanalyst": {
    "inds": [
@@ -4814,7 +4839,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Connects business needs and technology — figuring out which systems a company needs and how to make them work.",
-   "wage": 100000,
+   "wage": 117100,
    "day": [
     "Study how teams work",
     "Design system changes",
@@ -4828,7 +4853,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Computer Science & IT"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "qatester": {
    "inds": [
@@ -4843,7 +4869,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Finds bugs before customers do by testing apps and software.",
-   "wage": 95000,
+   "wage": 109000,
    "day": [
     "Write test plans",
     "Run and automate tests",
@@ -4856,7 +4882,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Computer Science & IT"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "dba": {
    "inds": [
@@ -4871,7 +4898,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Keeps a company's data organized, backed up, fast, and secure.",
-   "wage": 95000,
+   "wage": 111100,
    "day": [
     "Monitor databases",
     "Run backups",
@@ -4884,7 +4911,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Computer Science & IT"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "dbarchitect": {
    "inds": [
@@ -4899,7 +4927,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Designs how a company stores and connects its data so it can grow.",
-   "wage": 130000,
+   "wage": 147700,
    "day": [
     "Design data systems",
     "Plan data security",
@@ -4912,7 +4940,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Computer Science & IT"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "webdev": {
    "inds": [
@@ -4927,7 +4956,7 @@ window.FOCO = {
    "edu": "assoc",
    "years": "2 yrs",
    "summary": "Builds and maintains websites and web apps that companies use every day.",
-   "wage": 78000,
+   "wage": 96800,
    "day": [
     "Code web pages",
     "Fix bugs",
@@ -4942,7 +4971,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Computer Science & IT"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "purchasingmgr": {
    "inds": [
@@ -4956,7 +4986,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Leads the team that buys the materials, equipment, and services a company needs.",
-   "wage": 130000,
+   "wage": 162900,
    "day": [
     "Negotiate big contracts",
     "Lead buyers",
@@ -4969,7 +4999,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "buyer": {
    "inds": [
@@ -4983,7 +5014,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Finds suppliers, compares prices, and buys what a company needs at the best value.",
-   "wage": 65000,
+   "wage": 83300,
    "day": [
     "Compare suppliers",
     "Place orders",
@@ -4997,7 +5028,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "procurementclerk": {
    "inds": [
@@ -5011,7 +5043,7 @@ window.FOCO = {
    "edu": "cert",
    "years": "Under 1 yr",
    "summary": "Handles purchase orders and tracks deliveries — an entry point into purchasing.",
-   "wage": 45000,
+   "wage": 52300,
    "day": [
     "Process purchase orders",
     "Track deliveries",
@@ -5024,7 +5056,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "facilitiesmgr": {
    "inds": [
@@ -5038,7 +5071,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Keeps offices and campuses safe, comfortable, and running — from HVAC to moves.",
-   "wage": 100000,
+   "wage": 129300,
    "day": [
     "Plan building maintenance",
     "Manage vendors",
@@ -5051,7 +5084,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Business & Entrepreneurship"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "architect": {
    "inds": [
@@ -5065,7 +5099,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "5 yrs",
    "summary": "Designs buildings — from offices to schools — balancing looks, safety, and budget.",
-   "wage": 85000,
+   "wage": 117700,
    "day": [
     "Sketch and model designs",
     "Meet with clients",
@@ -5079,7 +5113,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Engineering & Technology"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "aemanager": {
    "inds": [
@@ -5093,7 +5128,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs + experience",
    "summary": "Leads teams of engineers or architects and keeps big projects on time and budget.",
-   "wage": 155000,
+   "wage": 167400,
    "day": [
     "Plan projects and budgets",
     "Lead technical teams",
@@ -5106,7 +5141,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Engineering & Technology"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "archdrafter": {
    "inds": [
@@ -5120,7 +5156,7 @@ window.FOCO = {
    "edu": "assoc",
    "years": "2 yrs",
    "summary": "Turns architects' and engineers' ideas into detailed CAD drawings for buildings and roads.",
-   "wage": 60000,
+   "wage": 78900,
    "day": [
     "Create CAD drawings",
     "Update plans",
@@ -5134,7 +5170,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Engineering & Technology"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "civileng": {
    "inds": [
@@ -5148,7 +5185,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Designs roads, bridges, water systems, and site plans for a growing county like Forsyth.",
-   "wage": 90000,
+   "wage": 102500,
    "day": [
     "Design site and road plans",
     "Visit job sites",
@@ -5162,7 +5199,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Engineering & Technology"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "envscientist": {
    "inds": [
@@ -5176,7 +5214,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Studies air, water, and soil to protect people and nature — often as a consultant to companies.",
-   "wage": 70000,
+   "wage": 101600,
    "day": [
     "Collect field samples",
     "Analyze lab results",
@@ -5189,7 +5227,8 @@ window.FOCO = {
    "fcsPathways": [
     "Biotechnology",
     "Public Health"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   },
   "surveyor": {
    "inds": [
@@ -5203,7 +5242,7 @@ window.FOCO = {
    "edu": "bach",
    "years": "4 yrs",
    "summary": "Measures land and sets property lines for new homes, roads, and developments.",
-   "wage": 65000,
+   "wage": 71900,
    "day": [
     "Measure land with GPS and drones",
     "Map property lines",
@@ -5216,7 +5255,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Engineering & Technology"
-   ]
+   ],
+   "wageSource": "JobsEQ (Georgia)"
   }
  },
  "industries": [
