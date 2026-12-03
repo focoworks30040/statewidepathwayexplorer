@@ -821,7 +821,7 @@
       if (state.localOnly && !c.local) return false;
       if (state.hdOnly && !isHighDemand(c)) return false;
       if (q) {
-        const hay = [c.title, c.summary, ...c.inds.map((i) => indById[i].name), c.learn, c.dayText, c.tcsg, c.usg, ...(c.day || []), ...(c.fcsPathways || []), ...(c.employers || [])].join(" ").toLowerCase();
+        const hay = [c.title, c.summary, ...c.inds.map((i) => indById[i].name), c.learn, c.dayText, c.tcsg, c.usg, c.lanierPath, c.ungPath, ...(c.day || []), ...(c.fcsPathways || []), ...(c.employers || [])].join(" ").toLowerCase();
         if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -871,15 +871,21 @@
     steps.push({ h: "In high school · Forsyth County Schools CTAE pathways", html: hs.length
       ? `${pathwayButtons(hs)}<span>Select a pathway to see which high schools offer it. Ask about Dual Enrollment to earn college credit early.</span>`
       : `<span>Ask your counselor about related CTAE pathways and Dual Enrollment.</span>` });
+    // A written Lanier/UNG route (lanierPath, ungPath) shows when a career has no program buttons for that school.
+    const routeStep = (school, text) => ({ h: SCHOOLS[school].name, html: `<span>${esc(text)}</span><a class="link path-more" href="${esc(SCHOOLS[school].programsUrl || SCHOOLS[school].site)}" target="_blank" rel="noopener">See ${school === "lanier" ? "Lanier Tech" : "UNG"} programs <span aria-hidden="true">↗</span></a>` });
     if (c.local) {
       const by = (school) => c.programs.filter((p) => p.school === school).map((p) => p.name);
       const lanier = by("lanier"), ung = by("ung");
       if (lanier.length) steps.push({ h: "Lanier Technical College", html: programButtons("lanier", lanier) });
+      else if (c.lanierPath) steps.push(routeStep("lanier", c.lanierPath));
       if (ung.length) steps.push({ h: "University of North Georgia", html: programButtons("ung", ung) });
+      else if (c.ungPath) steps.push(routeStep("ung", c.ungPath));
       steps.push({ h: "Start your career", t: `${c.title}. Recommended route: ${c.learn}.` });
     } else {
-      if (c.tcsg) steps.push({ h: "Technical college", t: `${c.tcsg}. Ask Lanier Technical College what it offers.` });
-      if (c.usg) steps.push({ h: "University", t: c.usg });
+      if (c.lanierPath) steps.push(routeStep("lanier", c.lanierPath));
+      else if (c.tcsg) steps.push({ h: "Technical college", t: `${c.tcsg}. Ask Lanier Technical College what it offers.` });
+      if (c.ungPath) steps.push(routeStep("ung", c.ungPath));
+      else if (c.usg) steps.push({ h: "University", t: c.usg });
       steps.push({ h: "Start your career", t: `${c.title}, about ${c.years} of training after high school.` });
     }
     return steps;

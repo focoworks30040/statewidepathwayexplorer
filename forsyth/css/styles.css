@@ -895,3 +895,7 @@ a.hd-key span, a.hd-badge span { margin-left: 4px; font-size: 0.9em; }
 .hs-guide-list__school { display: inline-flex; align-items: center; gap: 12px; min-width: 0; }
 .hs-name { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
 .feeder-list li .hs-logo--initials { color: #fff; font-size: 11px; text-align: center; }
+
+/* "See Lanier Tech / UNG programs" link under a written route on career cards */
+.path .path-more { display: inline-block; margin-top: 4px; font-size: 14px; }
+.path .path-more span { display: inline; color: inherit; font-size: inherit; }

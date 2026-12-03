@@ -1402,7 +1402,9 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Marketing"
-   ]
+   ],
+   "lanierPath": "Business Management (degree/diploma); diploma includes Principles of Marketing and Professional Selling",
+   "ungPath": "Marketing (B.B.A.); internships and American Marketing Association student chapter"
   },
   "softwaredev": {
    "title": "Software Developer",
@@ -1871,7 +1873,9 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Artificial Intelligence"
-   ]
+   ],
+   "lanierPath": "Artificial Intelligence and Automation certificate (AI in manufacturing systems)",
+   "ungPath": "Computer Science"
   },
   "graphicdesigner": {
    "title": "Graphic Designer",
@@ -1970,7 +1974,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Allied Health & Medicine"
-   ]
+   ],
+   "ungPath": "Pre-Medicine advising (any major; biology common); Pre-Anesthesiologist Assistant track"
   },
   "surgeon": {
    "title": "Surgeon",
@@ -2175,7 +2180,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Allied Health & Medicine"
-   ]
+   ],
+   "lanierPath": "Surgical Technology"
   },
   "sterileproc": {
    "title": "Sterile Processing Technician",
@@ -2349,7 +2355,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Sports Medicine"
-   ]
+   ],
+   "ungPath": "Kinesiology (B.S.), Exercise Science concentration → M.S. Athletic Training (2 yrs, 60 hrs, Dahlonega, cohort)"
   },
   "ot": {
    "title": "Occupational Therapist",
@@ -2927,7 +2934,9 @@ window.FOCO = {
    "fcsPathways": [
     "Finance & Accounting"
    ],
-   "soc": "13-2011"
+   "soc": "13-2011",
+   "lanierPath": "Accounting degree, diploma, and Office Accounting Specialist certificate",
+   "ungPath": "Accounting (B.B.A.) → Master of Accountancy (M.Acc.); 4+1 early-acceptance option"
   },
   "finanalyst": {
    "title": "Financial Analyst",
@@ -2984,7 +2993,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Finance & Accounting"
-   ]
+   ],
+   "ungPath": "Mathematics (B.S.) plus finance/economics coursework"
   },
   "fintechdev": {
    "title": "FinTech Developer",
@@ -3828,7 +3838,8 @@ window.FOCO = {
    ],
    "fcsPathways": [
     "Engineering & Technology"
-   ]
+   ],
+   "lanierPath": "Welding and Joining Technology; Precision Machining and Manufacturing; Mechatronics Technology"
   },
   "pressoperator": {
    "inds": [
@@ -4159,7 +4170,9 @@ window.FOCO = {
    "fcsPathways": [
     "Business & Entrepreneurship"
    ],
-   "wageSource": "JobsEQ (Georgia)"
+   "wageSource": "JobsEQ (Georgia)",
+   "lanierPath": "Business Management; Business Technology",
+   "ungPath": "Management (B.B.A.) at the Cumming campus and online; Technology Management (B.A.S.) for those with a technical associate degree"
   },
   "bizopsspec": {
    "inds": [
@@ -5114,7 +5127,8 @@ window.FOCO = {
    "fcsPathways": [
     "Engineering & Technology"
    ],
-   "wageSource": "JobsEQ (Georgia)"
+   "wageSource": "JobsEQ (Georgia)",
+   "lanierPath": "Architectural drafting coursework to build CAD/design skills"
   },
   "aemanager": {
    "inds": [
@@ -5142,7 +5156,9 @@ window.FOCO = {
    "fcsPathways": [
     "Engineering & Technology"
    ],
-   "wageSource": "JobsEQ (Georgia)"
+   "wageSource": "JobsEQ (Georgia)",
+   "lanierPath": "Drafting or engineering technology as a hands-on start",
+   "ungPath": "Regents' Engineering Pathway: transfer to Georgia Southern, Georgia Tech, Kennesaw State, or Mercer"
   },
   "archdrafter": {
    "inds": [
@@ -5171,7 +5187,8 @@ window.FOCO = {
    "fcsPathways": [
     "Engineering & Technology"
    ],
-   "wageSource": "JobsEQ (Georgia)"
+   "wageSource": "JobsEQ (Georgia)",
+   "lanierPath": "Architectural and Engineering Drawing Technology degree"
   },
   "civileng": {
    "inds": [
