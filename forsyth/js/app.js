@@ -78,7 +78,8 @@
   const programCount = (ind) => Object.values(ind.programs).reduce((a, x) => a + x.length, 0);
 
   // ── Videos ──────────────────────────────────────────────
-  const VIDEOS = (window.VIDEOS || []).filter((v) => CAREERS[v.career]);
+  // Example (AI sample) videos stay in data-videos.js but are never shown; only real videos appear.
+  const VIDEOS = (window.VIDEOS || []).filter((v) => CAREERS[v.career] && !v.example);
   const SAMPLES = window.SHOW_SAMPLE_VIDEOS ? (window.SAMPLE_VIDEOS || []).filter((v) => CAREERS[v.career]) : [];
   // A real video takes the place of the sample slot for the same career, keeping its position.
   const usedVideos = new Set();
@@ -664,6 +665,7 @@
   function renderGradFilters() {
     const used = [...new Set(ALL_VIDEOS.map((v) => CAREERS[v.career].inds[0]))];
     const box = $("#gradFilters");
+    if (!box) return;
     box.innerHTML = [`<button class="chip" type="button" data-g-sector="all">All</button>`]
       .concat(INDUSTRIES.filter((s) => used.includes(s.id)).map((s) => `<button class="chip" type="button" data-g-sector="${s.id}">${esc(s.name)}</button>`)).join("");
     box.addEventListener("click", (e) => {
@@ -675,6 +677,7 @@
   }
 
   function renderGrads() {
+    if (!$("#gradRail")) return;
     document.querySelectorAll("[data-g-sector]").forEach((b) => b.classList.toggle("is-on", b.dataset.gSector === gradSector));
     const list = ALL_VIDEOS.filter((v) => gradSector === "all" || CAREERS[v.career].inds.includes(gradSector));
     $("#gradRail").innerHTML = list.map(gradCard).join("") + `

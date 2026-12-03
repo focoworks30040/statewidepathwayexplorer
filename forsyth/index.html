@@ -23,7 +23,6 @@
       <nav aria-label="Primary">
         <ul class="global-nav__links">
           <li><a href="#dream">Explore</a></li>
-          <li><a href="#grads">Meet Grads</a></li>
           <li><a href="#industries">Top Industries</a></li>
           <li><a href="#library">All Careers</a></li>
           <li><a href="#local">Schools &amp; Employers</a></li>
@@ -74,7 +73,6 @@
     <nav class="anchor-nav" aria-label="Sections">
       <div class="wrap anchor-nav__inner">
         <a href="#dream">Dream bigger</a>
-        <a href="#grads">Meet recent grads</a>
         <a href="#industries">Top industries</a>
         <a href="#library">Career library</a>
         <a href="#local">Schools &amp; employers</a>
@@ -110,24 +108,6 @@
       </div>
     </section>
 
-    <!-- Recent grad videos -->
-    <section class="band" id="grads">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <p class="kicker">Meet recent grads</p>
-            <h2 class="feature-heading">Hear it from people who just started.</h2>
-          </div>
-          <div class="carousel-controls">
-            <button class="round-btn" type="button" data-rail="gradRail" data-dir="-1" aria-label="Scroll videos left">‹</button>
-            <button class="round-btn" type="button" data-rail="gradRail" data-dir="1" aria-label="Scroll videos right">›</button>
-          </div>
-        </div>
-        <p class="body section-intro">Short videos from young people a few years out of high school. They talk about where they trained, how they got hired, and what the job is really like.</p>
-        <div class="filter-row" id="gradFilters" role="group" aria-label="Filter videos by industry"></div>
-      </div>
-      <div class="grad-rail" id="gradRail"></div>
-    </section>
 
     <!-- Top industries -->
     <section class="band band--mist" id="industries">
@@ -213,6 +193,41 @@
         </div>
       </div>
     </section>
+
+    <!-- Recent grads: coming-soon note. To bring back the full video section, replace this
+         section with the commented-out one below and restore the two "#grads" nav links. -->
+    <section class="band band--tight" id="grads">
+      <div class="wrap">
+        <div class="grads-soon">
+          <p class="kicker">Meet recent grads</p>
+          <h2 class="grads-soon__title">Real stories from Forsyth grads are coming soon.</h2>
+          <p class="grads-soon__text">Short videos from young people a few years out of high school, on where they trained, how they got hired, and what the job is really like.</p>
+          <!-- Add the nomination form URL to href and remove "hidden" to show this link. -->
+          <p class="grads-soon__cta" id="gradNominate" hidden>Know a recent grad who loves their job? <a href="#" target="_blank" rel="noopener">Nominate them <span aria-hidden="true">↗</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full recent grad video section (hidden until real videos are ready)
+    Recent grad videos
+    <section class="band" id="grads">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Meet recent grads</p>
+            <h2 class="feature-heading">Hear it from people who just started.</h2>
+          </div>
+          <div class="carousel-controls">
+            <button class="round-btn" type="button" data-rail="gradRail" data-dir="-1" aria-label="Scroll videos left">‹</button>
+            <button class="round-btn" type="button" data-rail="gradRail" data-dir="1" aria-label="Scroll videos right">›</button>
+          </div>
+        </div>
+        <p class="body section-intro">Short videos from young people a few years out of high school. They talk about where they trained, how they got hired, and what the job is really like.</p>
+        <div class="filter-row" id="gradFilters" role="group" aria-label="Filter videos by industry"></div>
+      </div>
+      <div class="grad-rail" id="gradRail"></div>
+    </section>
+    -->
 
     <!-- Parents -->
     <section class="band" id="parents">
