@@ -13006,6 +13006,2539 @@ window.FOCO = {
      ]
     }
    ]
+  },
+  "pro": {
+   "source": "TCSG professional services & HQ programs list",
+   "note": "Program names link to each college's page; where a program had no working college link, it goes to the college's website. Distances are straight-line miles from the center of Forsyth County to each college's closest campus.",
+   "colleges": [
+    {
+     "name": "Lanier Technical College",
+     "city": "Gainesville",
+     "site": "https://www.laniertech.edu/",
+     "nearestCampus": "Cumming",
+     "miles": 2,
+     "logo": "img/logos/lanier.png",
+     "programs": [
+      {
+       "name": "Accounting Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Business Management Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Supervisor/Management Specialist Certificate (SS31)",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Business Technology Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Executive Administrative Assistant Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Project Management Assistant Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Social Media Specialist Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Criminal Justice Technology Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Criminal Justice Specialist Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Emergency Management Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Fire Science Technology Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Fire & Emergency Services Occupation Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Firefighter/EMSP Diploma",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Interiors Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Early Childhood Care and Education Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Hair Designer Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Master Cosmetology Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Salon and Spa Support Specialist Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Culinary Arts Degree",
+       "url": "https://www.laniertech.edu/programs/"
+      },
+      {
+       "name": "Esthetician Certificate",
+       "url": "https://www.laniertech.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Gwinnett Technical College",
+     "city": "Lawrenceville",
+     "site": "https://www.gwinnetttech.edu/",
+     "nearestCampus": "Alpharetta",
+     "miles": 14,
+     "logo": "img/logos/gwinnett.png",
+     "logoBg": "#0a2c74",
+     "programs": [
+      {
+       "name": "Accounting Technology, AAS",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Accounting Diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Computerized Accounting Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Office Accounting Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Payroll Accounting Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Tax Preparation Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Business Management General Mgt. Human Resource Mgt. Logistics Mgt. and Operations Mgt., AAS",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Business Management Diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Human Resource Management Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Logistics Management Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Management and Leadership Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Small Business Owner Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Business Technology, AAS",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Human Resources Administrative Assistant Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Executive Administrative Assistant Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Project Management Assistant Certificate",
+       "url": null
+      },
+      {
+       "name": "Microsoft Office Applications Professional Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Culinary Arts Diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Baking and Pastry Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Prep Cook Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "GFA Film & Television Production",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "GFA Film & Television Post-Production",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Hotel Restaurant and Tourism Management, AAS",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Event Coordinator Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Food and Beverage Director Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Travel Agency Operations Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "A.S. General Business",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Marketing Management: Entrepreneurship Professional Selling Social Media Marketing Sports Marketing, AAS",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Call Center Insurance Marketing Representative Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Entrepreneurship Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Marketing Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Social Media Marketing Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Sports Management Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Small Business Marketing Manager Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Early Childhood Care and Education Diploma",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Child Development Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Early Childhood Care and Education Basics Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Advanced Child Development Specialist",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Barbering for Cosmetologists, Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Cosmetology for Licensure, Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Salon and Spa Support Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "A. S. Criminal Justice",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Criminal Justice Fundamentals Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Criminal Justice Technology, AAS",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Advanced Criminal Justice Specialist Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Environmental Horticulture, AAS",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Floral Designer Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Landscape Installation Technician Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      },
+      {
+       "name": "Sustainable Urban Agriculture Technician Certificate",
+       "url": "https://gwinnetttech.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Chattahoochee Technical College",
+     "city": "Marietta",
+     "site": "https://www.chattahoocheetech.edu/",
+     "nearestCampus": "Canton",
+     "miles": 21,
+     "logo": "img/logos/chattahoochee.png",
+     "programs": [
+      {
+       "name": "Accounting",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Business Management",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Business Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Criminal Justice Technology",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Marketing Management",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Paralegal Studies",
+       "url": "https://www.chattahoocheetech.edu/"
+      },
+      {
+       "name": "Supply Chain Management and Logistics",
+       "url": "https://www.chattahoocheetech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Georgia Piedmont Technical College",
+     "city": "Clarkston",
+     "site": "https://www.gptc.edu/",
+     "nearestCampus": "Clarkston",
+     "miles": 30,
+     "logo": "img/logos/georgia-piedmont.png",
+     "programs": [
+      {
+       "name": "3D Modeling and Rendering Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Cosmetology Diploma",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Cosmetology Instructor Training Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Advanced Carpentry Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Advanced Shielded Metal Arc Welder Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Air Conditioning Technology Diploma",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Animation Technology Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Apartment Maintenance Techncian TCC Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Auto Electrical/Electronic Systems Technician Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Automotive Climate Control Technician Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Automotive Fundamentals Diploma",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Carpentry Technology Diploma",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Commercial Refrigeration Associate of Applied Science Degree",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Computer Engineering Technology Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Crime Scene Investigation Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Criminal Justice Fundamentals Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Criminal Justice Technology Diploma",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Design and Media Production Technology Associate of Applied Science Degree",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Design and Media Production Technology Diploma",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Drafter’s Assistant Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Drafting Technology Associate of Applied Science Degree",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Electrical and Computer Engineering Technology Associate of Applied Science Degree",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Electrical Lineworker Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Film Production: Administrative Assistant I Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Forest Technician Assistant Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Industrial Systems Technology Associate of Applied Science Degree",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Logistics and Supply Chain Management Associate of Applied Science Degree",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Logistics Management Specialist Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Mechatronics Technology Diploma",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Mobile Electronics Technician Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Motion Graphics Assistant Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Natural Gas Technician",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Network Specialist Technical Certificate",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Precision Machining and Manufacturing Diploma",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      },
+      {
+       "name": "Recording Arts Technology Associate of Applied Science Degree",
+       "url": "https://www.gptc.edu/?utm_source=google&utm_campaign=&utm_medium=cpc&utm_content=&utm_term=georgia%20piedmont&gad_source=1&gad_campaignid=24031195439&gbraid=0AAAAACU--fwt2oBlkY92aBB-RECsGDpje&gclid=CjwKCAjwtp7VBhBjEiwAJfpV-0DLn1PZu_RbHPEeoh_aqKUMcw44z7oB1CfGD1wKHJd0ssHzv_0_FxoCJgAQAvD_BwE"
+      }
+     ]
+    },
+    {
+     "name": "Athens Technical College",
+     "city": "Athens",
+     "site": "https://www.athenstech.edu/",
+     "nearestCampus": "Monroe",
+     "miles": 38,
+     "logo": "img/logos/athens.png",
+     "programs": [
+      {
+       "name": "Accounting Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Baking and Pastry Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Barber II TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Barbering Assistant TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Barbering Fundamentals TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Barbering for Cosmetologists TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Catering Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Child Development Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Computerized Accounting Specialist",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Conservation Law Enforcement Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Consumer Economics Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Cosmetology for Licensure TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Criminal Justice Fundamentals TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Criminal Justice Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Criminal Justice Technology Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Criminal Justice Technology Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Culinary Arts Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Culinary Arts Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Culinary Nutrition Assistant TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Domestic and Family Violence TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "E-Commerce Marketer TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Early Childhood Care and Education Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Early Childhood Care and Education Basics TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Early Childhood Care and Education Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Entrepreneurship TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Esthetician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Event Coordinator TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Food Production Worker I TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Food and Beverage Director TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Front Office Manager TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Hair Designer TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Hospitality Customer Service Provider TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Hospitality Industry Human Resources Assistant TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Hospitality Operations Associate TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Hotel Management Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Hotel, Restaurant, and Tourism Management Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Hotel, Restaurant, and Tourism Management Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Human Resource Management Specialist",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Interior Design Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Interior Design Color Consultant TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Interior Design Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Interior Design Sales Consultant TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Interiors Specifier TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Interiors Technology TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Kitchen and Bath Designer TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Management and Leadership TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Marketing Management Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Marketing Management Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Master Barber TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Office Accounting Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Paralegal Studies Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Paralegal Studies Post Baccalaureate TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Payroll Accounting Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Prep Cook TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Regulatory Compliance Technician TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Restaurant Manager TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Retail Merchandise Manager TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Salon and Spa Support Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Small Business Marketing Manager TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Social Media Marketing TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Social Work Assistant Associate Degree",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Social Work Assistant Diploma",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Technical Specialist TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      },
+      {
+       "name": "Travel and Tourism Associate TCC",
+       "url": "https://athenstech.smartcatalogiq.com/2026-2027-catalog-with-current-changes/catalog"
+      }
+     ]
+    },
+    {
+     "name": "Atlanta Technical College",
+     "city": "Atlanta",
+     "site": "https://atlantatech.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 39,
+     "logo": "img/logos/atlanta.png",
+     "programs": [
+      {
+       "name": "Accounting",
+       "url": null
+      },
+      {
+       "name": "Barber II TCC",
+       "url": null
+      },
+      {
+       "name": "Barbering Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Barbering Instructor Training TCC",
+       "url": null
+      },
+      {
+       "name": "Barbering for Cosmetologists TCC",
+       "url": null
+      },
+      {
+       "name": "Master Barber TCC",
+       "url": null
+      },
+      {
+       "name": "Business Management AAS",
+       "url": null
+      },
+      {
+       "name": "Business Management Diploma",
+       "url": null
+      },
+      {
+       "name": "Human Resource Management Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Organization Leadership Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Service Supervision Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Administrative Support Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Assistant Office Manager TCC",
+       "url": null
+      },
+      {
+       "name": "Business Analytics TCC",
+       "url": null
+      },
+      {
+       "name": "Business Technology AAS",
+       "url": null
+      },
+      {
+       "name": "Business Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Executive Administrative Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Human Resources Administrative Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Social Media Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Cosmetology Instructor Training TCC",
+       "url": null
+      },
+      {
+       "name": "Cosmetology for Licensure TCC",
+       "url": null
+      },
+      {
+       "name": "Esthetician TCC",
+       "url": null
+      },
+      {
+       "name": "Hair Designer TCC",
+       "url": null
+      },
+      {
+       "name": "Nail Technician TCC",
+       "url": null
+      },
+      {
+       "name": "Salon and Spa Support Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Criminal Investigation Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Criminal Justice Fundamentals TCC",
+       "url": null
+      },
+      {
+       "name": "Criminal Justice Technology AAS",
+       "url": null
+      },
+      {
+       "name": "Criminal Justice Technology Diploma",
+       "url": null
+      },
+      {
+       "name": "Criminal Justice Technology Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Homeland Security TCC",
+       "url": null
+      },
+      {
+       "name": "Culinary Arts AAS",
+       "url": null
+      },
+      {
+       "name": "Culinary Arts Diploma",
+       "url": null
+      },
+      {
+       "name": "Culinary Nutrition Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Food Production Worker I TCC",
+       "url": null
+      },
+      {
+       "name": "Prep Cook TCC",
+       "url": null
+      },
+      {
+       "name": "Early Childhood Care and Education AAS",
+       "url": null
+      },
+      {
+       "name": "Early Childhood Care and Education Basics TCC",
+       "url": null
+      },
+      {
+       "name": "Early Childhood Care and Education Diploma",
+       "url": null
+      },
+      {
+       "name": "Early Childhood Exceptionalities TCC",
+       "url": null
+      },
+      {
+       "name": "Early Childhood Program Administration TCC",
+       "url": null
+      },
+      {
+       "name": "Infant/Toddler Child Care Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Fire Science Technology",
+       "url": null
+      },
+      {
+       "name": "Event Coordinator TCC",
+       "url": null
+      },
+      {
+       "name": "Food and Beverage Director TCC",
+       "url": null
+      },
+      {
+       "name": "Front Office Manager TCC",
+       "url": null
+      },
+      {
+       "name": "Hospitality Industry Human Resources Assistant TCC",
+       "url": null
+      },
+      {
+       "name": "Hotel Management Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Hotel/Restaurant/Tourism Management AAS",
+       "url": null
+      },
+      {
+       "name": "Hotel/Restaurant/Tourism Management Diploma",
+       "url": null
+      },
+      {
+       "name": "Restaurant Manager TCC",
+       "url": null
+      },
+      {
+       "name": "Travel Agency Operations Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Certified Customer Service Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Entrepreneurship TCC",
+       "url": null
+      },
+      {
+       "name": "Marketing Management AAS",
+       "url": null
+      },
+      {
+       "name": "Marketing Management Diploma",
+       "url": null
+      },
+      {
+       "name": "Marketing Specialist TCC",
+       "url": null
+      },
+      {
+       "name": "Sales Professional TCC",
+       "url": null
+      },
+      {
+       "name": "Small Business Marketing Manager TCC",
+       "url": null
+      },
+      {
+       "name": "Small Business Ownership TCC",
+       "url": null
+      },
+      {
+       "name": "Sports Management TCC",
+       "url": null
+      },
+      {
+       "name": "Paralegal Studies AAS",
+       "url": null
+      },
+      {
+       "name": "Paralegal Studies Professional TCC",
+       "url": null
+      }
+     ]
+    },
+    {
+     "name": "North Georgia Technical College",
+     "city": "Clarkesville",
+     "site": "https://www.northgatech.edu/",
+     "nearestCampus": "Clarkesville",
+     "miles": 43,
+     "logo": "img/logos/north-georgia.png",
+     "programs": [
+      {
+       "name": "Accounting and Business Degree",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Criminal Justice Degree",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Social Work Assistant (SW23) Degree",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Early Childhood Degree",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Funeral Service Degree",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Culinary Diploma",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Cosmetology Certificate",
+       "url": "https://northgatech.edu/academic-programs/"
+      },
+      {
+       "name": "Photography Certificate",
+       "url": "https://northgatech.edu/academic-programs/"
+      }
+     ]
+    },
+    {
+     "name": "West Georgia Technical College",
+     "city": "Waco",
+     "site": "https://www.westgatech.edu/",
+     "nearestCampus": "Douglasville",
+     "miles": 49,
+     "logo": "img/logos/west-georgia.png",
+     "programs": [
+      {
+       "name": "AS in General Studies - Criminal Justice Specializationopens",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Criminal Justice Technology AAS Degree (CJT3)",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Criminal Justice Diploma",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Fire Science Technology AAS Degree",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Culinary Arts AAS Degree (CA43)",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Baking and Pastry Specialist",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Master Cosmetology",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Esthetician Certificate",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Hair Designer Certificate",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Hotel, Restaurant, Tourism Management AAS Degree",
+       "url": "https://www.westgatech.edu/"
+      },
+      {
+       "name": "Event Coordinator",
+       "url": "https://www.westgatech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Georgia Northwestern Technical College",
+     "city": "Rome",
+     "site": "https://www.gntc.edu/",
+     "nearestCampus": "Calhoun",
+     "miles": 51,
+     "logo": "img/logos/georgia-northwestern.png",
+     "programs": [
+      {
+       "name": "Accounting (AC13) DegreeC",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Payroll Accounting Specialist (PA61) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Tax Preparation Specialist (TPS1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Applied Technical Management (AS33)",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Business Management (MD13) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Computer Support Specialist (CS23) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Cybersecurity (IS23) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Networking Specialist (NS13) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Website Design/Development (IS53) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Computer Support Specialist (CS14) Diploma",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "CISCO Network Specialist (CN71) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Computer Forensics and Security Specialist (CF51) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Human Resource Management Specialist (HRM1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Operations Management Specialist (OM11) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Small Business Management Specialist (SB41) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Supervisor/Management Specialist (SS31) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Master Cosmetology (CGL1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Hair Designer (HD21) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Nail Technician (NT11) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Salon and Spa Support Specialist (ST11) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Business Healthcare Technology (BHT3) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Healthcare Billing and Coding Specialist (HBC1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Healthcare Informatics Specialist (HIS1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Healthcare Practice Manager (HPM1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Healthcare Reimbursement and Compliance Specialist (HRA1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Medical Coding (MC41) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Human Resources Administrative Assistant (HR11) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Project Management Assistant (PM71) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Social Media Specialist (SMS1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Marketing (MM13) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Certified Customer Service Specialist (CC81) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Entrepreneurship (EN11) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Marketing Specialist (MS21) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Supply Chain Management and Logistics (SC33) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Logistics Management Specialist (LM21) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Technical Management Specialist (TMS1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Technical Specialist (TC31) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Criminal Justice Technology (CJT3) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Crime Scene Investigation (CB71) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Criminal Justice Specialist (CJ21) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Culinary Arts (CA43) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Food Production Worker I (FPW1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Prep Cook (PC51) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Early Childhood Care and Education (EC13) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Child Development Specialist (CD61) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "School Age and Youth Care (SA21) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Infant/Toddler Child Care Specialist (IC31) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Fire Science Technology (FS13) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Fire Officer I (FF31) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Fire Officer II (FF51) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Advanced Law Enforcement (AL31) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Social Work Assistant (SW23) Degree",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Addictions Specialist (AS41) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      },
+      {
+       "name": "Domestic and Family Violence Specialist (DVP1) Certificate",
+       "url": "https://www.gntc.edu/programs/"
+      }
+     ]
+    },
+    {
+     "name": "Southern Crescent Technical College",
+     "city": "Griffin",
+     "site": "https://www.sctech.edu/",
+     "nearestCampus": "McDonough",
+     "miles": 54,
+     "logo": "img/logos/southern-crescent.png",
+     "programs": [
+      {
+       "name": "Accounting (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Accounting Fundamentals (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Computerized Accounting Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Office Accounting Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Payroll Accounting Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Tax Preparation Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Business Management (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Business Technology (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Administrative Support Assistant (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Microsoft Office Applications Professional (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Human Resource Management Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Organizational Leadership Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Supervisory/Management Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Entrepreneur Management (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Small Business Management Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Small Business Owner (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Logistics and Supply Chain Management (AAS)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Logistics Management Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Logistics Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Paralegal Studies (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Paralegal Studies Post-Baccalaureate Certificate (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Legal Administrative Assistant (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Criminal Justice Technology (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Criminal Justice Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Legal Issues for Criminal Justice (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Forensic Science Technology (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Fire and Emergency Services Occupation (AAS)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Fire Science Technology (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Fire Service Professional (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Firefighter I (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Firefighter II (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Fire Officer I (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Fire Officer II (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Early Childhood Care/Education (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Early Childhood Program Administration (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Film Technology (AAS)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Film Production, Hair and Make-up Technician (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Film Production, Electrical/Lighting Technician I (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Film Production, On-Set Production Assistant I (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Culinary Arts (Diploma)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Catering Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Prep Cook (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Master Cosmetology (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Hair Designer (TCC)",
+       "url": "https://www.sctech.edu/"
+      },
+      {
+       "name": "Salon and Spa Support Specialist (TCC)",
+       "url": "https://www.sctech.edu/"
+      }
+     ]
+    },
+    {
+     "name": "Central Georgia Technical College",
+     "city": "Warner Robins / Macon",
+     "site": "https://www.centralgatech.edu/",
+     "nearestCampus": "Milledgeville",
+     "miles": 94,
+     "logo": "img/logos/central-georgia.jpg",
+     "programs": [
+      {
+       "name": "AAS - Applied Technical Management",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Accounting",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Banking and Finance",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Business Healthcare Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Business Management",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Business Technology",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Logistics Management",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Marketing Management",
+       "url": "https://www.centralgatech.edu/academics"
+      },
+      {
+       "name": "Sports and Fitness Management",
+       "url": "https://www.centralgatech.edu/academics"
+      }
+     ]
+    },
+    {
+     "name": "Augusta Technical College",
+     "city": "Augusta",
+     "site": "https://www.augustatech.edu/",
+     "nearestCampus": "Thomson",
+     "miles": 107,
+     "logo": "img/logos/augusta.jpg",
+     "logoFill": true,
+     "programs": [
+      {
+       "name": "Accounting, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/accounting-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Accounting, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/accounting-diploma"
+      },
+      {
+       "name": "Computerized Accounting Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/computerized-accounting-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Payroll Accounting Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/payroll-accounting-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Applied Technical Management, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/applied-technical-management-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Business Administration, AS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/business-administration-associate-of-science-degree"
+      },
+      {
+       "name": "Business Healthcare Technology, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/business-healthcare-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Business Healthcare Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/business-healthcare-technology-diploma"
+      },
+      {
+       "name": "Healthcare Billing and Reimbursement Assistant, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/healthcare-billing-and-reimbursement-assistant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Healthcare Office Assistant, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/healthcare-office-assistant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Business Management, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/business-management-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Business Management, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/business-management-diploma"
+      },
+      {
+       "name": "Supervisor/Management Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/supervisor-management-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Business Technology, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/business-technology-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Business Technology, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/business-technology-diploma"
+      },
+      {
+       "name": "Administrative Support Assistant, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/administrative-support-assistant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Assistant Office Manager, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/assistant-office-manager-technical-certificate-of-credit"
+      },
+      {
+       "name": "Executive Administrative Assistant, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/executive-administrative-assistant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Human Resources Administrative Assistant, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/human-resources-administrative-assistant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Project Management Assistant, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/project-management-assistant-technical-certificate-of-credit"
+      },
+      {
+       "name": "Social Media Specialist, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/social-media-specialist-technical-certificate-of-credit"
+      },
+      {
+       "name": "Marketing Management, AAS",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/marketing-management-associate-of-applied-science-degree"
+      },
+      {
+       "name": "Marketing Management, Diploma",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/marketing-management-diploma"
+      },
+      {
+       "name": "Entrepreneurship, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/entrepreneurship-technical-certificate-of-credit"
+      },
+      {
+       "name": "Social Media Marketing, TCC",
+       "url": "https://augustatech.smartcatalogiq.com/en/2024-2025/2024-2025-academic-catalog/programs-of-study/school-of-business-cyber-and-design/social-media-marketing-technical-certificate-of-credit"
+      }
+     ]
+    },
+    {
+     "name": "Oconee Fall Line Technical College",
+     "city": "Sandersville / Dublin",
+     "site": "https://www.oftc.edu/",
+     "nearestCampus": "Sandersville",
+     "miles": 114,
+     "logo": "img/logos/oconee-fall-line.png",
+     "programs": [
+      {
+       "name": "Accounting AAS Degree",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Business Management",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Administrative Support Assistant Certificate",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Criminal Justice Technology",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Associate of Science in Education",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Construction Management",
+       "url": "https://oftc.edu/departments/"
+      },
+      {
+       "name": "Cosmetology",
+       "url": "https://oftc.edu/departments/"
+      }
+     ]
+    },
+    {
+     "name": "Columbus Technical College",
+     "city": "Columbus",
+     "site": "https://www.columbustech.edu/",
+     "nearestCampus": "Columbus",
+     "miles": 129,
+     "logo": "img/logos/columbus.png",
+     "programs": [
+      {
+       "name": "Air Conditioning Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Air Conditioning Electrical Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automovtive Technology",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Fundamentals",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Auto Basic Maintenance and Detailing Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Automatic Transmission Technician Specialist",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Brake Technician Specialist",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automotive Electrical/Electronic Systems Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Electric Vehicle Professional",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Hybrid Electric Vehicle Repair Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Barbering Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Electrical Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Carpentry",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Certified Construction Worker",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Construction Career Launch Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Industrial Construction I",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Site Layouts/Footings/Foundations, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Civil Engineering Technology Degree",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Cosmetology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Culinary Arts, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Culinary Nutrition Assistant",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Culinary Baking and Pastry Arts Degree",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Baking and Pastry Specialist",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Diesel Equipment Technology",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Diesel Electrical Electronic Systems Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Heavy Diesel Service Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Advanced CAD Technician",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Engineering Technology, Associate of Applied Science",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Automation Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Basic Manufacturing AC Circuits Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Industrial Electrician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Industrial Motor Control Technician, Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Robotic Technician Certificate",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Precision Machining and Manufacturing",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      },
+      {
+       "name": "Welding and Joining Technology, Diploma",
+       "url": "https://www.columbustech.edu/programsofstudy/"
+      }
+     ]
+    },
+    {
+     "name": "South Georgia Technical College",
+     "city": "Americus",
+     "site": "https://www.southgatech.edu/",
+     "nearestCampus": "Americus",
+     "miles": 149,
+     "logo": "img/logos/south-georgia.png",
+     "programs": [
+      {
+       "name": "Accounting Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Computerized Accounting Specialist",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Office Accounting Specialist",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Payroll Accounting Specialist",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Business Technology Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Business Technology Diploma",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Administrative Support Assistant",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Data Entry Clerk",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Supervisor/Management Specialist",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Certified Customer Service Specialist (CC81) Certificate",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Microsoft Office Application Professional",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Marketing Management Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Marketing Specialist",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Small Business Marketing Manager Certificate",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Sales Professional",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Retail Merchandise Manager",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Criminal Justice Tech Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Crime Scene Fundamentals Certificate (CZ31)",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Basic Law Enforcement",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Fire Science Technology",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Firefighter I",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Firefighter II",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Early Childhood Care & Education Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Child Development Specialist",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Culinary Arts Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Catering Specialist",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Food and Beverage Director Certificate",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Food Production Worker",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Restaurant Operations Specialist",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Sports and Fitness Management Degree",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Cosmetology Instructor Training Technical Certificate",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      },
+      {
+       "name": "Nail Technician",
+       "url": "https://www.southgatech.edu/college-catalog/current/departments"
+      }
+     ]
+    },
+    {
+     "name": "Southeastern Technical College",
+     "city": "Vidalia",
+     "site": "https://www.southeasterntech.edu/",
+     "nearestCampus": "Swainsboro",
+     "miles": 153,
+     "logo": "img/logos/southeastern.png",
+     "programs": [
+      {
+       "name": "Accounting Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Accounting Fundamentals",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Accounting Clerk Assistant",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Computerized Accounting Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Office Accounting Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Payroll Accounting Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Business Management Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Business Technology Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Business Technology Diploma",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Administrative Support Assistant",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Human Resource Management Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Management & Leadership Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Supervisor/Management Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Service Sector Management Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Small Business Management Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Small Business Development Basics",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Healthcare Management Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Business Healthcare Technology Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Healthcare Billing & Reimbursement Assistant",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Healthcare Office Assistant",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Criminal Justice Technology Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Early Childhood Care & Education Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Associate of Science in Education Degree",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Master Cosmetology, Hair Designer, Salon & Spa Support Specialist",
+       "url": "https://catalog.southeasterntech.edu/college-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Wiregrass Georgia Technical College",
+     "city": "Valdosta",
+     "site": "https://www.wiregrass.edu/",
+     "nearestCampus": "Fitzgerald",
+     "miles": 181,
+     "logo": "img/logos/wiregrass.png",
+     "programs": [
+      {
+       "name": "Hair Designer, TCC",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Criminal Justice Technology, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Criminal Justice, AS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Culinary Arts, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Early Childhood Care/Education, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Advanced Child Development Specialist, TCC",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Education, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Esthetician, TCC",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Accounting, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "General Business, AS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Business Management, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      },
+      {
+       "name": "Business Technology, AAS Degree",
+       "url": "https://www.wiregrass.edu/course-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Albany Technical College",
+     "city": "Albany",
+     "site": "https://www.albanytech.edu/",
+     "nearestCampus": "Albany",
+     "miles": 183,
+     "logo": "img/logos/albany.png",
+     "programs": [
+      {
+       "name": "Accounting",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/business/accounting"
+      },
+      {
+       "name": "Business Healthcare Technology",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/business/technology"
+      },
+      {
+       "name": "Business Logistics Management",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/logistics-operations/logistics"
+      },
+      {
+       "name": "Business Management",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/business/business-management"
+      },
+      {
+       "name": "Ecommerce",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/business/e-commerce"
+      },
+      {
+       "name": "Hotel/Restaurant/Tourism Management",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/business/hospitality-management"
+      },
+      {
+       "name": "Marketing Management",
+       "url": "https://www.albanytech.edu/college-catalog/current/colleges/business/marketing-management"
+      },
+      {
+       "name": "Quality Assurance Six Sigma Green & Black Belt",
+       "url": "https://www.albanytech.edu/continuing-education/lean-six-sigma"
+      }
+     ]
+    },
+    {
+     "name": "Ogeechee Technical College",
+     "city": "Statesboro",
+     "site": "https://www.ogeecheetech.edu/",
+     "nearestCampus": "Statesboro",
+     "miles": 183,
+     "logo": "img/logos/ogeechee.png",
+     "programs": [
+      {
+       "name": "Accounting Diploma (AC12)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Accounting AAS Degree (AC13)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Computerized Accounting Specialist Certificate (CAY1)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Office Accounting Specialist Certificate (OA31)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Payroll Accounting Specialist Certificate (PA61)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Business Management Diploma (MD12)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Business Management AAS Degree (MD13)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Human Resource Management Specialist Certificate (HRM1)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Management and Leadership Specialist Certificate (MAL1)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Supervisor/Management Specialist Certificate (SS31)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Business Technology AAS Degree (BT23)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Business Healthcare Technology Diploma (BTH2)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Administrative Support Assistant Certificate (AS81)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Healthcare Billing and Reimbursement Assistant Certificate(HBA1)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Logistics Management AS Degree (LM13)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Criminal Justice Technology AAS Degree (CJT3)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Crime Scene Fundamentals Certificate (CZ31)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Criminal Justice Specialist Certificate (CJ21)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Early Childhood Care and Education AAS Degree (EC13)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Early Childhood Care and Education Basics Certificate (EC31)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Culinary Arts AAS Degree (CA43)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Baking & Pastry Specialist Certificate (BA51)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Culinary Nutrition Assistant Certificate (CNB1)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Master Cosmetology (CGL1)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "GFA Film & Television Production (GF21)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "GFA Film & Television Post Production (GF31)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Construction Management Technology AAS Degree (CMT3)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      },
+      {
+       "name": "Agribusiness AAS Degree (AG13)",
+       "url": "https://www.ogeecheetech.edu/academics/academic-programs"
+      }
+     ]
+    },
+    {
+     "name": "Coastal Pines Technical College",
+     "city": "Waycross",
+     "site": "https://www.coastalpines.edu/",
+     "nearestCampus": "Hazlehurst",
+     "miles": 185,
+     "logo": "img/logos/coastal-pines.png",
+     "logoBg": "#1f3e7c",
+     "programs": [
+      {
+       "name": "Accounting",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Criminal Justice",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Early Childhood Care Education",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Education",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "General Business",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Legal Studies",
+       "url": "https://catalog.coastalpines.edu/classes"
+      },
+      {
+       "name": "Marketing",
+       "url": "https://catalog.coastalpines.edu/classes"
+      }
+     ]
+    },
+    {
+     "name": "Southern Regional Technical College",
+     "city": "Thomasville",
+     "site": "https://www.southernregional.edu/",
+     "nearestCampus": "Tifton",
+     "miles": 195,
+     "logo": "img/logos/southern-regional.png",
+     "programs": [
+      {
+       "name": "Early Childhood Care and Education, Diploma",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Early Childhood Care and Education Basics, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Child Development Specialist, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Advanced Child Development Specialist, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Early Childhood Exceptionalities, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Criminal Justice, AS",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Criminal Justice Technology, AAS",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Crime Scene Investigation Technology, AAS",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Criminal Justice Specialist, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Introduction to Criminal Justice, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Crime Scene Fundamentals, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Cyber Crime Specialist, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Basic Jail/Detention Officer, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Master Cosmetology, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Hair Designer, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Salon and Spa Support Specialist, TCC",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      },
+      {
+       "name": "Land, Forest, Wildlife Management, AAS",
+       "url": "https://southernregional.edu/college-catalog/current/programs"
+      }
+     ]
+    },
+    {
+     "name": "Savannah Technical College",
+     "city": "Savannah",
+     "site": "https://www.savannahtech.edu/",
+     "nearestCampus": "Rincon",
+     "miles": 214,
+     "logo": "img/logos/savannah.png",
+     "programs": [
+      {
+       "name": "Accounting Associate of Applied Science Degree AC13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Accounting Diploma AC12",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Business Management Associate of Applied Science Degree MD13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Management and Leadership Specialist Technical Certificate of Credit MAL1",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Business Technology Associate of Applied Science Degree BA23",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Medical Front Office Assistant Technical Certificate of Credit MF21",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Marketing Management Associate of Applied Science Degree MM13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Logistics and Supply Chain Management Associate of Applied Science Degree LAS3",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Hotel, Restaurant and Tourism Management Associate of Applied Science Degree HM13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Legal Studies Associate of Applied Science Degree PS13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Criminal Justice Associate of Science Degree CJ13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Criminal Justice Technology Diploma CJT2",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Basic Law Enforcement Technical Certificate of Credit Bl11",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Early Childhood Care/Education Associate of Applied Science Degree EC13",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Film and TV Production Scenic Technician I Technical Certificate of Credit F121",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      },
+      {
+       "name": "Certified Customer Service Technical Certificate of Credit CC81",
+       "url": "https://www.savannahtech.edu/academics/all-programs/"
+      }
+     ]
+    }
+   ]
   }
  },
  "usgPrograms": {
@@ -19990,6 +22523,1327 @@ window.FOCO = {
      "miles": 94,
      "logo": "img/logos/georgia-military-college.png",
      "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Military_College_logo.png"
+    }
+   ]
+  },
+  "pro": {
+   "source": "Georgia college and university professional services & HQ programs list",
+   "note": "Program names are links to each school's website; check there for current details. Distances are straight-line miles from the center of Forsyth County to each school's closest campus.",
+   "groups": {
+    "usg": "University System of Georgia",
+    "private": "Private colleges & universities in Georgia",
+    "other": "Other Georgia colleges"
+   },
+   "colleges": [
+    {
+     "name": "University of North Georgia",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://ung.edu/degrees/bachelors/business-accounting.php"
+      },
+      {
+       "name": "Finance (BBA)",
+       "url": "https://ung.edu/mike-cottrell-college-of-business/academics.php"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://ung.edu/degrees/bachelors/business-management.php"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://ung.edu/mike-cottrell-college-of-business/academics.php"
+      },
+      {
+       "name": "Technology Management (BAS)",
+       "url": "https://ung.edu/degrees/bachelors/technology-management.php"
+      },
+      {
+       "name": "Communication – Public Relations (BA)",
+       "url": "https://ung.edu/degrees/bachelors/public-relations.php"
+      },
+      {
+       "name": "Graphic Design (BA)",
+       "url": "https://ung.edu/degrees/bachelors/ba-graphic-design"
+      },
+      {
+       "name": "Business Administration Pathway (AA)",
+       "url": "https://ung.edu/mike-cottrell-college-of-business/academics.php"
+      },
+      {
+       "name": "Accountancy (M.Acc.)",
+       "url": "https://ung.edu/mike-cottrell-college-of-business/academic-programs/masters/master-accountancy.php"
+      },
+      {
+       "name": "Cottrell MBA",
+       "url": "https://ung.edu/degrees/graduate/the-cottrell-mba.php"
+      },
+      {
+       "name": "Compliance & Ethics Certificate",
+       "url": "https://ung.edu/mike-cottrell-college-of-business/academics.php"
+      },
+      {
+       "name": "Entrepreneurship & Innovation Certificate",
+       "url": "https://ung.edu/mike-cottrell-college-of-business/academics.php"
+      },
+      {
+       "name": "Technology Leadership Certificate",
+       "url": "https://ung.edu/degrees/graduate/technology-leadership-certificate.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://ung.edu",
+     "nearestCampus": "Cumming",
+     "miles": 2,
+     "logo": "img/logos/ung.png",
+     "logoFill": true
+    },
+    {
+     "name": "Georgia State University",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.gsu.edu/program/accounting-bba/?utm_source=pltitle&utm_medium=rcb&utm_content=bba&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Actuarial Science (BBA)",
+       "url": "https://www.gsu.edu/program/actuarial-science-pathway-as/?utm_source=pltitle&utm_medium=pc&utm_content=as&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Business Economics (BBA)",
+       "url": "https://www.gsu.edu/program/business-economics-bba/?utm_source=pltitle&utm_medium=rcb,ays&utm_content=bba&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Entrepreneurship (BBA)",
+       "url": "https://www.gsu.edu/program/entrepreneurship-bba/?utm_source=pltitle&utm_medium=rcb&utm_content=bba&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Finance (BBA)",
+       "url": "https://www.gsu.edu/program/finance-bba/?utm_source=pltitle&utm_medium=rcb&utm_content=bba&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://www.gsu.edu/program/management-bba/?utm_source=pltitle&utm_medium=rcb&utm_content=bba&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://www.gsu.edu/program/marketing-bba/?utm_source=pltitle&utm_medium=rcb&utm_content=bba&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Real Estate (BBA)",
+       "url": "https://www.gsu.edu/program/real-estate-bba/?utm_source=pltitle&utm_medium=rcb&utm_content=bba&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Risk Management & Insurance (BBA)",
+       "url": "https://www.gsu.edu/program/risk-management-and-insurance-bba/?utm_source=pltitle&utm_medium=rcb&utm_content=bba&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Journalism – Public Relations (BA)",
+       "url": "https://www.gsu.edu/program/journalism-aa/?utm_source=pltitle&utm_medium=pc&utm_content=aa&utm_campaign=program_explorer"
+      },
+      {
+       "name": "Art & Design – Graphic Design (BFA)",
+       "url": "https://www.gsu.edu/program/art-education-mat/?utm_source=pltitle&utm_medium=scad&utm_content=mat&utm_campaign=program_explorer"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gsu.edu",
+     "nearestCampus": "Alpharetta",
+     "miles": 14,
+     "short": "GSU",
+     "logo": "img/logos/georgia-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_State_University_Logo.svg"
+    },
+    {
+     "name": "Georgia Gwinnett College",
+     "programs": [
+      {
+       "name": "Business Administration (B.B.A.; Minor for non-business majors)",
+       "url": "https://www.ggc.edu/academics/business-administration-gtc"
+      },
+      {
+       "name": "Business Administration",
+       "url": "https://www.ggc.edu/academics/business-administration-gtc"
+      },
+      {
+       "name": "Economics",
+       "url": "https://www.ggc.edu/academics/economics-odu"
+      },
+      {
+       "name": "Legal Studies (Minor)",
+       "url": "https://catalog.ggc.edu/preview_program.php?catoid=55&poid=2432&_gl=1*hzaqht*_ga*MTI3NTY4MDg1OC4xNzkwOTU4NjQw*_ga_E559LJ4MFH*czE3OTI3ODU2NDkkbzIkZzEkdDE3OTI3ODY1MjQkajEkbDAkaDA.&_ga=2.8847538.646473437.1792785650-1275680858.1790958640"
+      },
+      {
+       "name": "Paralegal (Certification)",
+       "url": "https://catalog.ggc.edu/preview_program.php?catoid=55&poid=2392&_gl=1*hzaqht*_ga*MTI3NTY4MDg1OC4xNzkwOTU4NjQw*_ga_E559LJ4MFH*czE3OTI3ODU2NDkkbzIkZzEkdDE3OTI3ODY1MjQkajEkbDAkaDA.&_ga=2.8847538.646473437.1792785650-1275680858.1790958640"
+      },
+      {
+       "name": "Professional Legal Administrator (Certificate)",
+       "url": "https://catalog.ggc.edu/preview_program.php?catoid=55&poid=2435&_gl=1*hwhr1z*_ga*MTI3NTY4MDg1OC4xNzkwOTU4NjQw*_ga_E559LJ4MFH*czE3OTI3ODU2NDkkbzIkZzEkdDE3OTI3ODY1MjQkajEkbDAkaDA.&_ga=2.181399456.646473437.1792785650-1275680858.1790958640"
+      },
+      {
+       "name": "Professional Studies (Minor)",
+       "url": "https://catalog.ggc.edu/preview_program.php?catoid=55&poid=2394&_gl=1*hwhr1z*_ga*MTI3NTY4MDg1OC4xNzkwOTU4NjQw*_ga_E559LJ4MFH*czE3OTI3ODU2NDkkbzIkZzEkdDE3OTI3ODY1MjQkajEkbDAkaDA.&_ga=2.181399456.646473437.1792785650-1275680858.1790958640"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.ggc.edu",
+     "nearestCampus": "Lawrenceville",
+     "miles": 18,
+     "logo": "img/logos/georgia-gwinnett-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Georgia_Gwinnett_College_logo.png"
+    },
+    {
+     "name": "Kennesaw State University",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/accounting.php"
+      },
+      {
+       "name": "Economics (BBA)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/economics.php"
+      },
+      {
+       "name": "Finance (BBA)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/finance.php"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/management.php"
+      },
+      {
+       "name": "Entrepreneurship (BBA)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/entrepreneurship.php"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/marketing.php"
+      },
+      {
+       "name": "Professional Sales (BBA)",
+       "url": "https://kennesaw.edu/degrees-programs/bachelor-degrees/professional-sales.php"
+      },
+      {
+       "name": "Architecture (BArch)",
+       "url": "https://www.kennesaw.edu/bachelor-degrees/architecture/"
+      },
+      {
+       "name": "Civil Engineering (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/civil-engineering.php"
+      },
+      {
+       "name": "Environmental Engineering (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/environmental-engineering.php"
+      },
+      {
+       "name": "Construction Management (BS)",
+       "url": "https://www.kennesaw.edu/bachelor-degrees/construction-management/"
+      },
+      {
+       "name": "Public Relations (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/public-relations.php"
+      },
+      {
+       "name": "Organizational and Professional Communication (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/organizational-professional-communication.php"
+      },
+      {
+       "name": "Learning, Design, and Technology (BS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/learning-design-technology.php"
+      },
+      {
+       "name": "Digital Animation (BFA)",
+       "url": "https://kennesaw.edu/degrees-programs/bachelor-degrees/digital-animation.php"
+      },
+      {
+       "name": "Master of Accounting",
+       "url": "https://kennesaw.edu/degrees-programs/master-degrees/accounting.php"
+      },
+      {
+       "name": "Evening MBA",
+       "url": "https://kennesaw.edu/degrees-programs/master-degrees/business-administration.php"
+      },
+      {
+       "name": "Executive MBA",
+       "url": "https://www.kennesaw.edu/degrees-programs/master-degrees/executive-mba.php"
+      },
+      {
+       "name": "Online MBA (WebMBA)",
+       "url": "https://kennesaw.edu/degrees-programs/master-degrees/online-master-business-administration.php"
+      },
+      {
+       "name": "MBA/Conflict Management Dual Degree",
+       "url": "https://www.kennesaw.edu/degrees-programs/master-degrees/business-administration-conflict-management.php"
+      },
+      {
+       "name": "Conflict Management (MS)",
+       "url": "https://www.kennesaw.edu/master-degrees/conflict-management/index.php"
+      },
+      {
+       "name": "Civil Engineering (MS)",
+       "url": "https://www.kennesaw.edu/spceet/degrees-programs/graduate/ms-civil-engineering"
+      },
+      {
+       "name": "Construction Management (MS)",
+       "url": "https://www.kennesaw.edu/degrees-programs/master-degrees/construction-management.php"
+      },
+      {
+       "name": "Professional Writing (MA)",
+       "url": "https://www.kennesaw.edu/degrees-programs/master-degrees/professional-writing.php"
+      },
+      {
+       "name": "Integrated Global Communication (MA)",
+       "url": "https://www.kennesaw.edu/radow/degrees-programs/graduate/ma-integrated-global-communication/"
+      },
+      {
+       "name": "Art and Design (MA)",
+       "url": "https://www.kennesaw.edu/master-degrees/art-design/"
+      },
+      {
+       "name": "Business Administration (PhD)",
+       "url": "https://campus.kennesaw.edu/colleges-departments/coles/degrees-programs/graduate/phd-business-administration/"
+      },
+      {
+       "name": "International Conflict Management (PhD)",
+       "url": "https://www.kennesaw.edu/radow/degrees-programs/graduate/phd-international-conflict-management/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.kennesaw.edu",
+     "nearestCampus": "Kennesaw",
+     "miles": 29,
+     "logo": "img/logos/kennesaw-state-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Kennesaw_State_University.svg"
+    },
+    {
+     "name": "Georgia Highlands College",
+     "programs": [
+      {
+       "name": "Business Administration Pathway (A.S.)",
+       "url": "https://www.highlands.edu/areas-of-study/business-administration-program/"
+      },
+      {
+       "name": "Entrepreneurship Pathway (A.S.)",
+       "url": "https://www.highlands.edu/areas-of-study/entrepreneurship-pathway/"
+      },
+      {
+       "name": "Organizational Leadership (B.S., eMajor)",
+       "url": "https://www.highlands.edu/areas-of-study/bachelor-science-organizational-leadership/"
+      },
+      {
+       "name": "Communication Pathway (A.A.)",
+       "url": "https://www.highlands.edu/areas-of-study/communication-program/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.highlands.edu",
+     "nearestCampus": "Marietta",
+     "miles": 29,
+     "logo": "img/logos/georgia-highlands-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Highlands_College_wordmark.png"
+    },
+    {
+     "name": "Georgia Institute of Technology",
+     "programs": [
+      {
+       "name": "Business Administration (BS)",
+       "url": "https://catalog.gatech.edu/programs/business-administration-bs/"
+      },
+      {
+       "name": "Economics (BS)",
+       "url": "https://catalog.gatech.edu/colleges/cola/economics/ugrad/"
+      },
+      {
+       "name": "Architecture (BS)",
+       "url": "https://catalog.gatech.edu/programs/architecture-bs/"
+      },
+      {
+       "name": "Industrial Design (BS)",
+       "url": "https://catalog.gatech.edu/programs/industrial-design-bs/"
+      },
+      {
+       "name": "Building Construction (BS)",
+       "url": "https://catalog.gatech.edu/programs/construction-science-and-management-bs/"
+      },
+      {
+       "name": "Civil Engineering (BS)",
+       "url": "https://catalog.gatech.edu/programs/civil-engineering-bs/"
+      },
+      {
+       "name": "Environmental Engineering (BS)",
+       "url": "https://catalog.gatech.edu/programs/environmental-engineering-bs/"
+      },
+      {
+       "name": "Literature, Media, and Communication (BS)",
+       "url": "https://catalog.gatech.edu/programs/literature-media-communication-bs/"
+      },
+      {
+       "name": "MBA (Full-time, Evening, Executive)",
+       "url": "https://www.scheller.gatech.edu/lp/which-mba"
+      },
+      {
+       "name": "Management (MS)",
+       "url": "https://catalog.gatech.edu/programs/management-ms-executive/"
+      },
+      {
+       "name": "Quantitative and Computational Finance (MS)",
+       "url": "https://catalog.gatech.edu/programs/quantitative-computational-finance-ms/"
+      },
+      {
+       "name": "Economics (MS)",
+       "url": "https://catalog.gatech.edu/colleges/cola/economics/grad/"
+      },
+      {
+       "name": "Architecture (M.Arch) · Architecture (MS)",
+       "url": "https://catalog.gatech.edu/programs/march/"
+      },
+      {
+       "name": "Building Construction and Facility Management (MS)",
+       "url": "https://catalog.gatech.edu/programs/building-construction-facility-management-ms/"
+      },
+      {
+       "name": "Industrial Design (MID)",
+       "url": "https://catalog.gatech.edu/programs/masters-industrial-design/"
+      },
+      {
+       "name": "Civil Engineering (MS)",
+       "url": "https://catalog.gatech.edu/programs/civil-engineering-ms/"
+      },
+      {
+       "name": "Environmental Engineering (MS)",
+       "url": "https://catalog.gatech.edu/programs/environmental-engineering-ms/"
+      },
+      {
+       "name": "City and Regional Planning (MCRP)",
+       "url": "http://catalog.gatech.edu/programs/mcrp/"
+      },
+      {
+       "name": "City and Regional Planning Dual Degrees (Civil Engineering, Law, Public Policy, Architecture)",
+       "url": "https://design.gatech.edu/graduate-academics"
+      },
+      {
+       "name": "Real Estate Development (MRED)",
+       "url": "https://catalog.gatech.edu/programs/master-real-estate-development"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gatech.edu",
+     "nearestCampus": "Atlanta",
+     "miles": 35,
+     "short": "GT",
+     "logo": "img/logos/georgia-institute-of-technology.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_Tech_logo_2021.svg"
+    },
+    {
+     "name": "Atlanta Metropolitan State College",
+     "programs": [
+      {
+       "name": "Business Administration (BBA)",
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
+      },
+      {
+       "name": "Business Administration (AS pathway)",
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
+      },
+      {
+       "name": "Customer Relationship Management (AS pathway)",
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
+      },
+      {
+       "name": "Business Management certificate programs",
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.atlm.edu",
+     "nearestCampus": "Atlanta",
+     "miles": 39,
+     "logo": "img/logos/atlanta-metropolitan.png"
+    },
+    {
+     "name": "Clayton State University",
+     "programs": [
+      {
+       "name": "Communication and Media Studies (BA)",
+       "url": "https://catalog.clayton.edu/academic-catalog/arts-sciences/film-communication-performing-arts/communication-media-studies-ba/"
+      },
+      {
+       "name": "Master of Strategic Leadership Development (MSLD)",
+       "url": "https://catalog.clayton.edu/academic-catalog/graduate-studies/master-strategic-leadership/"
+      },
+      {
+       "name": "Legal Studies (BS)",
+       "url": "https://catalog.clayton.edu/academic-catalog/arts-sciences/social-sciences/legal-studies-bs/"
+      },
+      {
+       "name": "Paralegal Studies (AS)",
+       "url": "https://catalog.clayton.edu/academic-catalog/arts-sciences/social-sciences/paralegal-studies-as/"
+      },
+      {
+       "name": "Paralegal Studies Certificate",
+       "url": "https://catalog.clayton.edu/academic-catalog/arts-sciences/social-sciences/paralegal-studies-certificate/"
+      },
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://catalog.clayton.edu/academic-catalog/business/accounting-finance-economics/accounting-bba/"
+      },
+      {
+       "name": "General Business (BBA)",
+       "url": "https://catalog.clayton.edu/academic-catalog/business/management-marketing-supply-chain/general-business-bba/"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://catalog.clayton.edu/academic-catalog/business/management-marketing-supply-chain/management-bba/"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://catalog.clayton.edu/academic-catalog/business/management-marketing-supply-chain/marketing-bba/"
+      },
+      {
+       "name": "Administrative Management (BAS)",
+       "url": "https://catalog.clayton.edu/administrative-management-bas/"
+      },
+      {
+       "name": "Digital Marketing Certificate",
+       "url": "https://catalog.clayton.edu/academic-catalog/graduate-studies/digital-marketing-advanced-certificate/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.clayton.edu",
+     "nearestCampus": "Morrow",
+     "miles": 46,
+     "short": "CLSU",
+     "logo": "img/logos/clayton-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Clayton_state_university_textlogo.png"
+    },
+    {
+     "name": "University of Georgia",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.terry.uga.edu/majors-and-minor/accounting/"
+      },
+      {
+       "name": "Finance (BBA)",
+       "url": "https://www.terry.uga.edu/majors-and-minor/finance/"
+      },
+      {
+       "name": "Economics (BBA / AB)",
+       "url": "https://www.terry.uga.edu/majors-and-minor/economics/"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://www.terry.uga.edu/majors-and-minor/management/"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://www.terry.uga.edu/majors-and-minor/marketing/"
+      },
+      {
+       "name": "Real Estate (BBA)",
+       "url": "https://www.terry.uga.edu/majors-and-minor/real-estate/"
+      },
+      {
+       "name": "Risk Management and Insurance (BBA)",
+       "url": "https://www.terry.uga.edu/majors-and-minor/risk-management-insurance/"
+      },
+      {
+       "name": "International Business (co-major)",
+       "url": "https://www.terry.uga.edu/majors-and-minor/international-business/"
+      },
+      {
+       "name": "Master of Accountancy (MAcc)",
+       "url": "https://www.terry.uga.edu/macc/"
+      },
+      {
+       "name": "Master of Professional Accountancy (Online)",
+       "url": "https://www.terry.uga.edu/master-professional-accounting/"
+      },
+      {
+       "name": "Master of Marketing Research",
+       "url": "https://www.terry.uga.edu/mmr/"
+      },
+      {
+       "name": "Civil Engineering (BS)",
+       "url": "https://engineering.uga.edu/degree/bs-civil-engineering/"
+      },
+      {
+       "name": "Environmental Engineering (BS)",
+       "url": "https://engineering.uga.edu/degree/bs-environmental-engineering/"
+      },
+      {
+       "name": "Landscape Architecture (BLA)",
+       "url": "https://ced.uga.edu/programs/undergraduate/about/"
+      },
+      {
+       "name": "Master of Landscape Architecture (MLA)",
+       "url": "https://ced.uga.edu/programs/graduate/mla/"
+      },
+      {
+       "name": "Master of Environmental Planning + Design (MEPD)",
+       "url": "https://ced.uga.edu/programs/graduate/mupd/"
+      },
+      {
+       "name": "Master of Historic Preservation (MHP)",
+       "url": "https://ced.uga.edu/programs/graduate/mhp/"
+      },
+      {
+       "name": "Graphic Design (BFA)",
+       "url": "https://art.uga.edu/programs/graphic-design/"
+      },
+      {
+       "name": "Interior Design (BFA)",
+       "url": "https://franklin.uga.edu/majors-degrees/art-area-emphasis-interior-design-bfa"
+      },
+      {
+       "name": "Advertising (AB)",
+       "url": "https://grady.uga.edu/academics/advertising-public-relations/"
+      },
+      {
+       "name": "Public Relations (AB)",
+       "url": "https://grady.uga.edu/academics/advertising-public-relations/"
+      },
+      {
+       "name": "Financial Planning (BS)",
+       "url": "https://www.fcs.uga.edu/financial-planning/undergraduate"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.uga.edu",
+     "nearestCampus": "Athens",
+     "miles": 47,
+     "short": "UGA",
+     "logo": "img/logos/university-of-georgia.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:University_of_Georgia_logo.svg"
+    },
+    {
+     "name": "Dalton State College",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Forensic Accounting (Minor)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Finance and Applied Economics (BBA)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Finance (Minor)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Human Resource Management (Minor)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Entrepreneurship (Minor)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Business (Minor)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Communication (BA)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Communication (BA), Organizational Communication Leadership concentration",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      },
+      {
+       "name": "Communication Studies (Minor)",
+       "url": "https://www.daltonstate.edu/academics/majors-and-programs/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.daltonstate.edu",
+     "nearestCampus": "Dalton",
+     "miles": 60,
+     "logo": "img/logos/dalton-state-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Dalton_State_College_logo.png"
+    },
+    {
+     "name": "University of West Georgia",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=16"
+      },
+      {
+       "name": "Economics (BBA)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=17"
+      },
+      {
+       "name": "Finance (BBA)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=18"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=19"
+      },
+      {
+       "name": "Management – Small Business Management (BBA)",
+       "url": "https://www.westga.edu/academics/business/program_details.php?program_id=583"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=21"
+      },
+      {
+       "name": "Economics (BS)",
+       "url": "https://www.westga.edu/academics/business/economics/bachelor-science-major-economics.php"
+      },
+      {
+       "name": "International Economic Affairs (BA)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=9"
+      },
+      {
+       "name": "Mass Communications – Public Relations (BS)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=243"
+      },
+      {
+       "name": "Art – Graphic Design (BFA)",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=254"
+      },
+      {
+       "name": "Master of Professional Accounting (MPAcc)",
+       "url": "https://www.westga.edu/academics/business/mpacc.php"
+      },
+      {
+       "name": "Advertising Certificate",
+       "url": "https://www.westga.edu/academics/business/program_details.php?program_id=301"
+      },
+      {
+       "name": "Human Resource Management Certificate",
+       "url": "https://www.westga.edu/hr/index.php"
+      },
+      {
+       "name": "International Business Certificate",
+       "url": "https://www.westga.edu/academics/program_details.php?program_id=205"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.westga.edu",
+     "nearestCampus": "Newnan",
+     "miles": 70,
+     "logo": "img/logos/university-of-west-georgia.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:UWG_Shield_Logo.png"
+    },
+    {
+     "name": "Gordon State College",
+     "programs": [
+      {
+       "name": "Business Administration (A.S.)",
+       "url": "https://www.gordonstate.edu/academics/majors-and-programs/associate-of-science/business-administration/index.html"
+      },
+      {
+       "name": "Management & Administration (B.S.)",
+       "url": "https://www.gordonstate.edu/academics/majors-and-programs/bachelor-of-science/management-administration/index.html"
+      },
+      {
+       "name": "Organizational Leadership (B.S., eMajor)",
+       "url": "https://www.gordonstate.edu/academics/e-learning/emajor-org-leadership/index.html"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gordonstate.edu",
+     "nearestCampus": "Barnesville",
+     "miles": 81,
+     "logo": "img/logos/gordon-state-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Gordanstatelogo.svg"
+    },
+    {
+     "name": "Georgia College & State University",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.gcsu.edu/business/accounting/bba-accounting"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://www.gcsu.edu/business/mml/bba-management"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://www.gcsu.edu/business/mml/bba-marketing"
+      },
+      {
+       "name": "Economics (BS / BA)",
+       "url": "https://www.gcsu.edu/business/economics/bs-economics"
+      },
+      {
+       "name": "Mass Communication (BA), with Strategic Communication (Public Relations or Advertising)",
+       "url": "https://www.gcsu.edu/artsandsciences/communication/communication-ba"
+      },
+      {
+       "name": "Art – Graphic Design (concentration)",
+       "url": "https://www.gcsu.edu/artsandsciences/art/art-ba"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gcsu.edu",
+     "nearestCampus": "Milledgeville",
+     "miles": 94,
+     "logo": "img/logos/georgia-college-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Georgia_College_Seal_(Updated).png"
+    },
+    {
+     "name": "Middle Georgia State University",
+     "programs": [
+      {
+       "name": "Business Administration (BS), with concentrations in Accounting, Management, Marketing, and General Business",
+       "url": "https://www.mga.edu/programs/business-administration-bs.php"
+      },
+      {
+       "name": "Media and Communications (BA)",
+       "url": "https://www.mga.edu/programs/media-communications/index.php"
+      },
+      {
+       "name": "Applied Art and Design (BA)",
+       "url": "https://www.mga.edu/programs/applied-art/index.php"
+      },
+      {
+       "name": "English – Professional Writing concentration (BA)",
+       "url": "https://www.mga.edu/arts-letters/english/index.php"
+      },
+      {
+       "name": "Master of Science in Management (MSM), with an Organizational Management concentration",
+       "url": "https://www.mga.edu/graduate-school/programs/management-ms.php"
+      },
+      {
+       "name": "Master of Business in Professional Leadership",
+       "url": "https://www.mga.edu/graduate-school/programs/professional-leadership-mb.php"
+      },
+      {
+       "name": "Master of Arts in Public Relations",
+       "url": "https://www.mga.edu/graduate-school/programs/public-relations-ma.php"
+      },
+      {
+       "name": "Master of Arts in Technical and Professional Writing",
+       "url": "https://www.mga.edu/graduate-school/programs/technical-professional-writing-ma.php"
+      },
+      {
+       "name": "Graduate Certificate in Strategic Business Communication",
+       "url": "https://www.mga.edu/graduate-school/programs/strategic-business-comms-cert.php"
+      },
+      {
+       "name": "Certificate in Technical Writing and Digital Communication",
+       "url": "https://www.mga.edu/graduate-school/programs/technical-writing-digital-comms-cert.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.mga.edu",
+     "nearestCampus": "Macon",
+     "miles": 100,
+     "short": "MGA",
+     "logo": "img/logos/middle-georgia-state-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Middle_Georgia_State_University_logo.png"
+    },
+    {
+     "name": "Fort Valley State University",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.fvsu.edu/academics/accounting"
+      },
+      {
+       "name": "Marketing (Bachelor’s)",
+       "url": "https://www.fvsu.edu/academics/marketing"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.fvsu.edu",
+     "nearestCampus": "Fort Valley",
+     "miles": 117,
+     "logo": "img/logos/fort-valley-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Fortvalley_state_univ_logo.png"
+    },
+    {
+     "name": "Columbus State University",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.columbusstate.edu/degrees-and-programs/accounting-bba.php"
+      },
+      {
+       "name": "Finance (BBA)",
+       "url": "https://www.columbusstate.edu/degrees-and-programs/finance-bba.php"
+      },
+      {
+       "name": "General Business (BBA), including an International Track",
+       "url": "https://www.columbusstate.edu/degrees-and-programs/general-business-bba.php"
+      },
+      {
+       "name": "Management (BBA), with Entrepreneurship and Human Resource concentrations",
+       "url": "https://www.columbusstate.edu/degrees-and-programs/management-bba.php"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://www.columbusstate.edu/degrees-and-programs/marketing-bba.php"
+      },
+      {
+       "name": "Communication – Public Relations Track (BA)",
+       "url": "https://www.columbusstate.edu/degrees-and-programs/communication-ba.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.columbusstate.edu",
+     "nearestCampus": "Columbus",
+     "miles": 128,
+     "short": "CSU",
+     "logo": "img/logos/columbus-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Columbus_st_univ_simplelogo.png"
+    },
+    {
+     "name": "Augusta University",
+     "programs": [
+      {
+       "name": "Business Administration (BBA)",
+       "url": "https://www.augusta.edu/programs/business-administration-bba.php"
+      },
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.augusta.edu/programs/accounting-bba.php"
+      },
+      {
+       "name": "Communication (BA), with a public relations career path",
+       "url": "https://www.augusta.edu/programs/communication-ba.php"
+      },
+      {
+       "name": "Public Relations program",
+       "url": "https://www.augusta.edu/pamplin/communication/certificates.php"
+      },
+      {
+       "name": "Art and Design – Graphic Design",
+       "url": "https://www.augusta.edu/programs/art-ba.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.augusta.edu",
+     "nearestCampus": "Augusta",
+     "miles": 133,
+     "logo": "img/logos/augusta-university.png"
+    },
+    {
+     "name": "Georgia Southwestern State University",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://www.gsw.edu/college-of-business-and-computing/accounting"
+      },
+      {
+       "name": "Human Resource Management (BBA)",
+       "url": "https://www.gsw.edu/college-of-business-and-computing/hr"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "https://www.gsw.edu/college-of-business-and-computing/management"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://www.gsw.edu/college-of-business-and-computing/marketing"
+      },
+      {
+       "name": "MBA (online)",
+       "url": "https://www.gsw.edu/college-of-business-and-computing/mba-program"
+      },
+      {
+       "name": "Project Management certification",
+       "url": "https://www.gsw.edu/college-of-business-and-computing/project-management"
+      },
+      {
+       "name": "Entrepreneurship certification",
+       "url": "https://www.gsw.edu/college-of-business-and-computing/entrepreneurship"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.gsw.edu",
+     "nearestCampus": "Americus",
+     "miles": 150,
+     "short": "GSW",
+     "logo": "img/logos/georgia-southwestern-state-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:GASouthwesternU_seal.png"
+    },
+    {
+     "name": "Georgia Southern University",
+     "programs": [
+      {
+       "name": "Finance",
+       "url": "https://www.georgiasouthern.edu/degrees/finance-major"
+      },
+      {
+       "name": "Economics",
+       "url": "https://www.georgiasouthern.edu/degrees/business-economics-major"
+      },
+      {
+       "name": "Management",
+       "url": "https://www.georgiasouthern.edu/degrees/bachelors-in-management-degree"
+      },
+      {
+       "name": "Public Relations",
+       "url": "https://www.georgiasouthern.edu/degrees/public-relations-major"
+      },
+      {
+       "name": "Communication Studies",
+       "url": "https://www.georgiasouthern.edu/degrees/communication-studies-major"
+      },
+      {
+       "name": "Graphic Design",
+       "url": "https://www.georgiasouthern.edu/degrees/bachelor-of-fine-arts-graphic-design"
+      },
+      {
+       "name": "Multimedia Film and Production",
+       "url": "https://www.georgiasouthern.edu/degrees/multimedia-film-production-major"
+      },
+      {
+       "name": "Animation",
+       "url": "https://www.georgiasouthern.edu/degrees/bachelor-of-fine-arts"
+      },
+      {
+       "name": "Instructional Design and Technology",
+       "url": "https://www.georgiasouthern.edu/degrees/graduate-certificate-in-instructional-technology"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.georgiasouthern.edu",
+     "nearestCampus": "Swainsboro",
+     "miles": 152,
+     "short": "GS",
+     "logo": "img/logos/georgia-southern-university.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:Georgia_Southern_University_logo.svg"
+    },
+    {
+     "name": "Albany State University",
+     "programs": [
+      {
+       "name": "Accounting (Bachelor’s)",
+       "url": "https://catalog.asurams.edu/undergraduate/professional-studies/business/bs-accounting/"
+      },
+      {
+       "name": "Management (BS)",
+       "url": "https://catalog.asurams.edu/undergraduate/professional-studies/business/bs-management/"
+      },
+      {
+       "name": "Marketing (Bachelor’s)",
+       "url": "https://catalog.asurams.edu/undergraduate/professional-studies/business/bs-marketing/"
+      },
+      {
+       "name": "Organizational Leadership (BS)",
+       "url": "https://catalog.asurams.edu/undergraduate/arts-sciences/social-sciences/orgl/"
+      },
+      {
+       "name": "Mass Communication (Bachelor’s)",
+       "url": "https://catalog.asurams.edu/undergraduate/arts-sciences/social-sciences/mass-comm-ba/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.asurams.edu",
+     "nearestCampus": "Albany",
+     "miles": 184,
+     "logo": "img/logos/albany-state.png"
+    },
+    {
+     "name": "Abraham Baldwin Agricultural College",
+     "programs": [
+      {
+       "name": "Business (BS), with tracks in Economics, General Business, and Management",
+       "url": "https://www.abac.edu/programs/stafford-school-of-business/bachelor-of-science-business.html"
+      },
+      {
+       "name": "Writing and Communication (BS)",
+       "url": "https://www.abac.edu/programs/school-socsci-edu-arts/bs-writing-communication.html"
+      },
+      {
+       "name": "Agricultural Communication (BS)",
+       "url": "https://www.abac.edu/programs/school-agriculture-natural-resources/bs-agricultural-communication.html"
+      },
+      {
+       "name": "Agribusiness (BS)",
+       "url": "https://www.abac.edu/programs/school-agriculture-natural-resources/bs-agribusiness.html"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.abac.edu",
+     "nearestCampus": "Tifton",
+     "miles": 193,
+     "logo": "img/logos/abac.png"
+    },
+    {
+     "name": "South Georgia State College",
+     "programs": [
+      {
+       "name": "Business Administration (A.S.)",
+       "url": "https://www.sgsc.edu/academics/business-administration"
+      },
+      {
+       "name": "Communication (A.A.)",
+       "url": "https://www.sgsc.edu/academics/communication"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.sgsc.edu",
+     "nearestCampus": "Douglas",
+     "miles": 202,
+     "logo": "img/logos/south-georgia-state-college.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:SouthGeorgiaStateCollegeLogo.png"
+    },
+    {
+     "name": "Valdosta State University",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/business-administration/accounting/bba-accounting/"
+      },
+      {
+       "name": "Economics (BBA)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/business-administration/economics-finance-healthcare-administration/bba-economics/"
+      },
+      {
+       "name": "Finance (BBA)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/business-administration/economics-finance-healthcare-administration/bba-finance/"
+      },
+      {
+       "name": "General Business (BBA)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/business-administration/marketing-management/bba-general-business-online/"
+      },
+      {
+       "name": "Management (BBA)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/business-administration/marketing-management/bba-management/"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/business-administration/marketing-management/bba-marketing/"
+      },
+      {
+       "name": "Organizational Leadership (BAS)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/interdisciplinary-multidisciplinary-studies/bs-organizational-leadership/"
+      },
+      {
+       "name": "Communication – Public Relations (BFA)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/arts/communication-arts/bfa-speech-communication/"
+      },
+      {
+       "name": "Communication – Organizational Communication (BFA)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/arts/communication-arts/bfa-speech-communication/"
+      },
+      {
+       "name": "Interior Design (BFA)",
+       "url": "http://catalog.valdosta.edu/undergraduate/academic-programs/arts/art/bfa-interior-design/"
+      },
+      {
+       "name": "Georgia WebMBA (online)",
+       "url": "https://www.valdosta.edu/academics/graduate-school/our-programs/webmba.php"
+      },
+      {
+       "name": "Internal Audit Certificate",
+       "url": "https://www.valdosta.edu/colleges/business/accounting/iac-program.php"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.valdosta.edu",
+     "nearestCampus": "Valdosta",
+     "miles": 238,
+     "logo": "img/logos/valdosta-state-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Valdosta_university_logo.png"
+    },
+    {
+     "name": "College of Coastal Georgia",
+     "programs": [
+      {
+       "name": "Accounting (BS)",
+       "url": "https://www.ccga.edu/academics/business/accounting/"
+      },
+      {
+       "name": "General Business (BBA), with concentrations in Economics, Entrepreneurship, Leadership, and Management",
+       "url": "https://www.ccga.edu/academics/business/generalbusiness/"
+      },
+      {
+       "name": "Workforce Management and Leadership (Bachelor’s)",
+       "url": "https://www.ccga.edu/academics/business/workforcemanagement-and-leadership/"
+      },
+      {
+       "name": "Interdisciplinary Studies – Business or Communications concentration (BS)",
+       "url": "https://www.ccga.edu/academics/artsandsciences/interdisciplinary-studies/"
+      }
+     ],
+     "group": "usg",
+     "site": "https://www.ccga.edu",
+     "nearestCampus": "Brunswick",
+     "miles": 260,
+     "short": "CCGA",
+     "logo": "img/logos/college-of-coastal-georgia.png",
+     "logoSource": "https://en.wikipedia.org/wiki/File:College_of_Coastal_Georgia_(seal).png"
+    },
+    {
+     "name": "Agnes Scott College",
+     "programs": [
+      {
+       "name": "Business Management (Major; Minor)",
+       "url": "https://www.agnesscott.edu/academics/majors-minors/business-management/index.html"
+      },
+      {
+       "name": "Economics (Major; Minor)",
+       "url": "https://www.agnesscott.edu/academics/majors-minors/economics/index.html"
+      },
+      {
+       "name": "Mathematics-Economics (Major)",
+       "url": "https://www.agnesscott.edu/academics/majors-minors/mathematics/index.html"
+      },
+      {
+       "name": "Pre-Law (Pre-professional Track)",
+       "url": "https://www.agnesscott.edu/academics/majors-minors/pre-law/index.html"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.agnesscott.edu/",
+     "nearestCampus": "Decatur",
+     "miles": 33,
+     "logo": "img/logos/agnes-scott-college.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Agnes_Scott_College_wordmark.svg"
+    },
+    {
+     "name": "Savannah College of Art and Design",
+     "programs": [
+      {
+       "name": "Advertising (B.A.; B.F.A.; M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/advertising"
+      },
+      {
+       "name": "Business of Beauty and Fragrance (B.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/business-beauty-and-fragrance"
+      },
+      {
+       "name": "Creative Business Leadership (M.A.; M.B.I.)",
+       "url": "https://www.scad.edu/academics/programs/creative-business-leadership"
+      },
+      {
+       "name": "Design Management (M.A.; M.B.I.)",
+       "url": "https://www.scad.edu/academics/programs/design-management"
+      },
+      {
+       "name": "Fashion Marketing and Management (B.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/fashion-marketing-and-management"
+      },
+      {
+       "name": "Luxury and Brand Management (M.A.; M.F.A.)",
+       "url": "https://www.scad.edu/academics/programs/luxury-and-brand-management"
+      },
+      {
+       "name": "Service Design (B.F.A.; M.A.; M.B.I.)",
+       "url": "https://www.scad.edu/academics/programs/service-design"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.scad.edu/",
+     "nearestCampus": "Atlanta",
+     "miles": 34,
+     "logo": "img/logos/savannah-college-of-art-and-design.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Scad_college_art_design_logo.png"
+    },
+    {
+     "name": "Mercer University",
+     "programs": [
+      {
+       "name": "Accounting (BBA)",
+       "url": "https://business.mercer.edu/programs/undergraduate-bba/"
+      },
+      {
+       "name": "Finance (BBA)",
+       "url": "https://business.mercer.edu/programs/undergraduate-bba/"
+      },
+      {
+       "name": "Marketing (BBA)",
+       "url": "https://business.mercer.edu/programs/undergraduate-bba/"
+      },
+      {
+       "name": "Business Administration (BBA)",
+       "url": "https://business.mercer.edu/programs/undergraduate-bba/"
+      },
+      {
+       "name": "Economics (BBA)",
+       "url": "https://business.mercer.edu/programs/undergraduate-bba/"
+      },
+      {
+       "name": "Entrepreneurship (BBA)",
+       "url": "https://business.mercer.edu/programs/undergraduate-bba/"
+      },
+      {
+       "name": "International Business (BBA)",
+       "url": "https://business.mercer.edu/programs/undergraduate/international-business"
+      },
+      {
+       "name": "Human Resources Management (BBA)",
+       "url": "https://business.mercer.edu/programs/"
+      },
+      {
+       "name": "Evening MBA",
+       "url": "https://business.mercer.edu/programs/mba"
+      },
+      {
+       "name": "Master of Accountancy (MAcc)",
+       "url": "https://business.mercer.edu/programs/master-of-accountancy/"
+      },
+      {
+       "name": "Civil Engineering (BSE)",
+       "url": "https://engineering.mercer.edu/academic-programs/undergraduate-programs/civil-engineering/"
+      },
+      {
+       "name": "Environmental Engineering (BSE)",
+       "url": "https://engineering.mercer.edu/environmental"
+      },
+      {
+       "name": "Technical Communication (BS)",
+       "url": "https://engineering.mercer.edu/academic-programs/departments/technical-communication/"
+      },
+      {
+       "name": "Civil Engineering (MSE)",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/civil-engineering-mse/"
+      },
+      {
+       "name": "Environmental Engineering (MSE)",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/environmental-engineering-mse/"
+      },
+      {
+       "name": "Engineering Management (MSE)",
+       "url": "https://engineering.mercer.edu/academics/graduate/engineering-management.cfm"
+      },
+      {
+       "name": "Technical Communication Management (MS)",
+       "url": "https://engineering.mercer.edu/ms-tcm"
+      },
+      {
+       "name": "Technical Management (MS)",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/technical-management-ms/"
+      },
+      {
+       "name": "Environmental Systems (MS)",
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/environmental-systems-ms/"
+      },
+      {
+       "name": "Juris Doctor (JD)",
+       "url": "https://law.mercer.edu/academics/"
+      }
+     ],
+     "group": "private",
+     "site": "https://www.mercer.edu/",
+     "nearestCampus": "Macon",
+     "miles": 100,
+     "logo": "img/logos/mercer-university.png",
+     "logoSource": "https://commons.wikimedia.org/wiki/File:Mercer_University_logo.png"
     }
    ]
   }

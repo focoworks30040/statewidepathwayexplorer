@@ -438,6 +438,16 @@
         ["IT support", ["support", "help desk", "a+", "technician", "repair", "computer information"]],
         ["Data & AI", ["data", "database", "analytics", "artificial intelligence", "ai "]],
         ["Digital media & design", ["media", "design", "graphic", "video", "audio", "animation", "game", "photograph", "film", "visual"]]
+      ], pro: [
+        ["Accounting & finance", ["accounting", "bookkeep", "payroll", "tax", "financ", "banking", "quickbooks"]],
+        ["Business & management", ["business", "management", "manager", "supervis", "leadership", "entrepreneur", "small business"]],
+        ["Marketing & sales", ["marketing", "sales", "retail", "advertising", "social media", "customer"]],
+        ["Office & administration", ["office", "administrative", "receptionist", "clerical", "microsoft", "executive assistant"]],
+        ["Logistics & supply chain", ["logistic", "supply chain", "warehous", "distribution", "transportation"]],
+        ["Legal & paralegal", ["paralegal", "legal", "law", "court"]],
+        ["HR", ["human resource"]],
+        ["Healthcare business", ["medical office", "health", "coding", "billing", "medical"]],
+        ["Design & media", ["design", "graphic", "media", "photograph", "video", "interior"]]
       ] }
     },
     usg: {
@@ -493,6 +503,15 @@
         ["FinTech", ["fintech", "financial technolog"]],
         ["Math", ["math", "actuarial", "quantitative"]],
         ["Graduate degrees", ["(ms", "m.s", "(phd", "phd", "master", "mba", "mpa", "graduate", "(ma)", "m.s.e", "doctor"]]
+      ], pro: [
+        ["Accounting & finance", ["accounting", "financ", "banking", "actuar", "tax", "fintech", "real estate", "insurance", "risk"]],
+        ["Business & management", ["business", "management", "administration", "leadership", "entrepreneur", "organizational"]],
+        ["Marketing & sales", ["marketing", "sales", "advertising", "public relations", "brand", "retail"]],
+        ["Economics & analytics", ["economic", "analytic", "data", "statistic", "quantitative"]],
+        ["HR & people", ["human resource", "talent", "workforce"]],
+        ["Communication & media", ["communication", "journalism", "media", "design"]],
+        ["Law & policy", ["law", "legal", "policy", "public administration", "political"]],
+        ["Graduate degrees", ["mba", "(ms", "m.s", "master", "(phd", "phd", "doctor", "graduate", "j.d", "(jd"]]
       ] }
     }
   };
@@ -556,7 +575,7 @@
       <p class="dlg-sector">${esc(list.kicker)}</p>
       <h2 class="dlg-title" id="tcsgTitle">${esc(list.title(ind))}</h2>
       <p class="dlg-summary">${esc(list.summary(ind))}</p>
-      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : indId === "bio" ? (sys === "tcsg" ? "“bioscience” or “veterinary”" : "“biology” or “chemistry”") : indId === "tech" ? (sys === "tcsg" ? "“networking” or “cybersecurity”" : "“cybersecurity” or “data science”") : "“nursing” or “therapy”"}" autocomplete="off"></label>
+      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : indId === "bio" ? (sys === "tcsg" ? "“bioscience” or “veterinary”" : "“biology” or “chemistry”") : indId === "tech" ? (sys === "tcsg" ? "“networking” or “cybersecurity”" : "“cybersecurity” or “data science”") : indId === "pro" ? "“accounting” or “marketing”" : "“nursing” or “therapy”"}" autocomplete="off"></label>
       <div class="filter-row tcsg-filters" role="group" aria-label="Program types">
         <button class="chip is-on" type="button" data-prog-filter="">All programs</button>
         ${(list.filters[indId] || []).map(([label]) => `<button class="chip" type="button" data-prog-filter="${esc(label)}">${esc(label)}</button>`).join("")}
