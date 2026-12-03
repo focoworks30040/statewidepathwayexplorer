@@ -464,6 +464,15 @@
         ["Aviation & aerospace", ["aero", "aviation", "aircraft"]],
         ["Agriculture & food", ["agricultur", "food", "poultry", "turfgrass", "horticulture"]],
         ["Transfer pathways", ["pathway", "transfer", "dual degree", "dual-degree", "pre-engineering", "repp"]]
+      ], bio: [
+        ["Biology", ["biolog", "life science", "zoolog", "botan", "ecolog", "marine", "wildlife"]],
+        ["Biochemistry & molecular", ["biochem", "molecular", "cellular", "genetic", "genomic", "microbio", "biotech", "bioinformatic", "biomedical"]],
+        ["Chemistry", ["chemi"]],
+        ["Neuroscience", ["neuro"]],
+        ["Environmental & sustainability", ["environment", "sustainab", "conservation", "forestry", "natural resource", "water"]],
+        ["Agriculture & food", ["agricultur", "animal", "poultry", "food", "plant", "horticultur", "crop", "soil", "turf"]],
+        ["Health & pre-professional", ["pre-", "health", "pharma", "veterinar", "medical", "nursing", "kinesiolog", "exercise"]],
+        ["Graduate degrees", ["(ms", "(m.s", "m.s.", "(phd", "ph.d", "phd", "master", "doctor", "graduate"]]
       ] }
     }
   };
@@ -527,7 +536,7 @@
       <p class="dlg-sector">${esc(list.kicker)}</p>
       <h2 class="dlg-title" id="tcsgTitle">${esc(list.title(ind))}</h2>
       <p class="dlg-summary">${esc(list.summary(ind))}</p>
-      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : indId === "bio" ? "“bioscience” or “veterinary”" : "“nursing” or “therapy”"}" autocomplete="off"></label>
+      <label class="search tcsg-search"><span class="sr-only">Search programs</span><input type="search" id="tcsgSearch" placeholder="Search programs, like ${indId === "mfg" ? (sys === "tcsg" ? "“welding” or “CNC”" : "“mechanical” or “supply chain”") : indId === "bio" ? (sys === "tcsg" ? "“bioscience” or “veterinary”" : "“biology” or “chemistry”") : "“nursing” or “therapy”"}" autocomplete="off"></label>
       <div class="filter-row tcsg-filters" role="group" aria-label="Program types">
         <button class="chip is-on" type="button" data-prog-filter="">All programs</button>
         ${(list.filters[indId] || []).map(([label]) => `<button class="chip" type="button" data-prog-filter="${esc(label)}">${esc(label)}</button>`).join("")}
