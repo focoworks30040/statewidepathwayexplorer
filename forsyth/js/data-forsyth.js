@@ -21823,7 +21823,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://eu.edu/",
      "nearestCampus": "Franklin Springs",
-     "miles": 56
+     "miles": 56,
+     "logo": "img/logos/emmanuel-university.png"
     },
     {
      "name": "Berry College",
@@ -21976,7 +21977,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.wesleyancollege.edu/",
      "nearestCampus": "Macon",
-     "miles": 95
+     "miles": 95,
+     "logo": "img/logos/wesleyan-college.png"
     },
     {
      "name": "LaGrange College",
@@ -22085,7 +22087,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.paine.edu/",
      "nearestCampus": "Augusta",
-     "miles": 133
+     "miles": 133,
+     "logo": "img/logos/paine-college.png"
     },
     {
      "name": "Brewton-Parker College",
@@ -23723,7 +23726,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://eu.edu/",
      "nearestCampus": "Franklin Springs",
-     "miles": 56
+     "miles": 56,
+     "logo": "img/logos/emmanuel-university.png"
     },
     {
      "name": "Berry College",
@@ -23812,7 +23816,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.wesleyancollege.edu/",
      "nearestCampus": "Macon",
-     "miles": 95
+     "miles": 95,
+     "logo": "img/logos/wesleyan-college.png"
     },
     {
      "name": "LaGrange College",
@@ -23973,7 +23978,8 @@ window.FOCO = {
      "group": "private",
      "site": "https://www.paine.edu/",
      "nearestCampus": "Augusta",
-     "miles": 133
+     "miles": 133,
+     "logo": "img/logos/paine-college.png"
     },
     {
      "name": "Brewton-Parker College",
