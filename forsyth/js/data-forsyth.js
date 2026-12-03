@@ -7188,7 +7188,10 @@ window.FOCO = {
      "Consolidated Banking SVC Inc",
      "Automated Profit Sharing"
     ]
-   }
+   },
+   "hero": "img/industries/pro.jpg",
+   "heroAlt": "Coworkers at their desks in an open office under hanging lights",
+   "heroPos": "center 78%"
   },
   {
    "id": "tech",
