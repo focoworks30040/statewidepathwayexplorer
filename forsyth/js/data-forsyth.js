@@ -17011,87 +17011,87 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (B.S.)",
-       "url": null
+       "url": "https://ung.edu/degrees/bachelors/computer-science.php"
       },
       {
        "name": "Computer Science Endorsement",
-       "url": null
+       "url": "https://ung.edu/college-of-education/endorsements.php"
       },
       {
        "name": "Computer Science Pathway",
-       "url": null
+       "url": "https://ung.edu/degrees/associate/computer-science-pathway.php"
       },
       {
        "name": "Cybersecurity (B.S.)",
-       "url": null
+       "url": "https://ung.edu/degrees/bachelors/cybersecurity.php"
       },
       {
        "name": "Data Science Minor",
-       "url": null
+       "url": "https://ung.edu/degrees/index.php"
       },
       {
        "name": "Information Assurance & Security Minor",
-       "url": null
+       "url": "https://ung.edu/degrees/index.php"
       },
       {
        "name": "Information Systems (B.B.A.)",
-       "url": null
+       "url": "https://ung.edu/degrees/bachelors/computer-information-systems.php"
       },
       {
        "name": "Machine Learning Minor",
-       "url": null
+       "url": "https://ung.edu/degrees/minor/machine-learning.php"
       },
       {
        "name": "Mobile App Development Minor",
-       "url": null
+       "url": "https://ung.edu/degrees/index.php"
       },
       {
        "name": "FinTech Minor",
-       "url": null
+       "url": "https://ung.edu/degrees/minor/fintech.php"
       },
       {
        "name": "Geographic Information Science Certificate",
-       "url": null
+       "url": "https://ung.edu/degrees/certificate/geographic-information-science.php"
       },
       {
        "name": "Geospatial Intelligence Certificate",
-       "url": null
+       "url": "https://ung.edu/degrees/certificate/geospatial-intelligence-certificate.php"
       },
       {
        "name": "Geospatial Science & Technology Graduate Certificate",
-       "url": null
+       "url": "https://ung.edu/degrees/graduate/geospatial-science-technology-certificate.php"
       },
       {
        "name": "Geospatial Science and Technology Minor",
-       "url": null
+       "url": "https://ung.edu/institute-environmental-spatial-analysis/academic-programs/minors/index.php"
       },
       {
        "name": "Spatial Information & Data Sciences (M.S.)",
-       "url": null
+       "url": "https://ung.edu/institute-environmental-spatial-analysis/academic-programs/index.php"
       },
       {
        "name": "Technology Leadership Graduate Certificate",
-       "url": null
+       "url": "https://ung.edu/degrees/graduate/technology-leadership-certificate.php"
       },
       {
        "name": "Technology Management (B.A.S.)",
-       "url": null
+       "url": "https://ung.edu/degrees/bachelors/technology-management.php"
       },
       {
        "name": "Digital Design & Fabrication Certificate",
-       "url": null
+       "url": "https://ung.edu/degrees/certificate/digital-design-fabrication.php"
       },
       {
        "name": "Digital Design & Fabrication Minor",
-       "url": null
+       "url": "https://ung.edu/degrees/minor/digital-design-fabrication.php"
       },
       {
        "name": "Digital Arts Minor",
-       "url": null
+       "url": "https://ung.edu/visual-arts/degrees-programs/index.php"
       },
       {
        "name": "Game Studies Minor",
-       "url": null
+       "url": "https://ung.edu/degrees/minor/game-studies.php"
       }
      ],
      "group": "usg",
@@ -17106,35 +17106,35 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Information Systems (B.B.A.)",
-       "url": null
+       "url": "https://admissions.gsu.edu/program/computer-information-systems-bba/?utm_source=gsu-intelligence-search&utm_medium=search-only-embed&utm_campaign=ug-admissions&utm_content=result"
       },
       {
        "name": "Computer Science Pathway (A.S.)",
-       "url": null
+       "url": "https://admissions.gsu.edu/program/computer-science-as/?utm_source=gsu-intelligence-search&utm_medium=search-only-embed&utm_campaign=ug-admissions&utm_content=result"
       },
       {
        "name": "Computer Science (B.S.; B.S./M.S.)",
-       "url": null
+       "url": "https://admissions.gsu.edu/program/computer-science-bs-ms/?utm_source=gsu-intelligence-search&utm_medium=search-only-embed&utm_campaign=ug-admissions&utm_content=result"
       },
       {
        "name": "Data Science (B.S.; Certificate)",
-       "url": null
+       "url": "https://admissions.gsu.edu/program/data-science-bs/?utm_source=gsu-intelligence-search&utm_medium=search-only-embed&utm_campaign=ug-admissions&utm_content=result"
       },
       {
        "name": "Geographic Information Science (Certificate)",
-       "url": null
+       "url": "https://admissions.gsu.edu/program/geosciences-certificate-in-geographic-information-science/?utm_source=gsu-intelligence-search&utm_medium=search-only-embed&utm_campaign=ug-admissions&utm_content=result"
       },
       {
        "name": "Game Design (B.A.) and Game Development (B.S.)",
-       "url": null
+       "url": "https://admissions.gsu.edu/program/game-design-ba/?utm_source=gsu-intelligence-search&utm_medium=search-only-embed&utm_campaign=ug-admissions&utm_content=result"
       },
       {
        "name": "Information Technology (BIT)",
-       "url": null
+       "url": "https://admissions.gsu.edu/program/bit/?utm_source=gsu-intelligence-search&utm_medium=search-only-embed&utm_campaign=ug-admissions&utm_content=result"
       },
       {
        "name": "Social Science Data Analytics (Certificate)",
-       "url": null
+       "url": "https://admissions.gsu.edu/program/ssda-undergraduate-certificate/?utm_source=gsu-intelligence-search&utm_medium=search-only-embed&utm_campaign=ug-admissions&utm_content=result"
       }
      ],
      "group": "usg",
@@ -17150,39 +17150,39 @@ window.FOCO = {
      "programs": [
       {
        "name": "Information Technology (B.S.; Minor)",
-       "url": null
+       "url": "https://www.ggc.edu/academics/information-technology"
       },
       {
        "name": "Management Information Systems (B.S.)",
-       "url": null
+       "url": "https://www.ggc.edu/academics/management-information-systems"
       },
       {
        "name": "Cybersecurity (Certificate)",
-       "url": null
+       "url": "https://catalog.ggc.edu/preview_program.php?catoid=55&poid=2404&_gl=1*50bxuo*_ga*MTI3NTY4MDg1OC4xNzkwOTU4NjQw*_ga_E559LJ4MFH*czE3OTI3ODU2NDkkbzIkZzEkdDE3OTI3ODYzMTkkajUzJGwwJGgw&_ga=2.206563476.646473437.1792785650-1275680858.1790958640"
       },
       {
        "name": "Business Intelligence (Certificate)",
-       "url": null
+       "url": "https://catalog.ggc.edu/preview_program.php?catoid=55&poid=2406&_gl=1*u0o79t*_ga*MTI3NTY4MDg1OC4xNzkwOTU4NjQw*_ga_E559LJ4MFH*czE3OTI3ODU2NDkkbzIkZzEkdDE3OTI3ODYzMzYkajM2JGwwJGgw&_ga=2.206563476.646473437.1792785650-1275680858.1790958640"
       },
       {
        "name": "Mathematics (B.S.; Minor)",
-       "url": null
+       "url": "https://www.ggc.edu/academics/mathematics"
       },
       {
        "name": "Statistics (Minor)",
-       "url": null
+       "url": "https://catalog.ggc.edu/preview_program.php?catoid=55&poid=2449&_gl=1*12abwye*_ga*MTI3NTY4MDg1OC4xNzkwOTU4NjQw*_ga_E559LJ4MFH*czE3OTI3ODU2NDkkbzIkZzEkdDE3OTI3ODYzNzUkajU5JGwwJGgw&_ga=2.185666478.646473437.1792785650-1275680858.1790958640"
       },
       {
        "name": "Geography (Minor)",
-       "url": null
+       "url": "https://catalog.ggc.edu/preview_program.php?catoid=55&poid=2430&_gl=1*1u8il2r*_ga*MTI3NTY4MDg1OC4xNzkwOTU4NjQw*_ga_E559LJ4MFH*czE3OTI3ODU2NDkkbzIkZzEkdDE3OTI3ODY0MDkkajI1JGwwJGgw&_ga=2.185666478.646473437.1792785650-1275680858.1790958640"
       },
       {
        "name": "Professional Editing for Film and Television (Nexus)",
-       "url": null
+       "url": "https://www.ggc.edu/academics/school-of-liberal-arts/professional-editing-for-film-and-television"
       },
       {
        "name": "Professional Sound Design (Nexus)",
-       "url": null
+       "url": "https://www.ggc.edu/academics/school-of-liberal-arts/professional-sound-design"
       }
      ],
      "group": "usg",
@@ -17197,87 +17197,87 @@ window.FOCO = {
      "programs": [
       {
        "name": "Artificial Intelligence (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/artificial-intelligence.php"
       },
       {
        "name": "Computer Engineering (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/computer-engineering.php"
       },
       {
        "name": "Computer Game Design and Development (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/computer-game-design.php"
       },
       {
        "name": "Computer Science (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/bachelor-degrees/computer-science/"
       },
       {
        "name": "Cybersecurity (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/cybersecurity.php"
       },
       {
        "name": "Data Science and Analytics (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/data-science-analytics.php"
       },
       {
        "name": "Financial Technologies (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/fintech.php"
       },
       {
        "name": "Geospatial Sciences (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/geospatial-sciences.php"
       },
       {
        "name": "Information Technology (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/information-technology.php"
       },
       {
        "name": "Information Technology (BAS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/information-technology-applied-science.php"
       },
       {
        "name": "Information Systems (BBA)",
-       "url": null
+       "url": "https://kennesaw.edu/degrees-programs/bachelor-degrees/information-systems.php"
       },
       {
        "name": "Software Engineering (BS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/degrees-programs/bachelor-degrees/software-engineering.php"
       },
       {
        "name": "Artificial Intelligence (MS)",
-       "url": null
+       "url": "https://kennesaw.edu/degrees-programs/master-degrees/artifical-intelligence.php"
       },
       {
        "name": "Computer Science (MS)",
-       "url": null
+       "url": "https://kennesaw.edu/degrees-programs/master-degrees/computer-science.php"
       },
       {
        "name": "Cybersecurity (MS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/master-degrees/cybersecurity/index.php"
       },
       {
        "name": "Data Science and Analytics (MS)",
-       "url": null
+       "url": "https://kennesaw.edu/master-degrees/applied-statistics-analytics/index.php"
       },
       {
        "name": "Digital Financial Technologies (MS)",
-       "url": null
+       "url": "https://kennesaw.edu/degrees-programs/master-degrees/fintech.php"
       },
       {
        "name": "Information Technology (MS)",
-       "url": null
+       "url": "https://www.kennesaw.edu/master-degrees/information-technology"
       },
       {
        "name": "Software Engineering (MS)",
-       "url": null
+       "url": "https://kennesaw.edu/master-degrees/software-engineering/index.php"
       },
       {
        "name": "Technology Management and Leadership (MSTML)",
-       "url": null
+       "url": "https://www.kennesaw.edu/master-degrees/information-systems/index.php"
       },
       {
        "name": "MBA–MSTML Dual Degree",
-       "url": null
+       "url": "https://campus.kennesaw.edu/colleges-departments/coles/degrees-programs/graduate/mba/programs/dual-mba-mstml.php"
       }
      ],
      "group": "usg",
@@ -17292,27 +17292,27 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science Pathway (A.S.)",
-       "url": null
+       "url": "https://www.highlands.edu/areas-of-study/computer-science-program/"
       },
       {
        "name": "Computer Information Systems Pathway (A.S.)",
-       "url": null
+       "url": "https://www.highlands.edu/areas-of-study/computer-information-systems-program/"
       },
       {
        "name": "Financial Technology Pathway (A.S.)",
-       "url": null
+       "url": "https://www.highlands.edu/areas-of-study/financial-technology-pathway/"
       },
       {
        "name": "Mathematics Pathway (A.S.)",
-       "url": null
+       "url": "https://www.highlands.edu/areas-of-study/mathematics-program/"
       },
       {
        "name": "Digital Media & Communication (B.S.)",
-       "url": null
+       "url": "https://www.highlands.edu/academic-programs/bachelor-science-digital-media-and-communication/"
       },
       {
        "name": "Graphic Design Pathway (A.A.)",
-       "url": null
+       "url": "https://www.highlands.edu/areas-of-study/graphic-design-pathway"
       }
      ],
      "group": "usg",
@@ -17327,79 +17327,79 @@ window.FOCO = {
      "programs": [
       {
        "name": "Algorithms, Combinatorics, and Optimization (PhD)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/algorithms-combinatorics-optimization-phd/"
       },
       {
        "name": "Analytics (MS)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/analytics-ms"
       },
       {
        "name": "Applications of Artificial Intelligence and Machine Learning (Minor)",
-       "url": null
+       "url": "https://coe.gatech.edu/minors"
       },
       {
        "name": "Computation and Cognition (Minor)",
-       "url": null
+       "url": "https://psychology.gatech.edu/node/9890"
       },
       {
        "name": "Computational Data Analysis (Minor)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/minor-computational-data-analysis"
       },
       {
        "name": "Computational Media (BS)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/computational-media-bs/"
       },
       {
        "name": "Computational Media & Digital Media (BS/MS)",
-       "url": null
+       "url": "https://dm.lmc.gatech.edu/"
       },
       {
        "name": "Computational Science and Engineering (MS) · Computational Science and Engineering (PhD)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/computational-science-engineering-ms/"
       },
       {
        "name": "Computer Engineering (BS)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/computer-engineering-bs/"
       },
       {
        "name": "Computer Science (BS) · Computer Science (MS) · Computer Science (PhD)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/computer-science-bs"
       },
       {
        "name": "Cybersecurity (MS)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/cybersecurity-ms/"
       },
       {
        "name": "Digital Media (MS) · Digital Media (PhD)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/digital-media-ms"
       },
       {
        "name": "Geographic Information Science and Technology (MS)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/gist-ms"
       },
       {
        "name": "Human-Centered Computing (PhD)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/human-centered-computing-phd"
       },
       {
        "name": "Human-Computer Interaction (MS)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/human-computer-interaction-ms/"
       },
       {
        "name": "Machine Learning (PhD)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/machine-learning-phd/"
       },
       {
        "name": "Mathematics and Computing (BS)",
-       "url": null
+       "url": "https://sciences.gatech.edu/undergraduate-studies-mathematics-computing"
       },
       {
        "name": "Quantum Sciences and Technology (Minor)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/minor-quantum-sciences-technology"
       },
       {
        "name": "Scientific and Engineering Computing (Minor)",
-       "url": null
+       "url": "https://catalog.gatech.edu/programs/minor-scientific-engineering-computing/"
       }
      ],
      "group": "usg",
@@ -17415,35 +17415,35 @@ window.FOCO = {
      "programs": [
       {
        "name": "Business Administration, Financial Technology (B.B.A.)",
-       "url": null
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
       },
       {
        "name": "Financial Technology (A.S., eMajor)",
-       "url": null
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
       },
       {
        "name": "Financial Technology (A.S. and B.B.A. Certificates)",
-       "url": null
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
       },
       {
        "name": "Computer Information Systems (A.S. Pathway)",
-       "url": null
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
       },
       {
        "name": "Cyber Security (A.S. Pathway; Certificate)",
-       "url": null
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
       },
       {
        "name": "Information Technology (Certificate)",
-       "url": null
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
       },
       {
        "name": "Digital Entertainment, eSports, and Game Development (Certificate)",
-       "url": null
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
       },
       {
        "name": "Film & Television Post-Production (Certificate)",
-       "url": null
+       "url": "https://www.atlm.edu/academics/degrees-and-certificates.aspx"
       }
      ],
      "group": "usg",
@@ -17457,63 +17457,63 @@ window.FOCO = {
      "programs": [
       {
        "name": "Data Analytics for Business Decision Making (Minor)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/business/accounting-finance-economics/data-analytics-minor/"
       },
       {
        "name": "FinTech (Minor)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/business/accounting-finance-economics/fintech-minor/"
       },
       {
        "name": "BIT with MS in Cyber Technology",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/combined_degrees/bit_msct/"
       },
       {
        "name": "BIT with MS in Data Science",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/combined_degrees/bit_msds/"
       },
       {
        "name": "BS in Computer Science with MS in Cyber Technology",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/combined_degrees/bscs_msct/"
       },
       {
        "name": "BSCS with MS in Data Science",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/combined_degrees/bscs_msds/"
       },
       {
        "name": "Cyber Technology (MS)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/graduate-studies/cyber-technology-ms/"
       },
       {
        "name": "Data Science (MS)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/graduate-studies/data-science-ms/"
       },
       {
        "name": "Bachelor of Science in Cybersecurity",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/computer-science-information-technology/cybersecurity-bs/"
       },
       {
        "name": "Cybersecurity (Certificate)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/computer-science-information-technology/cybersecurity-certificate/"
       },
       {
        "name": "Artificial Intelligence (Certificate)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/computer-science-information-technology/artificial-intelligence-certificate/"
       },
       {
        "name": "Information Technology (AAS)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/computer-science-information-technology/information-technology-aas/"
       },
       {
        "name": "Information Technology (BIT)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/computer-science-information-technology/information-technology-bit/"
       },
       {
        "name": "Information Technology (Minor)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/computer-science-information-technology/information-technology-minor/"
       },
       {
        "name": "Computer Science (BS)",
-       "url": null
+       "url": "https://catalog.clayton.edu/academic-catalog/information-mathematical-sciences/computer-science-information-technology/computer-science-bs/"
       }
      ],
      "group": "usg",
@@ -17529,91 +17529,91 @@ window.FOCO = {
      "programs": [
       {
        "name": "Graphic Design",
-       "url": null
+       "url": "https://art.uga.edu/programs/graphic-design/"
       },
       {
        "name": "Scientific Illustration",
-       "url": null
+       "url": "https://franklin.uga.edu/majors-degrees/art-area-emphasis-scientific-illustration-bfa"
       },
       {
        "name": "Journalism and Digital Media",
-       "url": null
+       "url": "https://grady.uga.edu/academics/journalism/"
       },
       {
        "name": "Advertising",
-       "url": null
+       "url": "https://grady.uga.edu/academics/advertising-public-relations/"
       },
       {
        "name": "Communication Studies",
-       "url": null
+       "url": "https://www.franklin.uga.edu/majors-degrees/communication-studies-ab"
       },
       {
        "name": "Digital Media",
-       "url": null
+       "url": "https://grady.uga.edu/certificates/new-media-certificate/"
       },
       {
        "name": "User Experience / UX-related programs",
-       "url": null
+       "url": "https://grady.uga.edu/certificates/new-media-certificate/"
       },
       {
        "name": "Management Information Systems",
-       "url": null
+       "url": "https://www.terry.uga.edu/majors-and-minor/management-information-systems/"
       },
       {
        "name": "Business Analytics, M.S.",
-       "url": null
+       "url": "https://www.terry.uga.edu/msba/"
       },
       {
        "name": "Marketing Analytics",
-       "url": null
+       "url": "https://www.terry.uga.edu/mmr/"
       },
       {
        "name": "Applied Consumer Analytics",
-       "url": null
+       "url": "https://www.fcs.uga.edu/fhce/applied-consumer-analytics"
       },
       {
        "name": "Geography",
-       "url": null
+       "url": "https://geography.uga.edu/majors-degrees/content/geography-bachelor-science-bs"
       },
       {
        "name": "Geographic Information Science",
-       "url": null
+       "url": "https://geography.uga.edu/geographic-information-science"
       },
       {
        "name": "Geospatial Information Science",
-       "url": null
+       "url": "https://geography.uga.edu/geographic-information-science-0"
       },
       {
        "name": "Computer Systems Engineering",
-       "url": null
+       "url": "https://engineering.uga.edu/degree/bs-computer-systems-engineering/"
       },
       {
        "name": "Electrical and Electronics Engineering",
-       "url": null
+       "url": "https://engineering.uga.edu/degree/bs-electrical-electronics-engineering/"
       },
       {
        "name": "Computer Science",
-       "url": null
+       "url": "https://computing.uga.edu/majors-degrees/content/computer-science-bs"
       },
       {
        "name": "Data Science",
-       "url": null
+       "url": "https://computing.uga.edu/majors-degrees/content/data-science-bs"
       },
       {
        "name": "Artificial Intelligence",
-       "url": null
+       "url": "https://cs.uga.edu/artificial-intelligence-opportunities-school-computing"
       },
       {
        "name": "Cybersecurity",
-       "url": null
+       "url": "https://computing.uga.edu/master-science-cybersecurity-and-privacy"
       },
       {
        "name": "Data Analytics",
-       "url": null
+       "url": "https://computing.uga.edu/applied-data-science-certificate-requirements"
       },
       {
        "name": "Statistics",
-       "url": null
+       "url": "https://www.franklin.uga.edu/statistics-bs"
       }
      ],
      "group": "usg",
@@ -17629,39 +17629,39 @@ window.FOCO = {
      "programs": [
       {
        "name": "Information Technology (BAS)",
-       "url": null
+       "url": "https://www.daltonstate.edu/program/information-technology-bas/"
       },
       {
        "name": "Management Information Systems (BBA)",
-       "url": null
+       "url": "https://www.daltonstate.edu/program/management-information-systems-bba/"
       },
       {
        "name": "General Studies (AS), Computer Science Pathway",
-       "url": null
+       "url": "https://www.daltonstate.edu/program/general-studies-as-computer-science-pathway/"
       },
       {
        "name": "Mathematics (BS)",
-       "url": null
+       "url": "https://www.daltonstate.edu/program/mathematics-bs/"
       },
       {
        "name": "Mathematics (BS), Actuarial Science concentration",
-       "url": null
+       "url": "https://www.daltonstate.edu/program/mathematics-bs-actuarial-science-concentration/"
       },
       {
        "name": "Mathematics (Minor)",
-       "url": null
+       "url": "http://catalog.daltonstate.edu/minors/mathematics/"
       },
       {
        "name": "Business Analytics (Minor)",
-       "url": null
+       "url": "http://catalog.daltonstate.edu/minors/businessanalytics/index.html"
       },
       {
        "name": "Financial Technology (Minor, Online)",
-       "url": null
+       "url": "https://www.daltonstate.edu/program/financial-technology-minor-online/"
       },
       {
        "name": "Communication (BA), Digital/Social Media concentration",
-       "url": null
+       "url": "https://www.daltonstate.edu/program/communication-ba/"
       }
      ],
      "group": "usg",
@@ -17676,63 +17676,63 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Computing",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Data Intelligence & Business Analytics",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Management Information Systems",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Mathematics — Applied Statistics & Data Analytics",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Physics — Computational Physics",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Earth & Environmental Sciences — Geographic Information Systems",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Interdisciplinary Studies — Data Science Pathway",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Interdisciplinary Studies — Materials Science Pathway",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Interdisciplinary Studies — Film Pathway",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Mass Communications — Digital Media & Entertainment",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Film & Video Production",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Art — Animation, Illustration & Digital Arts",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Art — Graphic Design",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       },
       {
        "name": "Theatre — Design/Technology Concentration",
-       "url": null
+       "url": "https://www.westga.edu/academics/programs.php"
       }
      ],
      "group": "usg",
@@ -17747,7 +17747,7 @@ window.FOCO = {
      "programs": [
       {
        "name": "Information Technology (A.S.)",
-       "url": null
+       "url": "https://www.gordonstate.edu/academics/majors-and-programs/associate-of-science/information-technology/index.html"
       }
      ],
      "group": "usg",
@@ -17762,35 +17762,35 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (B.S.; Minor)",
-       "url": null
+       "url": "https://www.gcsu.edu/business/iscs/bs-computer-science"
       },
       {
        "name": "Data Science (B.S.)",
-       "url": null
+       "url": "https://www.gcsu.edu/business/iscs/data-science-bs"
       },
       {
        "name": "Management Information Systems (B.B.A.; Minor)",
-       "url": null
+       "url": "https://www.gcsu.edu/business/iscs/bba-management-information-systems"
       },
       {
        "name": "Mathematics (B.S.; Minor)",
-       "url": null
+       "url": "https://www.gcsu.edu/artsandsciences/chemphysmath/mathematics-bs"
       },
       {
        "name": "Geography (B.A.; Minor)",
-       "url": null
+       "url": "https://www.gcsu.edu/artsandsciences/history/geography-ba"
       },
       {
        "name": "Graphic Design (Minor)",
-       "url": null
+       "url": "https://www.gcsu.edu/artsandsciences/art/graphic-design-minor"
       },
       {
        "name": "Creative Music Media (Minor)",
-       "url": null
+       "url": "https://www.gcsu.edu/artsandsciences/music/creative-music-media-minor"
       },
       {
        "name": "Information Studies (Minor)",
-       "url": null
+       "url": "https://www.gcsu.edu/library/information-studies-minor"
       }
      ],
      "group": "usg",
@@ -17805,31 +17805,31 @@ window.FOCO = {
      "programs": [
       {
        "name": "Applied Artificial Intelligence (B.S.), Data Science, Project Leadership, and Advanced AI concentrations",
-       "url": null
+       "url": "https://www.mga.edu/programs/applied-ai-bs.php"
       },
       {
        "name": "Computer Science (A.S.; B.S., Human Computer Interaction concentration)",
-       "url": null
+       "url": "https://www.mga.edu/computing/computer-science/index.php"
       },
       {
        "name": "Information Technology (B.S.), Cyber Forensics, Cybersecurity, Data Analytics, Financial Technology, Health Informatics, Integrated Digital Media and Game Design, Networking Technologies and Administration, Software Engineering, Technology Entrepreneurship, and Web Applications Development concentrations",
-       "url": null
+       "url": "https://www.mga.edu/programs/information-technology-bs.php"
       },
       {
        "name": "Financial Technology (A.S.)",
-       "url": null
+       "url": "https://www.mga.edu/computing/information-technology/emajor/index.php"
       },
       {
        "name": "Mathematics (B.S.), Applied Statistics and General Mathematics concentrations",
-       "url": null
+       "url": "https://www.mga.edu/computing/mathematics-statistics/index.php"
       },
       {
        "name": "Applied Art and Design (B.A.), Digital Media, Graphic Design, and Multimedia concentrations",
-       "url": null
+       "url": "https://www.mga.edu/programs/applied-art/index.php"
       },
       {
        "name": "Music (B.A.), Production concentration",
-       "url": null
+       "url": "https://www.mga.edu/programs/music/about.php"
       }
      ],
      "group": "usg",
@@ -17845,11 +17845,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science",
-       "url": null
+       "url": "https://www.fvsu.edu/academics/computer-science"
       },
       {
        "name": "Applied Statistics (Minor)",
-       "url": null
+       "url": "https://www.fvsu.edu/academics/applied-statistics"
       }
      ],
      "group": "usg",
@@ -17864,27 +17864,27 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (B.S.; M.S.; Minor)",
-       "url": null
+       "url": "https://www.columbusstate.edu/degrees-and-programs/computer-science-applied-ms.php"
       },
       {
        "name": "Cybersecurity (Cert.; Adv. Cert.; B.S.; M.S.; Nexus)",
-       "url": null
+       "url": "https://www.columbusstate.edu/degrees-and-programs/cybersecurity-bs.php"
       },
       {
        "name": "Data Analytics (Cert.; Minor)",
-       "url": null
+       "url": "https://www.columbusstate.edu/degrees-and-programs/data-analytics-undergraduate-certificate.php"
       },
       {
        "name": "Geographic Information Systems (Cert.)",
-       "url": null
+       "url": "https://www.columbusstate.edu/degrees-and-programs/geographic-information-systems-and-science-certificate.php"
       },
       {
        "name": "Information Technology (B.S.)",
-       "url": null
+       "url": "https://www.columbusstate.edu/degrees-and-programs/information-technology-bs.php"
       },
       {
        "name": "Management Information Systems (B.B.A.; Minor)",
-       "url": null
+       "url": "https://www.columbusstate.edu/degrees-and-programs/management-information-systems-bba.php"
       }
      ],
      "group": "usg",
@@ -17900,39 +17900,39 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (BS; MS)",
-       "url": null
+       "url": "https://www.augusta.edu/programs/computer-science-bs.php"
       },
       {
        "name": "Cyber Operations (BS)",
-       "url": null
+       "url": "https://www.augusta.edu/programs/cyber-operations-bs.php"
       },
       {
        "name": "Cybersecurity (BS)",
-       "url": null
+       "url": "https://www.augusta.edu/programs/cybersecurity-bs.php"
       },
       {
        "name": "Cybersecurity Engineering (BS)",
-       "url": null
+       "url": "https://www.augusta.edu/programs/cybersecurity-engineering-bs.php"
       },
       {
        "name": "Data Science (BS; MS)",
-       "url": null
+       "url": "https://www.augusta.edu/programs/data-science-bs.php"
       },
       {
        "name": "Information Technology (BS)",
-       "url": null
+       "url": "https://www.augusta.edu/programs/information-technology-bs.php"
       },
       {
        "name": "Cyber Defender and Advanced Cyber Defender (Certificates)",
-       "url": null
+       "url": "https://www.augusta.edu/ccs/certificates.php"
       },
       {
        "name": "Information Security Management (MA)",
-       "url": null
+       "url": "https://www.augusta.edu/online/ms-cybersecurity-management-technology.php"
       },
       {
        "name": "Computer and Cyber Sciences (PhD)",
-       "url": null
+       "url": "https://www.augusta.edu/programs/computer-cyber-sciences-phd.php"
       }
      ],
      "group": "usg",
@@ -17946,23 +17946,23 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (B.S.)",
-       "url": null
+       "url": "https://www.gsw.edu/college-of-business-and-computing/computer-science"
       },
       {
        "name": "Information Technology (B.S.), Data Science, Health Informatics, Multimedia & Mobile App Development, and Project Management concentrations",
-       "url": null
+       "url": "https://www.gsw.edu/college-of-business-and-computing/information-technology"
       },
       {
        "name": "Mathematics (B.S.)",
-       "url": null
+       "url": "https://www.gsw.edu/arts-and-sciences/mathematics/math"
       },
       {
        "name": "Communication and Emerging Media (B.A.)",
-       "url": null
+       "url": "https://www.gsw.edu/arts-and-sciences/music-communication-emerging-media/communication-emerging-media"
       },
       {
        "name": "Art (B.F.A.), Digital Arts concentration",
-       "url": null
+       "url": "https://www.gsw.edu/arts-and-sciences/visual-arts/digital-arts"
       }
      ],
      "group": "usg",
@@ -17978,31 +17978,31 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science",
-       "url": null
+       "url": "https://www.georgiasouthern.edu/degrees/bs-in-computer-science"
       },
       {
        "name": "Computer Engineering",
-       "url": null
+       "url": "https://www.georgiasouthern.edu/degrees/bs-computer-engineering"
       },
       {
        "name": "Information Technology",
-       "url": null
+       "url": "https://www.georgiasouthern.edu/degrees/bachelor-of-information-technology-online"
       },
       {
        "name": "Information Systems",
-       "url": null
+       "url": "https://www.georgiasouthern.edu/degrees/business-information-systems"
       },
       {
        "name": "Applied Computing",
-       "url": null
+       "url": "https://www.georgiasouthern.edu/degrees/phd-in-applied-computing"
       },
       {
        "name": "Computer Programming",
-       "url": null
+       "url": "https://www.georgiasouthern.edu/degrees/graduate-certificate-in-computer-programming"
       },
       {
        "name": "Cybercrime",
-       "url": null
+       "url": "https://www.georgiasouthern.edu/degrees/graduate-certificate-in-cybercrime-online"
       }
      ],
      "group": "usg",
@@ -18018,7 +18018,7 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (Bachelors)",
-       "url": null
+       "url": "https://catalog.asurams.edu/undergraduate/arts-sciences/mathematics-computer-science/computer-science-bachelor-science/"
       }
      ],
      "group": "usg",
@@ -18032,11 +18032,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Fundamentals of Data Analytics (Certificate)",
-       "url": null
+       "url": "https://www.abac.edu/programs/school-nursing-health-natural-sciences/certificate-fundamentals-data-analytics.html"
       },
       {
        "name": "Digital Media & Professional Communication (Certificate)",
-       "url": null
+       "url": "https://www.abac.edu/programs/school-socsci-edu-arts/certificate-digital-media-professional-communication.html"
       }
      ],
      "group": "usg",
@@ -18050,11 +18050,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (A.S.)",
-       "url": null
+       "url": "https://www.sgsc.edu/academics/computer-science"
       },
       {
        "name": "Mathematics (A.S.)",
-       "url": null
+       "url": "https://www.sgsc.edu/academics/mathematics"
       }
      ],
      "group": "usg",
@@ -18069,19 +18069,19 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science Technology",
-       "url": null
+       "url": "https://savannahstate.edu/programs/computer-science-technology/"
       },
       {
        "name": "Cyber Security",
-       "url": null
+       "url": "https://savannahstate.edu/programs/cyber-security/"
       },
       {
        "name": "Data Analytics",
-       "url": null
+       "url": "https://savannahstate.edu/programs/data-analytics/"
       },
       {
        "name": "Computer Information Systems, Logistics and Supply Chain",
-       "url": null
+       "url": "https://savannahstate.edu/programs/computer-information-systems-logistics-and-supply-chain/"
       }
      ],
      "group": "usg",
@@ -18096,27 +18096,27 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science, B.S.",
-       "url": null
+       "url": "https://www.valdosta.edu/programs/"
       },
       {
        "name": "Computer Information Systems, B.S.",
-       "url": null
+       "url": "https://www.valdosta.edu/programs/"
       },
       {
        "name": "Data Science, B.S.",
-       "url": null
+       "url": "https://www.valdosta.edu/programs/"
       },
       {
        "name": "Engineering Technology, B.S.",
-       "url": null
+       "url": "https://www.valdosta.edu/programs/"
       },
       {
        "name": "Engineering Studies, A.S.",
-       "url": null
+       "url": "https://www.valdosta.edu/programs/"
       },
       {
        "name": "Office Administration and Technology, B.S.",
-       "url": null
+       "url": "https://www.valdosta.edu/programs/"
       }
      ],
      "group": "usg",
@@ -18131,35 +18131,35 @@ window.FOCO = {
      "programs": [
       {
        "name": "Data Science (BS), Computational Data Analytics, Cyber Defense, Earth Analytics, Entrepreneurship, Financial Analytics, Healthcare Analytics, and Marketing Analytics concentrations",
-       "url": null
+       "url": "https://www.ccga.edu/academics/artsandsciences/datascience/"
       },
       {
        "name": "Mathematics (BS), Environmental Modelling and General Mathematics concentrations",
-       "url": null
+       "url": "https://www.ccga.edu/academics/artsandsciences/mathematics/"
       },
       {
        "name": "Cyber Defense (Certificate)",
-       "url": null
+       "url": "https://www.ccga.edu/academics/business/cyber-defense-certificate/"
       },
       {
        "name": "Criminal Justice (BS), Cyber Defense concentration",
-       "url": null
+       "url": "https://www.ccga.edu/academics/business/criminaljustice/"
       },
       {
        "name": "General Business (BBA), Cyber Defense and Financial Technologies concentrations",
-       "url": null
+       "url": "https://www.ccga.edu/academics/business/generalbusiness/"
       },
       {
        "name": "Public Administration (BS), Cyber Defense concentration",
-       "url": null
+       "url": "https://www.ccga.edu/academics/business/publicadministrationbs/"
       },
       {
        "name": "Environmental Science (BS), Spatial Analytics concentration",
-       "url": null
+       "url": "https://www.ccga.edu/academics/artsandsciences/environmentalscience/"
       },
       {
        "name": "Interdisciplinary Studies (BS), Technology concentration",
-       "url": null
+       "url": "https://www.ccga.edu/academics/artsandsciences/interdisciplinary-studies/"
       }
      ],
      "group": "usg",
@@ -18175,7 +18175,7 @@ window.FOCO = {
      "programs": [
       {
        "name": "Graduate Business Analytics Certificate",
-       "url": null
+       "url": "https://www.brenau.edu/programs/graduate-business-analytics-certificate/"
       }
      ],
      "group": "private",
@@ -18190,63 +18190,63 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/computer-science/"
       },
       {
        "name": "Cybersecurity",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/cybersecurity/"
       },
       {
        "name": "Data Science",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/data-science/"
       },
       {
        "name": "Information Technology Management",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/information-technology-management/"
       },
       {
        "name": "Artificial Intelligence (AI)",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/artificial-intelligence/"
       },
       {
        "name": "Business Administration – Artificial Intelligence",
-       "url": null
+       "url": "https://www.reinhardt.edu/?p=33115"
       },
       {
        "name": "Business Administration – Business Analytics",
-       "url": null
+       "url": "https://www.reinhardt.edu/?p=33122"
       },
       {
        "name": "MBA – Artificial Intelligence",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/master-of-business-administration-artificial-intelligence/"
       },
       {
        "name": "MBA – Business Analytics",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/mba-business-analytics/"
       },
       {
        "name": "MBA – Cybersecurity",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/master-of-business-administration-cyber-security-concentration/"
       },
       {
        "name": "MPA – Artificial Intelligence",
-       "url": null
+       "url": "https://www.reinhardt.edu/?p=30535"
       },
       {
        "name": "MPA – Business Analytics",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/mpa-business-analytics/"
       },
       {
        "name": "MPA – Cyber Security",
-       "url": null
+       "url": "https://www.reinhardt.edu/academics/degrees-and-programs/mpa-cyber-security/"
       },
       {
        "name": "Mathematics",
-       "url": null
+       "url": "https://www.reinhardt.edu/?p=7480"
       },
       {
        "name": "Quantitative Sciences",
-       "url": null
+       "url": "https://www.reinhardt.edu/?p=8233"
       }
      ],
      "group": "private",
@@ -18259,23 +18259,23 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science",
-       "url": null
+       "url": "https://oglethorpe.edu/academics/programs/computer-science/"
       },
       {
        "name": "Mathematics",
-       "url": null
+       "url": "https://oglethorpe.edu/academics/programs/mathematics/"
       },
       {
        "name": "Actuarial Science",
-       "url": null
+       "url": "https://oglethorpe.edu/academics/programs/actuarial-science/"
       },
       {
        "name": "Certificate in Business Analytics",
-       "url": null
+       "url": "https://oglethorpe.edu/academics/programs/business-analytics-certificate/"
       },
       {
        "name": "Certificate in Digital Media",
-       "url": null
+       "url": "https://oglethorpe.edu/academics/programs/certificate-in-digital-media/"
       }
      ],
      "group": "private",
@@ -18290,7 +18290,7 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Information Systems and Technology (Undergraduate, Online)",
-       "url": null
+       "url": "https://www.life.edu/program-finder/"
       }
      ],
      "group": "private",
@@ -18303,43 +18303,43 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (Major)",
-       "url": null
+       "url": "https://computerscience.emory.edu/undergraduate/index.html"
       },
       {
        "name": "Computer Science (Minor)",
-       "url": null
+       "url": "https://computerscience.emory.edu/undergraduate/degrees-and-requirements/minors.html"
       },
       {
        "name": "Computer Informatics (Minor)",
-       "url": null
+       "url": "https://computerscience.emory.edu/undergraduate/degrees-and-requirements/minors.html"
       },
       {
        "name": "Mathematics and Computer Science (Major)",
-       "url": null
+       "url": "https://math.emory.edu/undergraduate/degrees"
       },
       {
        "name": "Mathematics (Major; Minor)",
-       "url": null
+       "url": "https://math.emory.edu/undergraduate/degrees"
       },
       {
        "name": "Applied Mathematics (Major; Minor)",
-       "url": null
+       "url": "https://apply.emory.edu/academics/degrees-programs/applied-mathematics"
       },
       {
        "name": "Applied Mathematics and Statistics (Major)",
-       "url": null
+       "url": "https://apply.emory.edu/academics/degrees-programs/applied-mathematics-and-statistics"
       },
       {
        "name": "Quantitative Science (Major)",
-       "url": null
+       "url": "https://www.quantitative.emory.edu/academics/bachelors/undergrad-majors-minors/index.html"
       },
       {
        "name": "Mathematics and Political Science (Major)",
-       "url": null
+       "url": "https://math.emory.edu/undergraduate/degrees/math-joint"
       },
       {
        "name": "Information Systems and Operations Management",
-       "url": null
+       "url": "https://goizueta.emory.edu/undergraduate-business-degree/academic-pathways/majors"
       }
      ],
      "group": "private",
@@ -18354,15 +18354,15 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (Dual Degree, Major)",
-       "url": null
+       "url": "https://www.agnesscott.edu/academics/majors-minors/computer-science-dual-degree/index.html"
       },
       {
        "name": "Mathematics (Major; Minor)",
-       "url": null
+       "url": "https://www.agnesscott.edu/academics/majors-minors/mathematics-physics/index.html"
       },
       {
        "name": "Data Analytics (Minor)",
-       "url": null
+       "url": "https://www.agnesscott.edu/academics/majors-minors/data-analytics/index.html"
       }
      ],
      "group": "private",
@@ -18377,7 +18377,7 @@ window.FOCO = {
      "programs": [
       {
        "name": "Communication",
-       "url": null
+       "url": "https://tmu.edu/degrees/bachelor-of-arts-in-communications/"
       }
      ],
      "group": "private",
@@ -18392,47 +18392,47 @@ window.FOCO = {
      "programs": [
       {
        "name": "Applied AI (B.Des.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/applied-ai"
       },
       {
        "name": "Extended Reality (B.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/extended-reality"
       },
       {
        "name": "Interactive Design and Game Development (B.A.; B.F.A.; M.A.; M.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/interactive-design-and-game-development"
       },
       {
        "name": "User Experience Design (B.F.A.; M.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/user-experience-design"
       },
       {
        "name": "User Experience Research (B.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/user-experience-research"
       },
       {
        "name": "Animation (B.F.A.; M.A.; M.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/animation"
       },
       {
        "name": "Visual Effects (B.F.A.; M.A.; M.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/visual-effects"
       },
       {
        "name": "Motion Media Design (B.F.A.; M.A.; M.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/motion-media-design"
       },
       {
        "name": "Graphic Design (B.A.; B.F.A.; M.A.; M.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/graphic-design"
       },
       {
        "name": "Sound Design (B.F.A.; M.A.; M.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/sound-design"
       },
       {
        "name": "Music Production (B.F.A.)",
-       "url": null
+       "url": "https://www.scad.edu/academics/programs/music-production"
       }
      ],
      "group": "private",
@@ -18447,19 +18447,19 @@ window.FOCO = {
      "programs": [
       {
        "name": "BS Computer Science",
-       "url": null
+       "url": "https://morehouse.edu/academics/majors/computer-science?hsLang=en"
       },
       {
        "name": "BS Software Engineering",
-       "url": null
+       "url": "https://morehouse.edu/academics/majors/software-engineering?hsLang=en"
       },
       {
        "name": "Data Science Analytics Minor",
-       "url": null
+       "url": "https://morehouse.edu/academics/majors/computer-science?hsLang=en"
       },
       {
        "name": "BA Mathematics, BS Mathematics",
-       "url": null
+       "url": "https://morehouse.edu/academics/majors/mathematics?hsLang=en"
       }
      ],
      "group": "private",
@@ -18474,27 +18474,27 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer and Information Sciences Major",
-       "url": null
+       "url": "https://www.spelman.edu/academics/computer-and-information-sciences/index.html"
       },
       {
        "name": "Computer and Information Sciences Minor",
-       "url": null
+       "url": "https://www.spelman.edu/academics/computer-and-information-sciences/index.html"
       },
       {
        "name": "Mathematics Major",
-       "url": null
+       "url": "https://www.spelman.edu/academics/mathematics/mathematics-major.html"
       },
       {
        "name": "Mathematics Minor",
-       "url": null
+       "url": "https://www.spelman.edu/academics/mathematics/mathematics-major.html"
       },
       {
        "name": "Game Design and Development Minor",
-       "url": null
+       "url": "https://www.spelman.edu/academics/art-and-visual-culture/game-design-and-development-minor.html"
       },
       {
        "name": "Interactive Media Minor",
-       "url": null
+       "url": "https://www.spelman.edu/academics/art-and-visual-culture/interactive-media-minor.html"
       }
      ],
      "group": "private",
@@ -18507,11 +18507,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science",
-       "url": null
+       "url": "https://www.piedmont.edu/program/computer-science/"
       },
       {
        "name": "Mathematics",
-       "url": null
+       "url": "https://www.piedmont.edu/program/mathematics/"
       }
      ],
      "group": "private",
@@ -18526,11 +18526,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Business Analytics (BS)",
-       "url": null
+       "url": "https://www.yhc.edu/academics/majors-minors/business-statistics-analytics/"
       },
       {
        "name": "Mathematics (BS), Environmental Modelling and General Mathematics concentrations",
-       "url": null
+       "url": "https://www.yhc.edu/academics/majors-minors/mathematics/"
       }
      ],
      "group": "private",
@@ -18545,7 +18545,7 @@ window.FOCO = {
      "programs": [
       {
        "name": "Mathematics, BS",
-       "url": null
+       "url": "https://eu.edu/academics/degrees-programs/"
       }
      ],
      "group": "private",
@@ -18558,27 +18558,27 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science",
-       "url": null
+       "url": "https://www.berry.edu/academics/majors/computer-science/default.aspx"
       },
       {
        "name": "Data Science",
-       "url": null
+       "url": "https://www.berry.edu/academics/majors/data-science/default.aspx"
       },
       {
        "name": "Data Analytics",
-       "url": null
+       "url": "https://www.berry.edu/academics/majors/data-analytics/default.aspx"
       },
       {
        "name": "Web Development",
-       "url": null
+       "url": "https://www.berry.edu/academics/majors/web-development/default.aspx"
       },
       {
        "name": "Creative Technologies",
-       "url": null
+       "url": "https://www.berry.edu/academics/majors/creative-technologies/default.aspx"
       },
       {
        "name": "Mathematics",
-       "url": null
+       "url": "https://www.berry.edu/academics/majors/mathematics/default.aspx"
       }
      ],
      "group": "private",
@@ -18593,11 +18593,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Information Systems (BBA, Minor)",
-       "url": null
+       "url": "https://catalog.shorter.edu/preview_program.php?catoid=9&poid=2374&returnto=343"
       },
       {
        "name": "Mathematics (BS, Minor)",
-       "url": null
+       "url": "https://catalog.shorter.edu/preview_program.php?catoid=9&poid=2397&returnto=343"
       }
      ],
      "group": "private",
@@ -18612,11 +18612,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (Major, Minor)",
-       "url": null
+       "url": "https://covenant.edu/academics/cs/"
       },
       {
        "name": "Mathematics (Major, Minor)",
-       "url": null
+       "url": "https://covenant.edu/academics/mathematics/"
       }
      ],
      "group": "private",
@@ -18629,11 +18629,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Applied Mathematical Science (BA)",
-       "url": null
+       "url": "https://www.wesleyancollege.edu/academics/undergraduate/majorsminors/Applied-Mathematical-Science-Major-Home-Page.cfm"
       },
       {
        "name": "Mathematics (Minor)",
-       "url": null
+       "url": "https://www.wesleyancollege.edu/academics/undergraduate/majorsminors/Applied-Mathematical-Science-Major-Home-Page.cfm"
       }
      ],
      "group": "private",
@@ -18646,19 +18646,19 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (Major)",
-       "url": null
+       "url": "https://www.lagrange.edu/academics/undergraduate/majors/computer-science/index.html"
       },
       {
        "name": "Cybersecurity (Major, New)",
-       "url": null
+       "url": "https://www.lagrange.edu/academics/undergraduate/majors/cybersecurity/index.html"
       },
       {
        "name": "Mathematics (Major)",
-       "url": null
+       "url": "https://www.lagrange.edu/academics/undergraduate/majors/mathematics/index.html"
       },
       {
        "name": "Data Science (Minor)",
-       "url": null
+       "url": "https://www.lagrange.edu/academics/undergraduate/majors/mathematics/index.html"
       }
      ],
      "group": "private",
@@ -18673,95 +18673,95 @@ window.FOCO = {
      "programs": [
       {
        "name": "Bachelor of Science in Engineering — Computer Engineering Specialization",
-       "url": null
+       "url": "https://engineering.mercer.edu/academic-programs/undergraduate-programs/computer-engineering/"
       },
       {
        "name": "Computer Engineering, M.S.E.",
-       "url": null
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/computer-engineering-mse/"
       },
       {
        "name": "Software Engineering, M.S.E.",
-       "url": null
+       "url": "https://engineering.mercer.edu/academic-programs/departments/electrical-and-computer-engineering/"
       },
       {
        "name": "Software Systems, M.S.",
-       "url": null
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/software-systems-ms/"
       },
       {
        "name": "Technical Management, M.S.",
-       "url": null
+       "url": "https://engineering.mercer.edu/academic-programs/graduate-programs/technical-management-ms/"
       },
       {
        "name": "Human-Centered Information Design and Technology, B.S.",
-       "url": null
+       "url": "https://engineering.mercer.edu/academic-programs/departments/technical-communication/"
       },
       {
        "name": "Computer Science, B.A. or B.S.",
-       "url": null
+       "url": "https://liberalarts.mercer.edu/academic-programs/majors-and-minors/computer-science/"
       },
       {
        "name": "Cybersecurity, B.A. or B.S.",
-       "url": null
+       "url": "https://liberalarts.mercer.edu/academic-programs/majors-and-minors/cybersecurity/"
       },
       {
        "name": "Computational Science, B.S.",
-       "url": null
+       "url": "https://liberalarts.mercer.edu/academic-programs/majors-and-minors/computational-science/"
       },
       {
        "name": "Information Science and Technology, B.A. or B.S.",
-       "url": null
+       "url": "https://liberalarts.mercer.edu/academic-programs/majors-and-minors/information-science-and-technology/"
       },
       {
        "name": "Statistics",
-       "url": null
+       "url": "https://liberalarts.mercer.edu/academic-programs/majors-and-minors/statistics/"
       },
       {
        "name": "Data Science, M.S.",
-       "url": null
+       "url": "https://professionaladvancement.mercer.edu/academic-programs/graduate-and-professional/data-science/"
       },
       {
        "name": "Database Design and Analytics Certificate",
-       "url": null
+       "url": "https://professionaladvancement.mercer.edu/academic-programs/undergraduate/database-design-analytics-certificate"
       },
       {
        "name": "Information Technology and Informatics, B.S.",
-       "url": null
+       "url": "https://professionaladvancement.mercer.edu/academic-programs/undergraduate/information-technology-and-informatics/"
       },
       {
        "name": "Software Application Development and Human-Computer Interaction, B.S.",
-       "url": null
+       "url": "https://professionaladvancement.mercer.edu/academic-programs/undergraduate/software-application-development-and-human-computer-interaction/"
       },
       {
        "name": "Technology – Organizational Leadership, M.S.",
-       "url": null
+       "url": "https://professionaladvancement.mercer.edu/academic-programs/graduate-and-professional/organizational-leadership/"
       },
       {
        "name": "Computer Science Education, B.S.Ed.",
-       "url": null
+       "url": "https://education.mercer.edu/academic-programs/initial-teacher-certification/b-s-ed-in-computer-science-education/"
       },
       {
        "name": "Computer Science Endorsement",
-       "url": null
+       "url": "https://education.mercer.edu/academic-programs/advanced-teacher-education/"
       },
       {
        "name": "Instructional Design and Technology, M.S.",
-       "url": null
+       "url": "https://admissions-info.mercer.edu/ms-instructional-design-and-technology/"
       },
       {
        "name": "Business Analytics, M.S.",
-       "url": null
+       "url": "https://business.mercer.edu/programs/ms-business-analytics/"
       },
       {
        "name": "Business and Data Analytics Graduate Certificate",
-       "url": null
+       "url": "https://business.mercer.edu/programs/graduate-certificates/business-data-analytics-certificate/"
       },
       {
        "name": "Compliance, Regulation, and Analytics in Fintech Graduate Certificate",
-       "url": null
+       "url": "https://business.mercer.edu/programs/graduate-certificates/compliance-regulation-and-analytics-in-fintech-certificate"
       },
       {
        "name": "Sports Marketing and Analytics, B.B.A.",
-       "url": null
+       "url": "https://business.mercer.edu/programs/undergraduate-bba/sports-marketing-and-analytics/"
       }
      ],
      "group": "private",
@@ -18776,11 +18776,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Cybersecurity (B.S. / A.S.)",
-       "url": null
+       "url": "https://point.edu/academics/"
       },
       {
        "name": "Information Technology (B.S. / A.S.)",
-       "url": null
+       "url": "https://point.edu/academics/"
       }
      ],
      "group": "private",
@@ -18793,7 +18793,7 @@ window.FOCO = {
      "programs": [
       {
        "name": "Mathematics (B.S.)",
-       "url": null
+       "url": "https://paine.edu/wp-content/uploads/2026/01/Academic-Catalog-AY-2023-2025-Final-as-of-09062023-static.pdf"
       }
      ],
      "group": "private",
@@ -18806,7 +18806,7 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Information Systems (B.B.A., Minor)",
-       "url": null
+       "url": "https://bpc.catalog.acalog.com/preview_program.php?catoid=3&poid=115&returnto=109"
       }
      ],
      "group": "private",
@@ -18819,11 +18819,11 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Systems Management (Bachelor, Thomasville / Online)",
-       "url": null
+       "url": "https://www.thomasu.edu/majors/"
       },
       {
        "name": "Creative Technologies (Bachelor, Thomasville / Online)",
-       "url": null
+       "url": "https://www.thomasu.edu/majors/"
       }
      ],
      "group": "private",
@@ -18836,23 +18836,23 @@ window.FOCO = {
      "programs": [
       {
        "name": "Computer Science (Associate)",
-       "url": null
+       "url": "https://www.gmc.edu/degree-programs/"
       },
       {
        "name": "Cybersecurity (Associate)",
-       "url": null
+       "url": "https://www.gmc.edu/degree-programs/"
       },
       {
        "name": "Information Technology (Associate)",
-       "url": null
+       "url": "https://www.gmc.edu/degree-programs/"
       },
       {
        "name": "Management Information Systems (Associate)",
-       "url": null
+       "url": "https://www.gmc.edu/degree-programs/"
       },
       {
        "name": "Mathematics (Associate)",
-       "url": null
+       "url": "https://www.gmc.edu/degree-programs/"
       }
      ],
      "group": "other",
